@@ -1,9 +1,9 @@
 {
- "gerado": "2026-11-30T23:15:18.224Z",
+ "gerado": "2026-11-30T23:30:14.786Z",
  "hora": 20,
  "fnet": {
-  "linhas": 954,
-  "avisos": 354,
+  "linhas": 955,
+  "avisos": 355,
   "relatorios": 169
  },
  "avisos_novos": [
@@ -23,6 +23,7 @@
   "TVRI11:1397014"
  ],
  "avisos_sem_ticker": [
+  "FII ALMIRANT #1397939",
   "FII SPTW PAX #1397723",
   "FII VECT REN #1397720",
   "FII VIC DES #1397714",
@@ -46,8 +47,7 @@
   "FII KDLG #1397500",
   "FII KPRP #1397499",
   "FII VINCI IU #1397498",
-  "FII SURE #1397496",
-  "FII KPMR #1397495"
+  "FII SURE #1397496"
  ],
  "acoes_nesta_rodada": false,
  "pendentes": [
