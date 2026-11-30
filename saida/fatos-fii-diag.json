@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-28T05:18:38.425Z",
+ "gerado": "2026-11-30T12:01:17.733Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 137,
  "top": {
@@ -59,31 +59,25 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 288,
+  "linhas_vistas": 81,
   "categorias": {
-   "Assembleia": 62,
-   "Relatórios": 58,
-   "Informes Periódicos": 34,
-   "Comunicado ao Mercado": 30,
-   "Regulamento": 24,
-   "Oferta Pública de Distribuição de Cotas": 23,
-   "Atos de Deliberação do Administrador": 19,
-   "Fato Relevante": 18
+   "Assembleia": 19,
+   "Comunicado ao Mercado": 12,
+   "Relatórios": 10,
+   "Oferta Pública de Distribuição de Cotas": 8,
+   "Regulamento": 7,
+   "Atos de Deliberação do Administrador": 7,
+   "Informes Periódicos": 7,
+   "Fato Relevante": 5
   },
-  "fatos_relevantes": 18,
-  "de_fiis_liquidos": 7
+  "fatos_relevantes": 5,
+  "de_fiis_liquidos": 1
  },
  "fatos_sem_ticker": [
   "FII KILIMA",
   "FII JCSC",
   "EMPÍRICA RECEBÍVEIS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-  "AZ QUEST PANORAMA CRÉDITO IMOBILIÁRIO FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-  "FII SUNOFOFI",
-  "FII MAX RET",
-  "FII INTER RD",
-  "FII ZION",
-  "MEIRINGEN FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-  "Sicoob Agências Fundo de Investimento Imobiliário"
+  "AZ QUEST PANORAMA CRÉDITO IMOBILIÁRIO FUNDO DE INVESTIMENTO IMOBILIÁRIO"
  ],
  "analisados": 0,
  "sem_texto": 0,
