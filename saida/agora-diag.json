@@ -1,17 +1,17 @@
 {
- "gerado": "2026-11-30T13:00:14.968Z",
+ "gerado": "2026-11-30T13:30:19.764Z",
  "hora": 10,
  "fnet": {
-  "linhas": 502,
-  "avisos": 37,
-  "relatorios": 124
+  "linhas": 509,
+  "avisos": 39,
+  "relatorios": 128
  },
  "avisos_novos": [],
+ "avisos_sem_ticker": [
+  "BLACK BRIDGE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1395540",
+  "GREY EAGLE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1395536"
+ ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 0,
-  "acoes": "não consultadas"
- },
  "novos": [],
  "pdfs": 0
 }
