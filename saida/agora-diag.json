@@ -1,16 +1,17 @@
 {
- "gerado": "2026-11-30T19:45:17.508Z",
- "hora": 16,
+ "gerado": "2026-11-30T20:00:18.160Z",
+ "hora": 17,
  "fnet": {
-  "linhas": 613,
-  "avisos": 105,
-  "relatorios": 139
+  "linhas": 616,
+  "avisos": 108,
+  "relatorios": 138
  },
  "avisos_novos": [
-  "PVBI11:1396959",
-  "HTMX11:1396957"
+  "TVRI11:1397014"
  ],
  "avisos_sem_ticker": [
+  "FII BR MALLS #1397035",
+  "FII UNIMED C #1397008",
   "FII AUMT #1396990",
   "FII TORRE NO #1396977",
   "FII CX TRX #1396974",
@@ -33,18 +34,16 @@
   "FII RBRESID2 #1396854",
   "FII RBRESID3 #1396850",
   "HOP FUNDO DE INVESTIMENTO IMOBILIARIO RESPONSABILIDADE LIMITADA #1396848",
-  "FII RBRES IV #1396847",
-  "FII BB CORP #1396831",
-  "FII TIOM #1396770"
+  "FII RBRES IV #1396847"
  ],
  "acoes_nesta_rodada": false,
- "lido_do_aviso": [
-  "PVBI11",
-  "HTMX11"
+ "varredura": {
+  "fii": 0,
+  "acoes": "não consultadas"
+ },
+ "pendentes": [
+  "TVRI11"
  ],
- "novos": [
-  "PVBI11 Rendimento",
-  "HTMX11 Rendimento"
- ],
- "pdfs": 1
+ "novos": [],
+ "pdfs": 0
 }
