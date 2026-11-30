@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-28T08:35:26.229Z",
+ "gerado": "2026-11-30T21:50:16.114Z",
  "anos": [
   2021,
   2022,
@@ -8,9 +8,9 @@
   2025
  ],
  "ano_2025": {
-  "empresas_com_lucro_lido": 672,
+  "empresas_com_lucro_lido": 673,
   "empresas_com_dividendo_pago": 401,
-  "linhas_dre": 75415
+  "linhas_dre": 75467
  },
  "ano_2021": {
   "empresas_com_lucro_lido": 765,
@@ -157,7 +157,7 @@
  "reprovadas": {
   "prejuizo": 287,
   "sem_dividendo": 82,
-  "historico_incompleto": 268
+  "historico_incompleto": 269
  },
- "total_analisadas": 856
+ "total_analisadas": 857
 }
