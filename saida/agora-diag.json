@@ -1,10 +1,10 @@
 {
- "gerado": "2026-11-30T16:45:13.894Z",
- "hora": 13,
+ "gerado": "2026-11-30T17:00:17.628Z",
+ "hora": 14,
  "fnet": {
-  "linhas": 536,
+  "linhas": 538,
   "avisos": 53,
-  "relatorios": 133
+  "relatorios": 134
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
@@ -23,6 +23,10 @@
   "GREY EAGLE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1395536"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 0,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
