@@ -1,13 +1,12 @@
 {
- "gerado": "2026-11-30T22:30:14.050Z",
+ "gerado": "2026-11-30T22:45:17.899Z",
  "hora": 19,
  "fnet": {
-  "linhas": 942,
+  "linhas": 952,
   "avisos": 354,
-  "relatorios": 166
+  "relatorios": 169
  },
  "avisos_novos": [
-  "VCJR11:1397674",
   "KNRI11:1397592",
   "KNUQ11:1397544",
   "KNCR11:1397542",
@@ -16,15 +15,12 @@
   "OUJP11:1397461",
   "HOFC11:1397455",
   "VPPR11:1397240",
-  "BBFO11:1397239",
   "HGLG11:1397199",
   "HGRE11:1397198",
   "HGRU11:1397196",
   "URPR11:1397195",
   "PMLL11:1397096",
-  "VCRI11:1397087",
-  "TVRI11:1397014",
-  "GSFI11:1396332"
+  "TVRI11:1397014"
  ],
  "avisos_sem_ticker": [
   "FII SPTW PAX #1397723",
@@ -54,12 +50,6 @@
   "FII KPMR #1397495"
  ],
  "acoes_nesta_rodada": false,
- "lido_do_aviso": [
-  "VCJR11",
-  "BBFO11",
-  "VCRI11",
-  "GSFI11"
- ],
  "pendentes": [
   "KNRI11",
   "KNUQ11",
@@ -76,11 +66,6 @@
   "PMLL11",
   "TVRI11"
  ],
- "novos": [
-  "VCJR11 Rendimento (corrigido)",
-  "BBFO11 Rendimento",
-  "VCRI11 Rendimento",
-  "GSFI11 Rendimento"
- ],
- "pdfs": 4
+ "novos": [],
+ "pdfs": 0
 }
