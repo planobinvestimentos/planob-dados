@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-30T22:00:16.057Z",
+ "gerado": "2026-11-30T22:15:14.921Z",
  "hora": 19,
  "fnet_erro": "HTTP 502",
  "fnet": {
@@ -9,10 +9,6 @@
  },
  "avisos_novos": [],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 0,
-  "acoes": "não consultadas"
- },
  "novos": [],
  "pdfs": 0
 }
