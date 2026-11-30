@@ -1,13 +1,16 @@
 {
- "gerado": "2026-11-30T18:00:15.657Z",
+ "gerado": "2026-11-30T18:15:17.014Z",
  "hora": 15,
  "fnet": {
-  "linhas": 543,
-  "avisos": 54,
+  "linhas": 547,
+  "avisos": 56,
   "relatorios": 136
  },
- "avisos_novos": [],
+ "avisos_novos": [
+  "BCIA11:1396549"
+ ],
  "avisos_sem_ticker": [
+  "FII POLO I #1396557",
   "FII ZAVIT C #1396540",
   "LABINAFII #1396459",
   "FII MERITO I #1396431",
@@ -24,10 +27,11 @@
   "GREY EAGLE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1395536"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 0,
-  "acoes": "não consultadas"
- },
- "novos": [],
+ "lido_do_aviso": [
+  "BCIA11"
+ ],
+ "novos": [
+  "BCIA11 Rendimento"
+ ],
  "pdfs": 0
 }
