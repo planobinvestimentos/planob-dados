@@ -1,22 +1,17 @@
 {
- "gerado": "2026-11-28T00:15:20.482Z",
- "hora": 21,
+ "gerado": "2026-11-30T12:00:18.133Z",
+ "hora": 9,
  "fnet": {
-  "linhas": 623,
-  "avisos": 54,
-  "relatorios": 155
+  "linhas": 496,
+  "avisos": 37,
+  "relatorios": 124
  },
  "avisos_novos": [],
- "avisos_sem_ticker": [
-  "J SAFRA RENDA LOGÍSTICA - FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1395006",
-  "JS MASTER IMOBILIÁRIO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1394859",
-  "HEDGE OPPORTUNITIES FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA #1394840",
-  "FII SPG2 #1394741",
-  "FII ELDORADO #1393257",
-  "FUNDO DE INVESTIMENTO IMOBILIÁRIO RIZA MALLS MASTER RESPONSABILIDADE  LIMITADA #1393071",
-  "FII IMOB III #1392853"
- ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 0,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
