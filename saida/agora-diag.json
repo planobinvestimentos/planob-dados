@@ -1,13 +1,20 @@
 {
- "gerado": "2026-11-30T19:15:19.669Z",
+ "gerado": "2026-11-30T19:30:17.260Z",
  "hora": 16,
  "fnet": {
-  "linhas": 584,
-  "avisos": 81,
+  "linhas": 591,
+  "avisos": 87,
   "relatorios": 139
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FII INFRA RE #1396945",
+  "FII AUMT #1396906",
+  "FII RB TFO #1396862",
+  "FII RBRESID2 #1396854",
+  "FII RBRESID3 #1396850",
+  "HOP FUNDO DE INVESTIMENTO IMOBILIARIO RESPONSABILIDADE LIMITADA #1396848",
+  "FII RBRES IV #1396847",
   "FII BB CORP #1396831",
   "FII TIOM #1396770",
   "FII JT PREV #1396767",
@@ -15,7 +22,6 @@
   "FII V MASTER #1396763",
   "FII MULT OF2 #1396761",
   "FII FLNR #1396756",
-  "FII AUMT #1396754",
   "FII MULT OF1 #1396751",
   "FII REME #1396747",
   "FII XLPR RI #1396720",
@@ -26,13 +32,7 @@
   "FII MMVE OP #1396709",
   "FII EUROPAR #1396677",
   "FII INDL BR #1396672",
-  "FII JFDCAM #1396575",
-  "FII POLO I #1396557",
-  "FII ZAVIT C #1396540",
-  "LABINAFII #1396459",
-  "FII MERITO I #1396431",
-  "FII POLO SHO #1396426",
-  "FII PERFORMA #1396424"
+  "FII JFDCAM #1396575"
  ],
  "acoes_nesta_rodada": false,
  "novos": [],
