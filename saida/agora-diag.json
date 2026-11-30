@@ -1,18 +1,16 @@
 {
- "gerado": "2026-11-30T19:00:16.215Z",
+ "gerado": "2026-11-30T19:15:19.669Z",
  "hora": 16,
  "fnet": {
-  "linhas": 576,
-  "avisos": 79,
-  "relatorios": 136
+  "linhas": 584,
+  "avisos": 81,
+  "relatorios": 139
  },
- "avisos_novos": [
-  "HSLG11:1396716",
-  "HSAF11:1396715",
-  "TRXF11:1396714",
-  "TRXB11:1396713"
- ],
+ "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FII BB CORP #1396831",
+  "FII TIOM #1396770",
+  "FII JT PREV #1396767",
   "FII PRAIA CS #1396765",
   "FII V MASTER #1396763",
   "FII MULT OF2 #1396761",
@@ -26,7 +24,6 @@
   "FII RECD #1396717",
   "FII RB YIELD #1396712",
   "FII MMVE OP #1396709",
-  "FII UNIMED C #1396688",
   "FII EUROPAR #1396677",
   "FII INDL BR #1396672",
   "FII JFDCAM #1396575",
@@ -35,26 +32,9 @@
   "LABINAFII #1396459",
   "FII MERITO I #1396431",
   "FII POLO SHO #1396426",
-  "FII PERFORMA #1396424",
-  "FII CIXM #1396423",
-  "FII GENERAL #1396332"
+  "FII PERFORMA #1396424"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 0,
-  "acoes": 0
- },
- "lido_do_aviso": [
-  "HSLG11",
-  "HSAF11",
-  "TRXF11",
-  "TRXB11"
- ],
- "novos": [
-  "HSLG11 Rendimento",
-  "HSAF11 Rendimento",
-  "TRXF11 Rendimento",
-  "TRXB11 Rendimento"
- ],
+ "acoes_nesta_rodada": false,
+ "novos": [],
  "pdfs": 0
 }
