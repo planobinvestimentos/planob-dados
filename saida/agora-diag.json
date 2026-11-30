@@ -1,13 +1,12 @@
 {
- "gerado": "2026-11-30T23:00:14.758Z",
+ "gerado": "2026-11-30T23:15:18.224Z",
  "hora": 20,
  "fnet": {
-  "linhas": 953,
+  "linhas": 954,
   "avisos": 354,
   "relatorios": 169
  },
  "avisos_novos": [
-  "RBRR11:1397904",
   "KNRI11:1397592",
   "KNUQ11:1397544",
   "KNCR11:1397542",
@@ -50,14 +49,7 @@
   "FII SURE #1397496",
   "FII KPMR #1397495"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 0,
-  "acoes": 0
- },
- "lido_do_aviso": [
-  "RBRR11"
- ],
+ "acoes_nesta_rodada": false,
  "pendentes": [
   "KNRI11",
   "KNUQ11",
