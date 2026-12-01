@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-01T19:00:18.063Z",
+ "gerado": "2026-12-01T19:15:16.710Z",
  "hora": 16,
  "fnet": {
   "linhas": 997,
@@ -34,11 +34,7 @@
   "FII ILOG #1397505",
   "FII KDLG #1397500"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 78,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "novos": [],
  "pdfs": 0
 }
