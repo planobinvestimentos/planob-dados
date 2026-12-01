@@ -1,16 +1,15 @@
 {
- "gerado": "2026-12-01T12:15:15.716Z",
+ "gerado": "2026-12-01T12:30:15.788Z",
  "hora": 9,
  "fnet": {
-  "linhas": 957,
+  "linhas": 960,
   "avisos": 355,
   "relatorios": 169
  },
  "avisos_novos": [
   "STRY11:1397465",
   "OUJP11:1397461",
-  "HOFC11:1397455",
-  "VPPR11:1397240"
+  "HOFC11:1397455"
  ],
  "avisos_sem_ticker": [
   "FII ALMIRANT #1397939",
@@ -44,9 +43,6 @@
   "STRY11",
   "OUJP11",
   "HOFC11"
- ],
- "desistiu": [
-  "VPPR11"
  ],
  "novos": [],
  "pdfs": 0
