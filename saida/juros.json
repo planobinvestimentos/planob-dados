@@ -1,73 +1,74 @@
 {
  "data": "2026-12-01",
  "slots": {
-  "11": true
+  "11": true,
+  "18": true
  },
- "hora": 11,
+ "hora": 18,
  "fonte": "TradingView (atraso ~15 min)",
  "curva": [
   {
    "codigo": "DI1F2027",
    "venc": 20270104,
    "ano": 2027,
-   "taxa": 13.674,
-   "var_pp": -0.01
+   "taxa": 13.668,
+   "var_pp": -0.016
   },
   {
    "codigo": "DI1F2028",
    "venc": 20280103,
    "ano": 2028,
-   "taxa": 13.575,
-   "var_pp": 0.014
+   "taxa": 13.638,
+   "var_pp": 0.077
   },
   {
    "codigo": "DI1F2029",
    "venc": 20290102,
    "ano": 2029,
-   "taxa": 13.565,
-   "var_pp": 0.012
+   "taxa": 13.633,
+   "var_pp": 0.08
   },
   {
    "codigo": "DI1F2030",
    "venc": 20300102,
    "ano": 2030,
-   "taxa": 13.74,
-   "var_pp": 0.032
+   "taxa": 13.802,
+   "var_pp": 0.094
   },
   {
    "codigo": "DI1F2031",
    "venc": 20310102,
    "ano": 2031,
-   "taxa": 13.86,
-   "var_pp": 0.038
+   "taxa": 13.912,
+   "var_pp": 0.09
   },
   {
    "codigo": "DI1F2032",
    "venc": 20320102,
    "ano": 2032,
-   "taxa": 13.975,
-   "var_pp": 0.041
+   "taxa": 14.031,
+   "var_pp": 0.097
   },
   {
    "codigo": "DI1F2033",
    "venc": 20330103,
    "ano": 2033,
-   "taxa": 14.05,
-   "var_pp": 0.035
+   "taxa": 14.116,
+   "var_pp": 0.101
   },
   {
    "codigo": "DI1F2034",
    "venc": 20340102,
    "ano": 2034,
-   "taxa": 14.075,
-   "var_pp": 0.027
+   "taxa": 14.156,
+   "var_pp": 0.108
   },
   {
    "codigo": "DI1F2035",
    "venc": 20350102,
    "ano": 2035,
-   "taxa": 14.1,
-   "var_pp": 0.025
+   "taxa": 14.18,
+   "var_pp": 0.105
   }
  ]
 }
