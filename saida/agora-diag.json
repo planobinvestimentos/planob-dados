@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-01T14:00:20.375Z",
+ "gerado": "2026-12-01T14:15:15.384Z",
  "hora": 11,
  "fnet": {
   "linhas": 973,
@@ -35,10 +35,6 @@
   "FII VINCI IU #1397498"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 78,
-  "acoes": "não consultadas"
- },
  "novos": [],
  "pdfs": 0
 }
