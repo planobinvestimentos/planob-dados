@@ -1,14 +1,12 @@
 {
- "gerado": "2026-12-01T21:45:14.622Z",
- "hora": 18,
+ "gerado": "2026-12-01T22:00:17.345Z",
+ "hora": 19,
  "fnet": {
-  "linhas": 1025,
+  "linhas": 1028,
   "avisos": 361,
-  "relatorios": 184
+  "relatorios": 185
  },
- "avisos_novos": [
-  "RBRR11:1398984"
- ],
+ "avisos_novos": [],
  "avisos_sem_ticker": [
   "FII ELDORADO #1398929",
   "FII PHBS PAX #1398902",
@@ -37,9 +35,10 @@
   "FII VGII #1397510"
  ],
  "acoes_nesta_rodada": false,
- "lido_do_aviso": [
-  "RBRR11"
- ],
+ "varredura": {
+  "fii": 78,
+  "acoes": "não consultadas"
+ },
  "novos": [],
- "pdfs": 0
+ "pdfs": 1
 }
