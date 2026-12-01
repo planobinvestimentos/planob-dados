@@ -1,14 +1,12 @@
 {
- "gerado": "2026-12-01T20:15:15.028Z",
+ "gerado": "2026-12-01T20:30:15.042Z",
  "hora": 17,
  "fnet": {
-  "linhas": 1004,
+  "linhas": 1007,
   "avisos": 360,
   "relatorios": 179
  },
- "avisos_novos": [
-  "GGRC11:1398820"
- ],
+ "avisos_novos": [],
  "avisos_sem_ticker": [
   "FII VIMO #1398822",
   "FII PHBS PAX #1398821",
@@ -37,11 +35,6 @@
   "FII DVLP #1397509"
  ],
  "acoes_nesta_rodada": false,
- "lido_do_aviso": [
-  "GGRC11"
- ],
- "novos": [
-  "GGRC11 Rendimento"
- ],
+ "novos": [],
  "pdfs": 0
 }
