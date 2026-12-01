@@ -1,13 +1,17 @@
 {
- "gerado": "2026-12-01T20:00:17.085Z",
+ "gerado": "2026-12-01T20:15:15.028Z",
  "hora": 17,
  "fnet": {
-  "linhas": 999,
-  "avisos": 357,
+  "linhas": 1004,
+  "avisos": 360,
   "relatorios": 179
  },
- "avisos_novos": [],
+ "avisos_novos": [
+  "GGRC11:1398820"
+ ],
  "avisos_sem_ticker": [
+  "FII VIMO #1398822",
+  "FII PHBS PAX #1398821",
   "FII RBR PR #1398786",
   "FII RBCAP LG #1398770",
   "FII CX RBRA2 #1398712",
@@ -30,15 +34,14 @@
   "Itaú Log CP Fundo de Investimento Imobiliário Responsabilidade Limitada #1397518",
   "FII CVFL #1397517",
   "FII VGII #1397510",
-  "FII DVLP #1397509",
-  "FII EDGE #1397506",
-  "FII ILOG #1397505"
+  "FII DVLP #1397509"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 78,
-  "acoes": "não consultadas"
- },
- "novos": [],
+ "lido_do_aviso": [
+  "GGRC11"
+ ],
+ "novos": [
+  "GGRC11 Rendimento"
+ ],
  "pdfs": 0
 }
