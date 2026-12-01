@@ -1,14 +1,12 @@
 {
- "gerado": "2026-12-01T19:45:16.632Z",
- "hora": 16,
+ "gerado": "2026-12-01T20:00:17.085Z",
+ "hora": 17,
  "fnet": {
-  "linhas": 998,
+  "linhas": 999,
   "avisos": 357,
   "relatorios": 179
  },
- "avisos_novos": [
-  "VCJR11:1398781"
- ],
+ "avisos_novos": [],
  "avisos_sem_ticker": [
   "FII RBR PR #1398786",
   "FII RBCAP LG #1398770",
@@ -37,6 +35,10 @@
   "FII ILOG #1397505"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 78,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
