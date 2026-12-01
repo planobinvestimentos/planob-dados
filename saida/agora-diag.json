@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-01T00:15:14.645Z",
+ "gerado": "2026-12-01T00:51:40.901Z",
  "hora": 21,
  "fnet": {
   "linhas": 956,
@@ -63,7 +63,9 @@
   "HGRE11",
   "HGRU11",
   "URPR11",
-  "PMLL11",
+  "PMLL11"
+ ],
+ "desistiu": [
   "TVRI11"
  ],
  "novos": [],
