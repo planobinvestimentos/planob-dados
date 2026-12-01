@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-01T10:17:11.856Z",
+ "gerado": "2026-12-01T11:30:37.799Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 139,
  "top": {
@@ -59,7 +59,7 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 476,
+  "linhas_vistas": 477,
   "categorias": {
    "Aviso aos Cotistas - Estruturado": 206,
    "Aviso aos Cotistas": 122,
@@ -70,10 +70,11 @@
    "Oferta Pública de Distribuição de Cotas": 7,
    "Atos de Deliberação do Administrador": 6
   },
-  "fatos_relevantes": 3,
+  "fatos_relevantes": 4,
   "de_fiis_liquidos": 2
  },
  "fatos_sem_ticker": [
+  "FII BRGL",
   "FII RDCI"
  ],
  "analisados": 0,
