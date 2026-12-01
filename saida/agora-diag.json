@@ -1,17 +1,14 @@
 {
- "gerado": "2026-12-01T13:00:18.161Z",
+ "gerado": "2026-12-01T13:15:15.624Z",
  "hora": 10,
  "fnet": {
-  "linhas": 965,
+  "linhas": 966,
   "avisos": 355,
-  "relatorios": 170
+  "relatorios": 171
  },
- "avisos_novos": [
-  "STRY11:1397465",
-  "OUJP11:1397461",
-  "HOFC11:1397455"
- ],
+ "avisos_novos": [],
  "avisos_sem_ticker": [
+  "XP CDI 94 CRI II FUNDO DE INVESTIMENTO IMOBILIÁRIO #1398303",
   "FII ALMIRANT #1397939",
   "FII SPTW PAX #1397723",
   "FII VECT REN #1397720",
@@ -35,19 +32,9 @@
   "FII ILOG #1397505",
   "FII KDLG #1397500",
   "FII KPRP #1397499",
-  "FII VINCI IU #1397498",
-  "FII SURE #1397496"
+  "FII VINCI IU #1397498"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 78,
-  "acoes": "não consultadas"
- },
- "desistiu": [
-  "STRY11",
-  "OUJP11",
-  "HOFC11"
- ],
  "novos": [],
  "pdfs": 0
 }
