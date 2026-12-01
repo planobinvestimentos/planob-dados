@@ -1,7 +1,7 @@
 {
- "gerado": "2026-11-30T18:00:31.028Z",
+ "gerado": "2026-12-01T01:27:11.014Z",
  "valor_min": 3000000,
- "fundos_liquidos_com_nome": 137,
+ "fundos_liquidos_com_nome": 139,
  "top": {
   "criterio": "patrimonio_liquido",
   "tamanho": 50,
@@ -27,12 +27,11 @@
    "TGAR11",
    "RECR11",
    "HCTR11",
-   "BRCR11",
    "KNSC11",
    "HSML11",
    "JSRE11",
+   "BRCR11",
    "BRCO11",
-   "GZIT11",
    "LVBI11",
    "KNHF11",
    "BTHF11",
@@ -41,6 +40,7 @@
    "HGRE11",
    "ALZR11",
    "RBVA11",
+   "GSFI11",
    "VILG11",
    "HFOF11",
    "MCCI11",
@@ -59,34 +59,40 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 130,
+  "linhas_vistas": 556,
   "categorias": {
-   "Relatórios": 22,
-   "Assembleia": 22,
-   "Aviso aos Cotistas - Estruturado": 16,
-   "Comunicado ao Mercado": 16,
-   "Oferta Pública de Distribuição de Cotas": 12,
-   "Informes Periódicos": 11,
-   "Atos de Deliberação do Administrador": 9,
-   "Regulamento": 9
+   "Aviso aos Cotistas - Estruturado": 211,
+   "Aviso aos Cotistas": 122,
+   "Comunicado ao Mercado": 62,
+   "Relatórios": 58,
+   "Assembleia": 39,
+   "Oferta Pública de Distribuição de Cotas": 15,
+   "Regulamento": 14,
+   "Atos de Deliberação do Administrador": 13
   },
-  "fatos_relevantes": 5,
-  "de_fiis_liquidos": 1
+  "fatos_relevantes": 8,
+  "de_fiis_liquidos": 3
  },
  "fatos_sem_ticker": [
+  "FII RDCI",
   "FII KILIMA",
   "FII JCSC",
   "EMPÍRICA RECEBÍVEIS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
   "AZ QUEST PANORAMA CRÉDITO IMOBILIÁRIO FUNDO DE INVESTIMENTO IMOBILIÁRIO"
  ],
- "analisados": 0,
+ "analisados": 1,
  "sem_texto": 0,
  "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
- "reprovadas": [],
- "materias_novas": 0,
+ "reprovadas": [
+  {
+   "id": 1397977,
+   "erro": "resposta da IA sem JSON"
+  }
+ ],
+ "materias_novas": 1,
  "telegram": {
-  "enviados": 0,
+  "enviados": 1,
   "erros": []
  }
 }
