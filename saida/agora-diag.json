@@ -1,6 +1,6 @@
 {
- "gerado": "2026-11-30T23:45:15.575Z",
- "hora": 20,
+ "gerado": "2026-12-01T00:00:14.685Z",
+ "hora": 21,
  "fnet": {
   "linhas": 956,
   "avisos": 355,
@@ -49,7 +49,11 @@
   "FII VINCI IU #1397498",
   "FII SURE #1397496"
  ],
- "acoes_nesta_rodada": false,
+ "acoes_nesta_rodada": true,
+ "varredura": {
+  "fii": 0,
+  "acoes": 0
+ },
  "pendentes": [
   "KNRI11",
   "KNUQ11",
