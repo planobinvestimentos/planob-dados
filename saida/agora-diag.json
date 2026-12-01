@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-01T22:00:17.345Z",
+ "gerado": "2026-12-01T22:15:14.596Z",
  "hora": 19,
  "fnet": {
-  "linhas": 1028,
+  "linhas": 1032,
   "avisos": 361,
   "relatorios": 185
  },
@@ -35,10 +35,6 @@
   "FII VGII #1397510"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 78,
-  "acoes": "não consultadas"
- },
  "novos": [],
- "pdfs": 1
+ "pdfs": 0
 }
