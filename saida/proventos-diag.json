@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-01T01:00:22.006Z",
+ "gerado": "2026-12-01T01:30:21.358Z",
  "de": "2026-11-28",
  "ate": "2026-11-30",
  "fii": {
   "fonte": "B3 (fundos listados)",
   "fundos": 146,
   "amostra": {
-   "fundo": "FII ADSH    ",
+   "fundo": "FII AJ MALLS",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -19,26 +19,26 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRADSHCTF009",
-    "paymentDate": "23/11/2026",
-    "rate": "0,03000000000",
-    "relatedTo": "OUTUBRO/2026",
+    "assetIssued": "BRAJFICTF001",
+    "paymentDate": "24/11/2026",
+    "rate": "0,06200000000",
+    "relatedTo": "10/2026/2026",
     "approvedOn": "16/11/2026",
-    "isinCode": "BRADSHCTF009",
+    "isinCode": "BRAJFICTF001",
     "label": "RENDIMENTO",
     "lastDatePrior": "16/11/2026",
     "remarks": ""
    }
   },
-  "ok": 135,
-  "falhas": 11,
+  "ok": 146,
+  "falhas": 0,
   "semRendimentos": 9,
   "itens": 0
  },
  "acoes": {
   "emissoras": 281,
   "amostra": {
-   "emissora": "ALPA",
+   "emissora": "AFLT",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -51,19 +51,19 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRALPAACNOR0",
-    "paymentDate": "30/12/2025",
-    "rate": "0,34284700000",
-    "relatedTo": "Anual/2025",
-    "approvedOn": "11/12/2025",
-    "isinCode": "BRALPAACNOR0",
+    "assetIssued": "BRAFLTACNOR1",
+    "paymentDate": "31/12/2026",
+    "rate": "0,15851704140",
+    "relatedTo": "Complementar/2026",
+    "approvedOn": "21/07/2026",
+    "isinCode": "BRAFLTACNOR1",
     "label": "DIVIDENDO",
-    "lastDatePrior": "16/12/2025",
+    "lastDatePrior": "24/07/2026",
     "remarks": ""
    }
   },
   "amostraBonificacao": {
-   "emissora": "ALPA",
+   "emissora": "AERI",
    "campos": [
     "assetIssued",
     "factor",
@@ -74,18 +74,18 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRALPAACNOR0",
-    "factor": "25,00000000000",
-    "approvedOn": "20/03/2019",
-    "isinCode": "BRALPAACNOR0",
-    "label": "BONIFICACAO",
-    "lastDatePrior": "20/03/2019",
+    "assetIssued": "BRAERIACNOR4",
+    "factor": "0,05000000000",
+    "approvedOn": "11/04/2024",
+    "isinCode": "BRAERIACNOR4",
+    "label": "GRUPAMENTO",
+    "lastDatePrior": "13/05/2024",
     "remarks": ""
    }
   },
-  "ok": 275,
-  "falhas": 6,
-  "semDividendos": 85,
+  "ok": 281,
+  "falhas": 0,
+  "semDividendos": 86,
   "itens": 0
  }
 }
