@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-01T00:51:40.901Z",
- "hora": 21,
+ "gerado": "2026-12-01T12:00:16.497Z",
+ "hora": 9,
  "fnet": {
-  "linhas": 956,
+  "linhas": 957,
   "avisos": 355,
   "relatorios": 169
  },
@@ -19,8 +19,7 @@
   "HGRE11:1397198",
   "HGRU11:1397196",
   "URPR11:1397195",
-  "PMLL11:1397096",
-  "TVRI11:1397014"
+  "PMLL11:1397096"
  ],
  "avisos_sem_ticker": [
   "FII ALMIRANT #1397939",
@@ -50,24 +49,25 @@
   "FII SURE #1397496"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 71,
+  "acoes": "não consultadas"
+ },
  "pendentes": [
-  "KNRI11",
-  "KNUQ11",
-  "KNCR11",
-  "KNRI11",
   "STRY11",
   "OUJP11",
   "HOFC11",
-  "VPPR11",
-  "HGLG11",
-  "HGRE11",
-  "HGRU11",
-  "URPR11",
-  "PMLL11"
+  "VPPR11"
  ],
- "desistiu": [
-  "TVRI11"
+ "novos": [
+  "HGLG11 Rendimento",
+  "HGRU11 Rendimento",
+  "KNCR11 Rendimento",
+  "KNUQ11 Rendimento",
+  "PMLL11 Rendimento",
+  "URPR11 Rendimento",
+  "HGRE11 Rendimento",
+  "TVRI11 Rendimento"
  ],
- "novos": [],
  "pdfs": 0
 }
