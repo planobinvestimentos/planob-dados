@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-01T15:00:19.375Z",
+ "gerado": "2026-12-01T15:07:34.436Z",
  "hora": 12,
  "fnet": {
   "linhas": 979,
@@ -34,11 +34,7 @@
   "FII KPRP #1397499",
   "FII VINCI IU #1397498"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 78,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "novos": [],
  "pdfs": 0
 }
