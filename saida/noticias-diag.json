@@ -1,31 +1,30 @@
 {
- "gerado": "2026-12-01T05:34:03.985Z",
+ "gerado": "2026-12-01T08:16:54.973Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
   "modelo": "claude-haiku-5-5",
   "parada": "end_turn",
   "blocos": [
-   "thinking",
    "text"
   ],
   "usado": {
-   "input_tokens": 1958,
+   "input_tokens": 17,
    "cache_creation_input_tokens": 0,
    "cache_read_input_tokens": 0,
    "cache_creation": {
     "ephemeral_5m_input_tokens": 0,
     "ephemeral_1h_input_tokens": 0
    },
-   "output_tokens": 2382,
+   "output_tokens": 4,
    "output_tokens_details": {
-    "thinking_tokens": 1718
+    "thinking_tokens": 0
    },
    "service_tier": "standard",
    "inference_geo": "global",
    "speed": "standard"
   },
-  "texto": "{\"titulo\":\"BlackRock informa aquisição de ações preferenciais classe B da Unipar Carbocloro\",\"resumo\":\"A BlackRock comunicou à Unipar Carbocloro a aquisição de ações preferenciais classe B, que passaram a somar 3.593.658 papéis, segundo comunicado da companhia.\",\"paragrafos\":[\"A Unipar Carbocloro S."
+  "texto": "ok"
  },
  "ia_teste": "ok: ok",
  "ipe": {
@@ -101,19 +100,18 @@
   "apos_juntar": 92
  },
  "itens": {
-  "novos": 8,
-  "enviados_agora": 8,
+  "novos": 0,
+  "enviados_agora": 0,
   "com_ia": 0,
   "ia_falhas": 0,
   "fora_do_filtro": 0,
-  "rotina_escondida": 1,
-  "materias": 6
+  "rotina_escondida": 0
  },
  "filtro": "sem filtro de lucro (todas as empresas)",
  "gasto_ia": {
   "mes": "2026-12",
-  "usd": 0.0081,
-  "chamadas": 7,
+  "usd": 0.0099,
+  "chamadas": 9,
   "teto_usd": 5
  },
  "recentes": [

@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-01T05:35:09.877Z",
+ "gerado": "2026-12-01T08:17:00.466Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 139,
  "top": {
@@ -76,14 +76,14 @@
  "fatos_sem_ticker": [
   "FII RDCI"
  ],
- "analisados": 1,
+ "analisados": 0,
  "sem_texto": 0,
  "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
  "reprovadas": [],
- "materias_novas": 1,
+ "materias_novas": 0,
  "telegram": {
-  "enviados": 1,
+  "enviados": 0,
   "erros": []
  }
 }
