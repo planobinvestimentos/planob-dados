@@ -1,13 +1,14 @@
 {
- "gerado": "2026-12-01T21:00:15.793Z",
+ "gerado": "2026-12-01T21:15:17.314Z",
  "hora": 18,
  "fnet": {
-  "linhas": 1008,
-  "avisos": 360,
-  "relatorios": 179
+  "linhas": 1018,
+  "avisos": 361,
+  "relatorios": 181
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FII ELDORADO #1398929",
   "FII PHBS PAX #1398902",
   "FII VIMO #1398822",
   "FII RBR PR #1398786",
@@ -31,14 +32,9 @@
   "FII BMLT #1397520",
   "Itaú Log CP Fundo de Investimento Imobiliário Responsabilidade Limitada #1397518",
   "FII CVFL #1397517",
-  "FII VGII #1397510",
-  "FII DVLP #1397509"
+  "FII VGII #1397510"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 78,
-  "acoes": "não consultadas"
- },
  "novos": [],
  "pdfs": 0
 }
