@@ -1,14 +1,12 @@
 {
- "gerado": "2026-12-01T18:00:16.545Z",
+ "gerado": "2026-12-01T18:15:14.882Z",
  "hora": 15,
  "fnet": {
   "linhas": 993,
   "avisos": 354,
   "relatorios": 179
  },
- "avisos_novos": [
-  "VCJR11:1398643"
- ],
+ "avisos_novos": [],
  "avisos_sem_ticker": [
   "FII RBR PR #1398635",
   "XP CDI 94 CRI II FUNDO DE INVESTIMENTO IMOBILIÁRIO #1398303",
@@ -37,10 +35,6 @@
   "FII VINCI IU #1397498"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 78,
-  "acoes": "não consultadas"
- },
  "novos": [],
  "pdfs": 0
 }
