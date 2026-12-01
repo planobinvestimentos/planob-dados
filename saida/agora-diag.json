@@ -1,13 +1,15 @@
 {
- "gerado": "2026-12-01T18:45:17.430Z",
- "hora": 15,
+ "gerado": "2026-12-01T19:00:18.063Z",
+ "hora": 16,
  "fnet": {
-  "linhas": 994,
-  "avisos": 354,
+  "linhas": 997,
+  "avisos": 356,
   "relatorios": 179
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FII CX RBRA2 #1398712",
+  "FII CX RBRAV #1398709",
   "FII RBR PR #1398635",
   "XP CDI 94 CRI II FUNDO DE INVESTIMENTO IMOBILIÁRIO #1398303",
   "FII ALMIRANT #1397939",
@@ -30,11 +32,13 @@
   "FII DVLP #1397509",
   "FII EDGE #1397506",
   "FII ILOG #1397505",
-  "FII KDLG #1397500",
-  "FII KPRP #1397499",
-  "FII VINCI IU #1397498"
+  "FII KDLG #1397500"
  ],
- "acoes_nesta_rodada": false,
+ "acoes_nesta_rodada": true,
+ "varredura": {
+  "fii": 78,
+  "acoes": 0
+ },
  "novos": [],
  "pdfs": 0
 }
