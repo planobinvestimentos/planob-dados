@@ -1,15 +1,15 @@
 {
- "gerado": "2026-12-01T20:45:15.044Z",
- "hora": 17,
+ "gerado": "2026-12-01T21:00:15.793Z",
+ "hora": 18,
  "fnet": {
-  "linhas": 1007,
+  "linhas": 1008,
   "avisos": 360,
   "relatorios": 179
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FII PHBS PAX #1398902",
   "FII VIMO #1398822",
-  "FII PHBS PAX #1398821",
   "FII RBR PR #1398786",
   "FII RBCAP LG #1398770",
   "FII CX RBRA2 #1398712",
@@ -35,6 +35,10 @@
   "FII DVLP #1397509"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 78,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
