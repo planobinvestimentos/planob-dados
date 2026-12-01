@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-01T11:29:42.995Z",
+ "gerado": "2026-12-01T12:00:33.767Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
@@ -9,16 +9,16 @@
    "thinking"
   ],
   "usado": {
-   "input_tokens": 3009,
+   "input_tokens": 1553,
    "cache_creation_input_tokens": 0,
    "cache_read_input_tokens": 0,
    "cache_creation": {
     "ephemeral_5m_input_tokens": 0,
     "ephemeral_1h_input_tokens": 0
    },
-   "output_tokens": 4000,
+   "output_tokens": 1500,
    "output_tokens_details": {
-    "thinking_tokens": 4000
+    "thinking_tokens": 1500
    },
    "service_tier": "standard",
    "inference_geo": "global",
@@ -88,44 +88,109 @@
   "novos": 0
  },
  "enet": {
-  "linhas": 1217,
-  "na_janela_e_categorias": 95,
+  "linhas": 1222,
+  "na_janela_e_categorias": 96,
   "sem_cnpj": 19,
-  "entrega_mais_recente": "20261201 01/12/2026 08:22",
+  "entrega_mais_recente": "20261201 01/12/2026 08:59",
   "tentativa": 1
  },
  "fontes": {
-  "enet": 95,
+  "enet": 96,
   "ipe": 42,
-  "apos_juntar": 97
+  "apos_juntar": 98
  },
  "itens": {
-  "novos": 4,
-  "enviados_agora": 4,
+  "novos": 1,
+  "enviados_agora": 1,
   "com_ia": 0,
-  "ia_falhas": 0,
+  "ia_falhas": 1,
   "fora_do_filtro": 0,
   "rotina_escondida": 0,
-  "materias": 1
+  "materias": 0
  },
  "filtro": "sem filtro de lucro (todas as empresas)",
- "materia_erro": "IA (claude-haiku-5-5) respondeu sem texto (parada: max_tokens, blocos: thinking)",
  "materias_reprovadas": [
   {
-   "prot": "1595214",
-   "empresa": "OCEANPACT SERVICOS MARITIMOS S.A.",
+   "prot": "1595244",
+   "empresa": "TELEFÔNICA BRASIL S.A",
    "numeros_fora_do_documento": [
-    "12"
+    "2027"
    ]
   }
  ],
+ "ia_erro": "IA (claude-haiku-5-5) respondeu sem texto (parada: max_tokens, blocos: thinking)",
  "gasto_ia": {
   "mes": "2026-12",
-  "usd": 0.0166,
-  "chamadas": 17,
+  "usd": 0.0191,
+  "chamadas": 20,
   "teto_usd": 5
  },
  "recentes": [
+  {
+   "h": "08:59",
+   "emp": "METALURGICA GERDAU S.A.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Mudança de Auditor Independente Ciclo 2027",
+   "d": "2026-12-01",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "00865-6",
+   "c5": "20261201 01/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:57",
+   "emp": "GERDAU S.A.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Mudança de Auditor Independente Ciclo 2027",
+   "d": "2026-12-01",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "00398-0",
+   "c5": "20261201 01/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:53",
+   "emp": "GERDAU S.A.",
+   "cat": "Reunião da Administração",
+   "tipo": "Conselho de Administração",
+   "ass": "Alteração moeda de apresentação 20-F",
+   "d": "2026-12-01",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "00398-0",
+   "c5": "20261130 30/11/2026 13:01",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:50",
+   "emp": "GERDAU S.A.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Alteração moeda de apresentação 20-F",
+   "d": "2026-12-01",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "00398-0",
+   "c5": "20261201 01/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:31",
+   "emp": "TELEFÔNICA BRASIL S.A",
+   "cat": "Aviso aos Acionistas",
+   "tipo": "Outros avisos",
+   "ass": "Dividendos/Juros sobre Capital Próprio",
+   "d": "2026-12-01",
+   "st": "NOVO",
+   "c0": "01767-1",
+   "c5": "20261201 01/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
   {
    "h": "08:22",
    "emp": "OCEANPACT SERVICOS MARITIMOS S.A.",
@@ -146,7 +211,7 @@
    "tipo": "Apresentações a analistas/agentes do mercado",
    "ass": "Apresentação sobre Aquisição da ABC Cargas",
    "d": "2026-12-01",
-   "st": "NOVO",
+   "st": "ja_enviado_antes",
    "c0": "02080-0",
    "c5": "20261201 01/12/2026",
    "c8": "1",
@@ -159,7 +224,7 @@
    "tipo": "-",
    "ass": "Pedido de Suspensão da AGC e de Convolação da Recuperação Judicial em Falência",
    "d": "2026-12-01",
-   "st": "NOVO",
+   "st": "ja_enviado_antes",
    "c0": "01542-3",
    "c5": "20261201 01/12/2026",
    "c8": "1",
@@ -497,7 +562,7 @@
    "tipo": "-",
    "ass": "Atualização do Guidance Operacional",
    "d": "2026-12-01",
-   "st": "NOVO",
+   "st": "ja_enviado_antes",
    "c0": "02595-0",
    "c5": "20261201 01/12/2026",
    "c8": "1",
@@ -510,7 +575,7 @@
    "tipo": "-",
    "ass": "Taxa de Ocupação - 2027",
    "d": "2026-12-01",
-   "st": "NOVO",
+   "st": "ja_enviado_antes",
    "c0": "02553-4",
    "c5": "20261201 01/12/2026",
    "c8": "1",
