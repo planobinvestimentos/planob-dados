@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-02T23:00:18.085Z",
+ "gerado": "2026-12-02T23:15:16.206Z",
  "hora": 20,
  "fnet": {
   "linhas": 1019,
@@ -26,11 +26,7 @@
   "FII CX RBRAV #1398709",
   "XP CDI 94 CRI II FUNDO DE INVESTIMENTO IMOBILIÁRIO #1398303"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 79,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "novos": [],
- "pdfs": 1
+ "pdfs": 0
 }
