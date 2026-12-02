@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-01T21:00:16.683Z",
- "hoje": "2026-12-01",
- "hora": 18,
- "contratos": 43,
+ "gerado": "2026-12-02T14:00:16.553Z",
+ "hoje": "2026-12-02",
+ "hora": 11,
+ "contratos": 42,
  "vertices": 9,
  "parado": {
   "contratos": 9,
@@ -11,6 +11,6 @@
   "semVariacao": false,
   "parado": false
  },
- "mensagem_chars": 671,
- "resultado": "edição das 18h enviada (9 vencimentos)"
+ "mensagem_chars": 670,
+ "resultado": "edição das 11h enviada (9 vencimentos)"
 }
