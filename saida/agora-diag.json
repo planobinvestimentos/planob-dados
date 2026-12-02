@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-02T21:00:17.048Z",
+ "gerado": "2026-12-02T21:15:17.759Z",
  "hora": 18,
  "fnet": {
-  "linhas": 986,
+  "linhas": 993,
   "avisos": 346,
-  "relatorios": 166
+  "relatorios": 167
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
@@ -27,10 +27,6 @@
   "XP CDI 94 CRI II FUNDO DE INVESTIMENTO IMOBILIÁRIO #1398303"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 79,
-  "acoes": "não consultadas"
- },
  "novos": [],
- "pdfs": 0
+ "pdfs": 1
 }
