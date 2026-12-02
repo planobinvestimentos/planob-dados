@@ -1,13 +1,14 @@
 {
- "gerado": "2026-12-02T19:30:18.565Z",
+ "gerado": "2026-12-02T19:45:23.220Z",
  "hora": 16,
  "fnet": {
-  "linhas": 964,
-  "avisos": 341,
-  "relatorios": 164
+  "linhas": 966,
+  "avisos": 342,
+  "relatorios": 165
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "MAUÁ CAPITAL MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA #1399752",
   "FII RTEL #1399748",
   "FII IMOB III #1399633",
   "LOTUS TOWER II FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1399601",
