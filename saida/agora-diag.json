@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-02T00:15:17.238Z",
- "hora": 21,
+ "gerado": "2026-12-02T12:00:19.350Z",
+ "hora": 9,
  "fnet": {
-  "linhas": 1052,
-  "avisos": 361,
-  "relatorios": 188
+  "linhas": 939,
+  "avisos": 340,
+  "relatorios": 158
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
@@ -15,26 +15,13 @@
   "FII RBCAP LG #1398770",
   "FII CX RBRA2 #1398712",
   "FII CX RBRAV #1398709",
-  "XP CDI 94 CRI II FUNDO DE INVESTIMENTO IMOBILIÁRIO #1398303",
-  "FII ALMIRANT #1397939",
-  "FII SPTW PAX #1397723",
-  "FII VECT REN #1397720",
-  "FII VIC DES #1397714",
-  "FII SOLARIUM #1397711",
-  "FII OCTO #1397683",
-  "XP HABITAT FUNDO DE INVESTIMENTO IMOBILIÁRIO #1397622",
-  "FII STARX #1397613",
-  "FII KNPL #1397543",
-  "FII ICDI #1397541",
-  "KINEA CRÉDITO RESIDENCIAL PULVERIZADO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1397531",
-  "CLEAR FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE  LIMITADA #1397525",
-  "FII BSLT #1397522",
-  "FII BMLT #1397520",
-  "Itaú Log CP Fundo de Investimento Imobiliário Responsabilidade Limitada #1397518",
-  "FII CVFL #1397517",
-  "FII VGII #1397510"
+  "XP CDI 94 CRI II FUNDO DE INVESTIMENTO IMOBILIÁRIO #1398303"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 79,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
