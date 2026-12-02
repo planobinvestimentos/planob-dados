@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-02T16:30:48.759Z",
+ "gerado": "2026-12-02T17:07:49.890Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
@@ -88,10 +88,10 @@
   "novos": 0
  },
  "enet": {
-  "linhas": 1542,
+  "linhas": 1544,
   "na_janela_e_categorias": 104,
-  "sem_cnpj": 36,
-  "entrega_mais_recente": "20261202 02/12/2026 13:23",
+  "sem_cnpj": 37,
+  "entrega_mais_recente": "20261202 02/12/2026 14:04",
   "tentativa": 1
  },
  "fontes": {
@@ -111,10 +111,36 @@
  "gasto_ia": {
   "mes": "2026-12",
   "usd": 0.0433,
-  "chamadas": 45,
+  "chamadas": 46,
   "teto_usd": 5
  },
  "recentes": [
+  {
+   "h": "14:04",
+   "emp": "VIBRA ENERGIA S.A.",
+   "cat": "Calendário de Eventos Corporativos",
+   "tipo": "-",
+   "ass": "",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02429-5",
+   "c5": "20271231 31/12/2027",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "13:37",
+   "emp": "EDF BRASIL HIDRO PARTICIPACOES S.A",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Oferta Pública de Distribuição da 3a Emissão de Debêntures",
+   "d": "2026-12-02",
+   "st": "sem_cnpj",
+   "c0": "91785-9",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
   {
    "h": "13:23",
    "emp": "CIA SANEAMENTO BASICO EST SAO PAULO",
@@ -195,19 +221,6 @@
   },
   {
    "h": "13:18",
-   "emp": "WABTEC CORP",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "4",
-   "d": "2026-12-02",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05432-1",
-   "c5": "20261202 02/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "13:18",
    "emp": "TELADOC HEALTH INC",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -280,6 +293,19 @@
    "d": "2026-12-02",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05893-9",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "13:18",
+   "emp": "WABTEC CORP",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05432-1",
    "c5": "20261202 02/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -819,19 +845,6 @@
   },
   {
    "h": "12:16",
-   "emp": "WELLS FARGO & COMPANY",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "424B2",
-   "d": "2026-12-02",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05013-0",
-   "c5": "20261202 02/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "12:16",
    "emp": "CITIGROUP INC.",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -839,6 +852,19 @@
    "d": "2026-12-02",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05010-5",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:16",
+   "emp": "WELLS FARGO & COMPANY",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "424B2",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05013-0",
    "c5": "20261202 02/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -1645,32 +1671,6 @@
    "d": "2026-12-02",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05005-9",
-   "c5": "20261202 02/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "08:17",
-   "emp": "OKTA INC",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "10-Q",
-   "d": "2026-12-02",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05628-6",
-   "c5": "20261202 02/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "08:17",
-   "emp": "NEWS CORP",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "8-K",
-   "d": "2026-12-02",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05492-5",
    "c5": "20261202 02/12/2026",
    "c8": "1",
    "c9": "AP"
