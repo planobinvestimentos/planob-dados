@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-01T18:01:02.683Z",
+ "gerado": "2026-12-02T10:25:01.820Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 139,
  "top": {
@@ -59,32 +59,42 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 520,
+  "linhas_vistas": 586,
   "categorias": {
-   "Aviso aos Cotistas - Estruturado": 209,
+   "Aviso aos Cotistas - Estruturado": 220,
    "Aviso aos Cotistas": 123,
-   "Relatórios": 59,
-   "Comunicado ao Mercado": 56,
-   "Assembleia": 26,
-   "Informes Periódicos": 13,
-   "Oferta Pública de Distribuição de Cotas": 11,
-   "Regulamento": 10
+   "Relatórios": 68,
+   "Comunicado ao Mercado": 63,
+   "Assembleia": 41,
+   "Informes Periódicos": 17,
+   "Oferta Pública de Distribuição de Cotas": 15,
+   "Fato Relevante": 13
   },
-  "fatos_relevantes": 4,
-  "de_fiis_liquidos": 2
+  "fatos_relevantes": 13,
+  "de_fiis_liquidos": 6
  },
  "fatos_sem_ticker": [
+  "FII ALIANZAC",
+  "FII RBR PR",
+  "FII ZAGH",
+  "FII MCMV",
+  "SPX PORTFÓLIO ALFA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
   "FII BRGL",
   "FII RDCI"
  ],
- "analisados": 0,
+ "analisados": 3,
  "sem_texto": 0,
  "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
- "reprovadas": [],
- "materias_novas": 0,
+ "reprovadas": [
+  {
+   "id": 1399096,
+   "erro": "resposta da IA sem JSON"
+  }
+ ],
+ "materias_novas": 3,
  "telegram": {
-  "enviados": 0,
+  "enviados": 3,
   "erros": []
  }
 }
