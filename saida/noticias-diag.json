@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-02T14:46:33.097Z",
+ "gerado": "2026-12-02T15:01:11.807Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
@@ -88,16 +88,16 @@
   "novos": 0
  },
  "enet": {
-  "linhas": 1479,
-  "na_janela_e_categorias": 103,
-  "sem_cnpj": 32,
-  "entrega_mais_recente": "20261202 02/12/2026 11:18",
+  "linhas": 1484,
+  "na_janela_e_categorias": 104,
+  "sem_cnpj": 34,
+  "entrega_mais_recente": "20261202 02/12/2026 11:55",
   "tentativa": 1
  },
  "fontes": {
-  "enet": 103,
+  "enet": 104,
   "ipe": 28,
-  "apos_juntar": 105
+  "apos_juntar": 106
  },
  "itens": {
   "novos": 0,
@@ -111,10 +111,75 @@
  "gasto_ia": {
   "mes": "2026-12",
   "usd": 0.0433,
-  "chamadas": 43,
+  "chamadas": 44,
   "teto_usd": 5
  },
  "recentes": [
+  {
+   "h": "11:55",
+   "emp": "ALFA HOLDINGS S.A.",
+   "cat": "Valores Mobiliários Negociados e Detidos",
+   "tipo": "Posição Consolidada",
+   "ass": "",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "00995-4",
+   "c5": "20261101 11/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "11:53",
+   "emp": "DOHLER S.A.",
+   "cat": "Valores Mobiliários Negociados e Detidos",
+   "tipo": "Posição Consolidada",
+   "ass": "",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "00520-7",
+   "c5": "20261101 11/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "11:52",
+   "emp": "KB FINANCIAL GROUP INC",
+   "cat": "Aviso aos Acionistas",
+   "tipo": "Outros avisos",
+   "ass": "Dividendo",
+   "d": "2026-12-02",
+   "st": "sem_cnpj",
+   "c0": "05683-9",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "11:52",
+   "emp": "TOYOTA MOTOR CORP.",
+   "cat": "Aviso aos Acionistas",
+   "tipo": "Outros avisos",
+   "ass": "Dividendo",
+   "d": "2026-12-02",
+   "st": "sem_cnpj",
+   "c0": "05251-5",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "11:49",
+   "emp": "J&F S.A.",
+   "cat": "Fato Relevante",
+   "tipo": "-",
+   "ass": "Closing Venda Flora e Canal Rural",
+   "d": "2026-12-02",
+   "st": "sem_ticker_para_o_cnpj",
+   "c0": "02814-2",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
   {
    "h": "11:18",
    "emp": "TREVISA INVESTIMENTOS S.A.",
@@ -130,19 +195,6 @@
   },
   {
    "h": "11:16",
-   "emp": "JPMORGAN CHASE & CO.",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "424B2",
-   "d": "2026-12-02",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05057-1",
-   "c5": "20261202 02/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "11:16",
    "emp": "CITIGROUP INC.",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -150,6 +202,32 @@
    "d": "2026-12-02",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05010-5",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "11:16",
+   "emp": "NATWEST GROUP PLC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "6-K",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05697-9",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "11:16",
+   "emp": "JPMORGAN CHASE & CO.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "424B2",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05057-1",
    "c5": "20261202 02/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -176,19 +254,6 @@
    "d": "2026-12-02",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05053-9",
-   "c5": "20261202 02/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "11:16",
-   "emp": "NATWEST GROUP PLC",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "6-K",
-   "d": "2026-12-02",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05697-9",
    "c5": "20261202 02/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -299,32 +364,6 @@
   },
   {
    "h": "10:17",
-   "emp": "AFLAC INC",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "4",
-   "d": "2026-12-02",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05265-5",
-   "c5": "20261202 02/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "10:17",
-   "emp": "ARGENX SE",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "6-K",
-   "d": "2026-12-02",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05649-9",
-   "c5": "20261202 02/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "10:17",
    "emp": "ALEXANDRIA REAL ESTATE EQUITIES INC",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -345,6 +384,32 @@
    "d": "2026-12-02",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05310-4",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:17",
+   "emp": "AFLAC INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05265-5",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:17",
+   "emp": "ARGENX SE",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "6-K",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05649-9",
    "c5": "20261202 02/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -845,6 +910,19 @@
   },
   {
    "h": "08:17",
+   "emp": "OKTA INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "10-Q",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05628-6",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:17",
    "emp": "NEWS CORP",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -871,32 +949,6 @@
   },
   {
    "h": "08:17",
-   "emp": "AEGON LTD.",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "6-K",
-   "d": "2026-12-02",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05647-2",
-   "c5": "20261202 02/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "08:17",
-   "emp": "OKTA INC",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "10-Q",
-   "d": "2026-12-02",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05628-6",
-   "c5": "20261202 02/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "08:17",
    "emp": "RYANAIR HOLDINGS PLC",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -917,6 +969,19 @@
    "d": "2026-12-02",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05672-3",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:17",
+   "emp": "AEGON LTD.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "6-K",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05647-2",
    "c5": "20261202 02/12/2026",
    "c8": "1",
    "c9": "AP"
