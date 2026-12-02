@@ -1,8 +1,8 @@
 {
- "gerado": "2026-11-28T18:22:30.981Z",
- "consultados": 970,
- "com_dados": 385,
- "sem_dados": 333,
+ "gerado": "2026-12-02T08:10:55.832Z",
+ "consultados": 967,
+ "com_dados": 383,
+ "sem_dados": 332,
  "erros": 0,
  "exemplos_erro": [],
  "exemplos_sem_dados": [
@@ -29,8 +29,8 @@
   "AXIA7",
   "AZEV3",
   "AZEV4",
-  "AZTE3",
   "AZUL3",
+  "AZTE3",
   "AZUL97",
   "AZUL98",
   "AZUL99",
