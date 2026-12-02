@@ -1,41 +1,41 @@
 {
- "gerado": "2026-12-02T14:30:56.667Z",
+ "gerado": "2026-12-02T17:30:31.099Z",
  "hoje": "2026-12-02",
- "hora": "11:30",
+ "hora": "14:30",
  "modo": "lote",
  "pregao": {
-  "comparaveis": 77,
+  "comparaveis": 78,
   "iguais": 1
  },
  "setores": {
   "achados": {
    "ICON": {
-    "v": -0.8844510840473503,
+    "v": -1.2444590609004804,
     "s": "BMFBOVESPA:ICON",
     "origem": "simbolo"
    },
    "IEEX": {
-    "v": 0.0180050097774819,
+    "v": -0.2577229613374996,
     "s": "BMFBOVESPA:IEEX",
     "origem": "simbolo"
    },
    "INDX": {
-    "v": -0.030605580040382444,
+    "v": -0.3872397677337027,
     "s": "BMFBOVESPA:INDX",
     "origem": "simbolo"
    },
    "IMOB": {
-    "v": -1.3445500153247927,
+    "v": -2.04061879950315,
     "s": "BMFBOVESPA:IMOB",
     "origem": "simbolo"
    },
    "IFNC": {
-    "v": -0.7986494023838109,
+    "v": -1.5044673741278305,
     "s": "BMFBOVESPA:IFNC",
     "origem": "simbolo"
    },
    "IMAT": {
-    "v": -0.2423333796459348,
+    "v": -2.3593577842328206,
     "s": "BMFBOVESPA:IMAT",
     "origem": "simbolo"
    }
@@ -79,5 +79,5 @@
   "dolar"
  ],
  "falhas": [],
- "resultado": "painel das 11h30 enviado (setores, cripto, commodities, dolar)"
+ "resultado": "painel das 14h30 enviado (setores, cripto, commodities, dolar)"
 }
