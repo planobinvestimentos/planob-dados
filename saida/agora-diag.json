@@ -1,13 +1,14 @@
 {
- "gerado": "2026-12-02T19:15:17.054Z",
+ "gerado": "2026-12-02T19:30:18.565Z",
  "hora": 16,
  "fnet": {
-  "linhas": 963,
-  "avisos": 340,
+  "linhas": 964,
+  "avisos": 341,
   "relatorios": 164
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FII RTEL #1399748",
   "FII IMOB III #1399633",
   "LOTUS TOWER II FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1399601",
   "FII LOTUS TOWER FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1399600",
