@@ -1,31 +1,30 @@
 {
- "gerado": "2026-12-02T12:56:12.175Z",
+ "gerado": "2026-12-02T14:46:33.097Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
   "modelo": "claude-haiku-5-5",
   "parada": "end_turn",
   "blocos": [
-   "thinking",
    "text"
   ],
   "usado": {
-   "input_tokens": 1377,
+   "input_tokens": 17,
    "cache_creation_input_tokens": 0,
    "cache_read_input_tokens": 0,
    "cache_creation": {
     "ephemeral_5m_input_tokens": 0,
     "ephemeral_1h_input_tokens": 0
    },
-   "output_tokens": 1980,
+   "output_tokens": 4,
    "output_tokens_details": {
-    "thinking_tokens": 1513
+    "thinking_tokens": 0
    },
    "service_tier": "standard",
    "inference_geo": "global",
    "speed": "standard"
   },
-  "texto": "{\"titulo\":\"HBR Realty informa fechamento da parcela remanescente de negociação de empreendimentos\",\"resumo\":\"A HBR Realty informou o fechamento da parcela restante da negociação de empreendimentos com o fundo SPX Portfólio Alfa, com pagamento à vista de R$ 104,1 milhões.\",\"paragrafos\":[\"Em comunicad"
+  "texto": "ok"
  },
  "ia_teste": "ok: ok",
  "ipe": {
@@ -89,10 +88,10 @@
   "novos": 0
  },
  "enet": {
-  "linhas": 1458,
+  "linhas": 1479,
   "na_janela_e_categorias": 103,
-  "sem_cnpj": 31,
-  "entrega_mais_recente": "20261202 02/12/2026 09:52",
+  "sem_cnpj": 32,
+  "entrega_mais_recente": "20261202 02/12/2026 11:18",
   "tentativa": 1
  },
  "fontes": {
@@ -101,32 +100,294 @@
   "apos_juntar": 105
  },
  "itens": {
-  "novos": 2,
-  "enviados_agora": 2,
+  "novos": 0,
+  "enviados_agora": 0,
   "com_ia": 0,
   "ia_falhas": 0,
   "fora_do_filtro": 0,
-  "rotina_escondida": 0,
-  "materias": 1
+  "rotina_escondida": 0
  },
  "filtro": "sem filtro de lucro (todas as empresas)",
- "materias_reprovadas": [
-  {
-   "prot": "1595801",
-   "empresa": "HBR REALTY EMPREENDIMENTOS IMOBILIARIOS S/A",
-   "numeros_fora_do_documento": [
-    "12",
-    "3"
-   ]
-  }
- ],
  "gasto_ia": {
   "mes": "2026-12",
   "usd": 0.0433,
-  "chamadas": 42,
+  "chamadas": 43,
   "teto_usd": 5
  },
  "recentes": [
+  {
+   "h": "11:18",
+   "emp": "TREVISA INVESTIMENTOS S.A.",
+   "cat": "Calendário de Eventos Corporativos",
+   "tipo": "-",
+   "ass": "",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "00819-2",
+   "c5": "20271231 31/12/2027",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "11:16",
+   "emp": "JPMORGAN CHASE & CO.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "424B2",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05057-1",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "11:16",
+   "emp": "CITIGROUP INC.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "424B2",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05010-5",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "11:16",
+   "emp": "DEFI TECHNOLOGIES INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "6-K",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05943-6",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "11:16",
+   "emp": "VTEX",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "6-K",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05053-9",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "11:16",
+   "emp": "NATWEST GROUP PLC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "6-K",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05697-9",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:55",
+   "emp": "DIBENS LEASING S.A. - ARREND.MERCANTIL",
+   "cat": "Ato Homologatório emitido pelo Banco Central",
+   "tipo": "-",
+   "ass": "Eleição de Diretor(a)",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "01421-4",
+   "c5": "20261124 24/11/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:53",
+   "emp": "ITAU UNIBANCO HOLDING S.A.",
+   "cat": "Ato Homologatório emitido pelo Banco Central",
+   "tipo": "-",
+   "ass": "Eleição de Diretor(a)",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "01934-8",
+   "c5": "20261124 24/11/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:53",
+   "emp": "MASTERCARD INCORPORATED",
+   "cat": "Aviso aos Acionistas",
+   "tipo": "Outros avisos",
+   "ass": "Aviso provisório",
+   "d": "2026-12-02",
+   "st": "sem_cnpj",
+   "c0": "05025-3",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:52",
+   "emp": "TEGRA INCORPORADORA S.A.",
+   "cat": "Valores Mobiliários Negociados e Detidos",
+   "tipo": "Posição Consolidada",
+   "ass": "",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02584-4",
+   "c5": "20261101 11/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:43",
+   "emp": "ORIGEM ENERGIA S.A.",
+   "cat": "Assembleia",
+   "tipo": "AGE",
+   "ass": "AGE rerratificação objeto social filial",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02722-7",
+   "c5": "20291127 27/11/2029 16:00",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:39",
+   "emp": "CIA ENERGETICA DE BRASILIA",
+   "cat": "Reunião da Administração",
+   "tipo": "Conselho de Administração",
+   "ass": "1. Deliberar acerca da minuta de Norma de Submissão de Matérias ao Conselho de Administraç",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "01445-1",
+   "c5": "20261125 25/11/2026 14:30",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:24",
+   "emp": "FOZ DO RIO CLARO ENERGIA S.A.",
+   "cat": "Valores Mobiliários Negociados e Detidos",
+   "tipo": "Posição Consolidada",
+   "ass": "",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02669-7",
+   "c5": "20261101 11/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:18",
+   "emp": "COMPANHIA ENERGÉTICA SINOP S/A",
+   "cat": "Valores Mobiliários Negociados e Detidos",
+   "tipo": "Posição Consolidada",
+   "ass": "",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02415-5",
+   "c5": "20261101 11/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:17",
+   "emp": "AFLAC INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05265-5",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:17",
+   "emp": "ARGENX SE",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "6-K",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05649-9",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:17",
+   "emp": "ALEXANDRIA REAL ESTATE EQUITIES INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "8-K",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05525-5",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:17",
+   "emp": "INVESCO LTD",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05310-4",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:16",
+   "emp": "JPMORGAN CHASE & CO.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "424B2",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05057-1",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:14",
+   "emp": "BCO ESTADO DO RIO GRANDE DO SUL S.A.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Apresentações a analistas/agentes do mercado",
+   "ass": "Apresentação Institucional 3T26",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "00121-0",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:08",
+   "emp": "VIBRA ENERGIA S.A.",
+   "cat": "Relatório Proventos",
+   "tipo": "-",
+   "ass": "",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02429-5",
+   "c5": "20261201 12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
   {
    "h": "09:52",
    "emp": "FERREIRA GOMES ENERGIA S.A.",
@@ -168,19 +429,6 @@
   },
   {
    "h": "09:29",
-   "emp": "CIA PARANAENSE DE ENERGIA - COPEL",
-   "cat": "Calendário de Eventos Corporativos",
-   "tipo": "-",
-   "ass": "",
-   "d": "2026-12-02",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "01431-1",
-   "c5": "20271231 31/12/2027",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "09:29",
    "emp": "VESTE S.A. ESTILO",
    "cat": "Assembleia",
    "tipo": "AGDEB",
@@ -189,6 +437,19 @@
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "02144-0",
    "c5": "20261210 10/12/2026 14:00",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "09:29",
+   "emp": "CIA PARANAENSE DE ENERGIA - COPEL",
+   "cat": "Calendário de Eventos Corporativos",
+   "tipo": "-",
+   "ass": "",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "01431-1",
+   "c5": "20271231 31/12/2027",
    "c8": "1",
    "c9": "AP"
   },
@@ -212,8 +473,21 @@
    "tipo": "-",
    "ass": "Apresentação de Novo Modificativo ao Plano de Recuperação Judicial",
    "d": "2026-12-02",
-   "st": "NOVO",
+   "st": "ja_enviado_antes",
    "c0": "01542-3",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "09:22",
+   "emp": "HBR REALTY EMPREENDIMENTOS IMOBILIARIOS S/A",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Liquidação venda de ativo",
+   "d": "2026-12-02",
+   "st": "ja_enviado_antes",
+   "c0": "02540-2",
    "c5": "20261202 02/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -227,19 +501,6 @@
    "d": "2026-12-02",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "01431-1",
-   "c5": "20261202 02/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "09:22",
-   "emp": "HBR REALTY EMPREENDIMENTOS IMOBILIARIOS S/A",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "Liquidação venda de ativo",
-   "d": "2026-12-02",
-   "st": "NOVO",
-   "c0": "02540-2",
    "c5": "20261202 02/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -324,19 +585,6 @@
   },
   {
    "h": "09:16",
-   "emp": "TRIP.COM GROUP LIMITED",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "6-K",
-   "d": "2026-12-02",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05234-5",
-   "c5": "20261202 02/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "09:16",
    "emp": "LLOYDS BANKING GROUP PLC",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -344,6 +592,19 @@
    "d": "2026-12-02",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05686-3",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "09:16",
+   "emp": "TRIP.COM GROUP LIMITED",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "6-K",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05234-5",
    "c5": "20261202 02/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -532,6 +793,19 @@
   },
   {
    "h": "08:17",
+   "emp": "KEYSIGHT TECHNOLOGIES INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05400-3",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:17",
    "emp": "TRIP.COM GROUP LIMITED",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -571,19 +845,6 @@
   },
   {
    "h": "08:17",
-   "emp": "OKTA INC",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "10-Q",
-   "d": "2026-12-02",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05628-6",
-   "c5": "20261202 02/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "08:17",
    "emp": "NEWS CORP",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -610,13 +871,26 @@
   },
   {
    "h": "08:17",
-   "emp": "KEYSIGHT TECHNOLOGIES INC",
+   "emp": "AEGON LTD.",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "4",
+   "ass": "6-K",
    "d": "2026-12-02",
    "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05400-3",
+   "c0": "05647-2",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:17",
+   "emp": "OKTA INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "10-Q",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05628-6",
    "c5": "20261202 02/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -643,19 +917,6 @@
    "d": "2026-12-02",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05672-3",
-   "c5": "20261202 02/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "08:17",
-   "emp": "AEGON LTD.",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "6-K",
-   "d": "2026-12-02",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05647-2",
    "c5": "20261202 02/12/2026",
    "c8": "1",
    "c9": "AP"
