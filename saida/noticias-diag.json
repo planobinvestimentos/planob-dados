@@ -1,30 +1,31 @@
 {
- "gerado": "2026-12-02T12:00:34.275Z",
+ "gerado": "2026-12-02T12:56:12.175Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
   "modelo": "claude-haiku-5-5",
   "parada": "end_turn",
   "blocos": [
+   "thinking",
    "text"
   ],
   "usado": {
-   "input_tokens": 17,
+   "input_tokens": 1377,
    "cache_creation_input_tokens": 0,
    "cache_read_input_tokens": 0,
    "cache_creation": {
     "ephemeral_5m_input_tokens": 0,
     "ephemeral_1h_input_tokens": 0
    },
-   "output_tokens": 4,
+   "output_tokens": 1980,
    "output_tokens_details": {
-    "thinking_tokens": 0
+    "thinking_tokens": 1513
    },
    "service_tier": "standard",
    "inference_geo": "global",
    "speed": "standard"
   },
-  "texto": "ok"
+  "texto": "{\"titulo\":\"HBR Realty informa fechamento da parcela remanescente de negociação de empreendimentos\",\"resumo\":\"A HBR Realty informou o fechamento da parcela restante da negociação de empreendimentos com o fundo SPX Portfólio Alfa, com pagamento à vista de R$ 104,1 milhões.\",\"paragrafos\":[\"Em comunicad"
  },
  "ia_teste": "ok: ok",
  "ipe": {
@@ -88,33 +89,291 @@
   "novos": 0
  },
  "enet": {
-  "linhas": 1439,
-  "na_janela_e_categorias": 101,
-  "sem_cnpj": 30,
-  "entrega_mais_recente": "20261202 02/12/2026 08:59",
+  "linhas": 1458,
+  "na_janela_e_categorias": 103,
+  "sem_cnpj": 31,
+  "entrega_mais_recente": "20261202 02/12/2026 09:52",
   "tentativa": 1
  },
  "fontes": {
-  "enet": 101,
+  "enet": 103,
   "ipe": 28,
-  "apos_juntar": 103
+  "apos_juntar": 105
  },
  "itens": {
-  "novos": 0,
-  "enviados_agora": 0,
+  "novos": 2,
+  "enviados_agora": 2,
   "com_ia": 0,
   "ia_falhas": 0,
   "fora_do_filtro": 0,
-  "rotina_escondida": 0
+  "rotina_escondida": 0,
+  "materias": 1
  },
  "filtro": "sem filtro de lucro (todas as empresas)",
+ "materias_reprovadas": [
+  {
+   "prot": "1595801",
+   "empresa": "HBR REALTY EMPREENDIMENTOS IMOBILIARIOS S/A",
+   "numeros_fora_do_documento": [
+    "12",
+    "3"
+   ]
+  }
+ ],
  "gasto_ia": {
   "mes": "2026-12",
-  "usd": 0.0393,
-  "chamadas": 38,
+  "usd": 0.0433,
+  "chamadas": 42,
   "teto_usd": 5
  },
  "recentes": [
+  {
+   "h": "09:52",
+   "emp": "FERREIRA GOMES ENERGIA S.A.",
+   "cat": "Valores Mobiliários Negociados e Detidos",
+   "tipo": "Posição Consolidada",
+   "ass": "",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02297-7",
+   "c5": "20261101 11/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "09:47",
+   "emp": "BIO-TECHNE CORPORATION",
+   "cat": "Aviso aos Acionistas",
+   "tipo": "Outros avisos",
+   "ass": "FUSÃO E ENCERRAMENTO DO PROGRAMA DE BDR – TRATAMENTO DAS POSIÇÕES DE BDR",
+   "d": "2026-12-02",
+   "st": "sem_cnpj",
+   "c0": "05600-6",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "09:30",
+   "emp": "JOHNSON & JOHNSON",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Comunicado ao Mercado",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05035-0",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "09:29",
+   "emp": "CIA PARANAENSE DE ENERGIA - COPEL",
+   "cat": "Calendário de Eventos Corporativos",
+   "tipo": "-",
+   "ass": "",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "01431-1",
+   "c5": "20271231 31/12/2027",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "09:29",
+   "emp": "VESTE S.A. ESTILO",
+   "cat": "Assembleia",
+   "tipo": "AGDEB",
+   "ass": "Edital de 2ª Convocação da Assembleia Geral de Debenturistas da 12ª Emissão de Debêntures",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02144-0",
+   "c5": "20261210 10/12/2026 14:00",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "09:23",
+   "emp": "FASA S.A.",
+   "cat": "Informações de Companhias em Recuperação Judicial ou Extrajudicial",
+   "tipo": "Plano de Recuperação",
+   "ass": "MODIFICATIVO AO PLANO DE RECUPERAÇÃO JUDICIAL",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "01542-3",
+   "c5": "20261201 01/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "09:23",
+   "emp": "FASA S.A.",
+   "cat": "Fato Relevante",
+   "tipo": "-",
+   "ass": "Apresentação de Novo Modificativo ao Plano de Recuperação Judicial",
+   "d": "2026-12-02",
+   "st": "NOVO",
+   "c0": "01542-3",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "09:22",
+   "emp": "CIA PARANAENSE DE ENERGIA - COPEL",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Apresentações a analistas/agentes do mercado",
+   "ass": "Apresentação institucional",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "01431-1",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "09:22",
+   "emp": "HBR REALTY EMPREENDIMENTOS IMOBILIARIOS S/A",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Liquidação venda de ativo",
+   "d": "2026-12-02",
+   "st": "NOVO",
+   "c0": "02540-2",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "09:17",
+   "emp": "COGNEX CORP",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "8-K",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05815-7",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "09:17",
+   "emp": "SMITH & NEPHEW PLC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "6-K",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05703-7",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "09:17",
+   "emp": "REVITA ENGENHARIA S.A.",
+   "cat": "Documentos de Oferta de Distribuição Pública",
+   "tipo": "Anúncio de Encerramento de Distribuição Pública",
+   "ass": "ANÚNCIO DE ENCERRAMENTO DA OFERTA PÚBLICA DE DISTRIBUIÇÃO DA 2ª (SEGUNDA) EMISSÃO DE DEBÊN",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "90751-9",
+   "c5": "20261201 01/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "09:16",
+   "emp": "JPMORGAN CHASE & CO.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Documento Diversos",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05057-1",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "09:16",
+   "emp": "BANK OF AMERICA CORPORATION",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "424B2",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05005-9",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "09:16",
+   "emp": "MACYS INC.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "8-K",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05117-9",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "09:16",
+   "emp": "TRIP.COM GROUP LIMITED",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "6-K",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05234-5",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "09:16",
+   "emp": "LLOYDS BANKING GROUP PLC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "6-K",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05686-3",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "09:10",
+   "emp": "AUTOPISTA REGIS BITTENCOURT SA",
+   "cat": "Reunião da Administração",
+   "tipo": "Conselho de Administração",
+   "ass": "Aprovação de Contratos",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02196-2",
+   "c5": "20261201 01/12/2026 14:00",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "09:04",
+   "emp": "BRASIL TERRENOS HOLDING S.A.",
+   "cat": "Dados Econômico-Financeiros",
+   "tipo": "Relatório de Agência de Rating",
+   "ass": "Rating S&P",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02811-8",
+   "c5": "20261127 27/11/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
   {
    "h": "08:59",
    "emp": "TARGET CORP",
@@ -273,19 +532,6 @@
   },
   {
    "h": "08:17",
-   "emp": "KEYSIGHT TECHNOLOGIES INC",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "4",
-   "d": "2026-12-02",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05400-3",
-   "c5": "20261202 02/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "08:17",
    "emp": "TRIP.COM GROUP LIMITED",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -358,6 +604,19 @@
    "d": "2026-12-02",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05452-6",
+   "c5": "20261202 02/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:17",
+   "emp": "KEYSIGHT TECHNOLOGIES INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-02",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05400-3",
    "c5": "20261202 02/12/2026",
    "c8": "1",
    "c9": "AP"
