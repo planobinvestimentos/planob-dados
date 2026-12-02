@@ -1,13 +1,15 @@
 {
- "gerado": "2026-12-02T17:15:15.257Z",
+ "gerado": "2026-12-02T17:30:15.611Z",
  "hora": 14,
  "fnet": {
-  "linhas": 950,
+  "linhas": 952,
   "avisos": 340,
   "relatorios": 160
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "LOTUS TOWER II FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1399601",
+  "FII LOTUS TOWER FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1399600",
   "FII ELDORADO #1398929",
   "FII PHBS PAX #1398902",
   "FII VIMO #1398822",
