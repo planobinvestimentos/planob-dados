@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-02T10:25:01.820Z",
+ "gerado": "2026-12-02T12:00:38.775Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 139,
  "top": {
@@ -59,21 +59,23 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 586,
+  "linhas_vistas": 590,
   "categorias": {
    "Aviso aos Cotistas - Estruturado": 220,
    "Aviso aos Cotistas": 123,
-   "Relatórios": 68,
+   "Relatórios": 70,
    "Comunicado ao Mercado": 63,
    "Assembleia": 41,
    "Informes Periódicos": 17,
-   "Oferta Pública de Distribuição de Cotas": 15,
-   "Fato Relevante": 13
+   "Fato Relevante": 15,
+   "Oferta Pública de Distribuição de Cotas": 15
   },
-  "fatos_relevantes": 13,
+  "fatos_relevantes": 15,
   "de_fiis_liquidos": 6
  },
  "fatos_sem_ticker": [
+  "FII DIAMANTE",
+  "FII GRUL",
   "FII ALIANZAC",
   "FII RBR PR",
   "FII ZAGH",
@@ -82,19 +84,14 @@
   "FII BRGL",
   "FII RDCI"
  ],
- "analisados": 3,
+ "analisados": 1,
  "sem_texto": 0,
  "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
- "reprovadas": [
-  {
-   "id": 1399096,
-   "erro": "resposta da IA sem JSON"
-  }
- ],
- "materias_novas": 3,
+ "reprovadas": [],
+ "materias_novas": 1,
  "telegram": {
-  "enviados": 3,
+  "enviados": 1,
   "erros": []
  }
 }
