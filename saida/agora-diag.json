@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-02T00:00:17.868Z",
+ "gerado": "2026-12-02T00:15:17.238Z",
  "hora": 21,
  "fnet": {
   "linhas": 1052,
@@ -34,11 +34,7 @@
   "FII CVFL #1397517",
   "FII VGII #1397510"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 78,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "novos": [],
  "pdfs": 0
 }
