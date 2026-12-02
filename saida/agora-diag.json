@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-02T18:00:15.868Z",
+ "gerado": "2026-12-02T18:15:19.065Z",
  "hora": 15,
  "fnet": {
   "linhas": 959,
@@ -8,6 +8,7 @@
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FII IMOB III #1399633",
   "LOTUS TOWER II FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1399601",
   "FII LOTUS TOWER FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1399600",
   "FII ELDORADO #1398929",
@@ -20,10 +21,6 @@
   "XP CDI 94 CRI II FUNDO DE INVESTIMENTO IMOBILIÁRIO #1398303"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 79,
-  "acoes": "não consultadas"
- },
  "novos": [],
  "pdfs": 0
 }
