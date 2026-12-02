@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-02T00:00:19.081Z",
+ "gerado": "2026-12-02T00:30:17.363Z",
  "de": "2026-11-29",
  "ate": "2026-12-01",
  "fii": {
   "fonte": "B3 (fundos listados)",
   "fundos": 146,
   "amostra": {
-   "fundo": "FII AUTONOMY",
+   "fundo": "FII ADSH    ",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -19,14 +19,14 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRAIECCTF009",
-    "paymentDate": "08/12/2026",
-    "rate": "0,38000000000",
-    "relatedTo": "Novembro/2026",
-    "approvedOn": "30/11/2026",
-    "isinCode": "BRAIECCTF009",
+    "assetIssued": "BRADSHCTF009",
+    "paymentDate": "23/11/2026",
+    "rate": "0,03000000000",
+    "relatedTo": "OUTUBRO/2026",
+    "approvedOn": "16/11/2026",
+    "isinCode": "BRADSHCTF009",
     "label": "RENDIMENTO",
-    "lastDatePrior": "30/11/2026",
+    "lastDatePrior": "16/11/2026",
     "remarks": ""
    }
   },
@@ -83,9 +83,9 @@
     "remarks": ""
    }
   },
-  "ok": 279,
-  "falhas": 2,
-  "semDividendos": 85,
+  "ok": 256,
+  "falhas": 25,
+  "semDividendos": 80,
   "itens": 0
  }
 }
