@@ -1,13 +1,14 @@
 {
- "gerado": "2026-12-02T20:50:13.193Z",
- "hora": 17,
+ "gerado": "2026-12-02T21:00:17.048Z",
+ "hora": 18,
  "fnet": {
-  "linhas": 984,
-  "avisos": 345,
-  "relatorios": 165
+  "linhas": 986,
+  "avisos": 346,
+  "relatorios": 166
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FII VGRM #1399849",
   "VERDE A&I CEDRO PORTFOLIO RENDA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1399773",
   "FII IBBP #1399771",
   "FUNDO DE INVESTIMENTO IMOBILIÁRIO PATRIA CRÉDITO MULTIESTRATÉGIA CDI - RESPONSABILIDADE LIMITADA #1399768",
@@ -26,6 +27,10 @@
   "XP CDI 94 CRI II FUNDO DE INVESTIMENTO IMOBILIÁRIO #1398303"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 79,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
