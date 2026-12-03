@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-03T00:15:16.970Z",
- "hora": 21,
+ "gerado": "2026-12-03T12:00:22.725Z",
+ "hora": 9,
  "fnet": {
-  "linhas": 1025,
-  "avisos": 346,
-  "relatorios": 177
+  "linhas": 933,
+  "avisos": 342,
+  "relatorios": 141
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
@@ -16,17 +16,13 @@
   "FII RTEL #1399748",
   "FII IMOB III #1399633",
   "LOTUS TOWER II FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1399601",
-  "FII LOTUS TOWER FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1399600",
-  "FII ELDORADO #1398929",
-  "FII PHBS PAX #1398902",
-  "FII VIMO #1398822",
-  "FII RBR PR #1398786",
-  "FII RBCAP LG #1398770",
-  "FII CX RBRA2 #1398712",
-  "FII CX RBRAV #1398709",
-  "XP CDI 94 CRI II FUNDO DE INVESTIMENTO IMOBILIÁRIO #1398303"
+  "FII LOTUS TOWER FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1399600"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 1,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
