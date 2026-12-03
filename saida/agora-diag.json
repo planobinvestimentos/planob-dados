@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-03T13:45:16.763Z",
- "hora": 10,
+ "gerado": "2026-12-03T14:00:20.104Z",
+ "hora": 11,
  "fnet": {
-  "linhas": 948,
+  "linhas": 949,
   "avisos": 346,
-  "relatorios": 142
+  "relatorios": 141
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
@@ -23,6 +23,10 @@
   "FII LOTUS TOWER FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1399600"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 1,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
