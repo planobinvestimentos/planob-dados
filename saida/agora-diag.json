@@ -1,15 +1,16 @@
 {
- "gerado": "2026-12-03T20:45:16.014Z",
- "hora": 17,
+ "gerado": "2026-12-03T21:00:26.239Z",
+ "hora": 18,
  "fnet": {
-  "linhas": 976,
-  "avisos": 355,
+  "linhas": 977,
+  "avisos": 356,
   "relatorios": 143
  },
  "avisos_novos": [
   "RZLC11:1400690"
  ],
  "avisos_sem_ticker": [
+  "XP HABITAT RENDA IMOBILIÁRIA II MASTER FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA #1400822",
   "FII MCLO #1400794",
   "FII MCLO #1400792",
   "MAUÁ CAPITAL LAJES CORPORATIVAS FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA #1400787",
@@ -33,6 +34,10 @@
   "FII LOTUS TOWER FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1399600"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 1,
+  "acoes": "não consultadas"
+ },
  "pendentes": [
   "RZLC11"
  ],
