@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-03T21:16:04.213Z",
+ "gerado": "2026-12-03T21:59:09.610Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 139,
  "top": {
@@ -59,21 +59,22 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 744,
+  "linhas_vistas": 752,
   "categorias": {
    "Aviso aos Cotistas - Estruturado": 230,
    "Aviso aos Cotistas": 139,
-   "Relatórios": 94,
-   "Comunicado ao Mercado": 74,
-   "Assembleia": 72,
+   "Relatórios": 96,
+   "Comunicado ao Mercado": 76,
+   "Assembleia": 74,
    "Informes Periódicos": 39,
    "Oferta Pública de Distribuição de Cotas": 25,
-   "Regulamento": 21
+   "Regulamento": 22
   },
-  "fatos_relevantes": 20,
+  "fatos_relevantes": 21,
   "de_fiis_liquidos": 7
  },
  "fatos_sem_ticker": [
+  "FII RBRES IV",
   "RAIZZ DESENVOLVIMENTO III FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
   "FII RIOB REC",
   "FII LOTS",
