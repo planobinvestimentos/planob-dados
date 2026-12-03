@@ -1,13 +1,16 @@
 {
- "gerado": "2026-12-03T19:30:18.205Z",
+ "gerado": "2026-12-03T19:45:20.477Z",
  "hora": 16,
  "fnet": {
-  "linhas": 963,
-  "avisos": 347,
+  "linhas": 964,
+  "avisos": 349,
   "relatorios": 141
  },
- "avisos_novos": [],
+ "avisos_novos": [
+  "RZLC11:1400690"
+ ],
  "avisos_sem_ticker": [
+  "BTG HOTEL FI #1400688",
   "LCP RENDA CDI MASTER FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1400563",
   "BARZEL SP FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1400237",
   "BARZEL TITANIUM FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA #1400236",
@@ -24,6 +27,9 @@
   "FII LOTUS TOWER FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1399600"
  ],
  "acoes_nesta_rodada": false,
+ "pendentes": [
+  "RZLC11"
+ ],
  "novos": [],
  "pdfs": 0
 }
