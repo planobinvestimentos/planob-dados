@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-03T21:59:09.610Z",
+ "gerado": "2026-12-03T22:37:43.829Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 139,
  "top": {
@@ -59,15 +59,15 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 752,
+  "linhas_vistas": 757,
   "categorias": {
    "Aviso aos Cotistas - Estruturado": 230,
    "Aviso aos Cotistas": 139,
    "Relatórios": 96,
-   "Comunicado ao Mercado": 76,
-   "Assembleia": 74,
+   "Comunicado ao Mercado": 77,
+   "Assembleia": 76,
    "Informes Periódicos": 39,
-   "Oferta Pública de Distribuição de Cotas": 25,
+   "Oferta Pública de Distribuição de Cotas": 27,
    "Regulamento": 22
   },
   "fatos_relevantes": 21,
