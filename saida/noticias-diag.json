@@ -1,31 +1,30 @@
 {
- "gerado": "2026-12-04T11:53:39.838Z",
+ "gerado": "2026-12-04T12:00:24.636Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
   "modelo": "claude-haiku-5-5",
   "parada": "end_turn",
   "blocos": [
-   "thinking",
    "text"
   ],
   "usado": {
-   "input_tokens": 1661,
+   "input_tokens": 17,
    "cache_creation_input_tokens": 0,
    "cache_read_input_tokens": 0,
    "cache_creation": {
     "ephemeral_5m_input_tokens": 0,
     "ephemeral_1h_input_tokens": 0
    },
-   "output_tokens": 1754,
+   "output_tokens": 4,
    "output_tokens_details": {
-    "thinking_tokens": 1150
+    "thinking_tokens": 0
    },
    "service_tier": "standard",
    "inference_geo": "global",
    "speed": "standard"
   },
-  "texto": "{\"titulo\":\"Grupo controlador da Tecnisa informa participação de 45,00% em ações ordinárias\",\"resumo\":\"Grupo controlador da Tecnisa (TCSA3) informa ter atingido 45,00% das ações ordinárias após compras em pregões da B3.\",\"paragrafos\":[\"A TECNISA S.A. (B3: TCSA3) informou, por meio de comunicado ao me"
+  "texto": "ok"
  },
  "ia_teste": "ok: ok",
  "ipe": {
@@ -88,10 +87,10 @@
   "novos": 0
  },
  "enet": {
-  "linhas": 2187,
+  "linhas": 2188,
   "na_janela_e_categorias": 105,
   "sem_cnpj": 65,
-  "entrega_mais_recente": "20261204 04/12/2026 08:52",
+  "entrega_mais_recente": "20261204 04/12/2026 08:56",
   "tentativa": 1
  },
  "fontes": {
@@ -100,22 +99,34 @@
   "apos_juntar": 105
  },
  "itens": {
-  "novos": 1,
-  "enviados_agora": 1,
+  "novos": 0,
+  "enviados_agora": 0,
   "com_ia": 0,
   "ia_falhas": 0,
   "fora_do_filtro": 0,
-  "rotina_escondida": 0,
-  "materias": 1
+  "rotina_escondida": 0
  },
  "filtro": "sem filtro de lucro (todas as empresas)",
  "gasto_ia": {
   "mes": "2026-12",
   "usd": 0.0752,
-  "chamadas": 85,
+  "chamadas": 86,
   "teto_usd": 5
  },
  "recentes": [
+  {
+   "h": "08:56",
+   "emp": "ECORODOVIAS CONCESSÕES E SERVIÇOS S.A.",
+   "cat": "Reunião da Administração",
+   "tipo": "Conselho de Administração",
+   "ass": "Deliberar sobre a aprovação para a celebração do Termo Aditivo e Modificativo nº 25/2026 a",
+   "d": "2026-12-04",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02190-3",
+   "c5": "20261130 30/11/2026 13:00",
+   "c8": "1",
+   "c9": "AP"
+  },
   {
    "h": "08:52",
    "emp": "TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A.",
@@ -201,7 +212,7 @@
    "tipo": "Aquisição/Alienação de Participação Acionária Relevante",
    "ass": "Declaração de Aquisição de Participação Acionária Relevante",
    "d": "2026-12-04",
-   "st": "NOVO",
+   "st": "ja_enviado_antes",
    "c0": "02043-5",
    "c5": "20261204 04/12/2026",
    "c8": "1",
@@ -261,19 +272,6 @@
   },
   {
    "h": "08:17",
-   "emp": "KINDER MORGAN INC",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "8-K",
-   "d": "2026-12-04",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05191-8",
-   "c5": "20261204 04/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "08:17",
    "emp": "BANK OF AMERICA CORPORATION",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -307,6 +305,19 @@
    "d": "2026-12-04",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05228-0",
+   "c5": "20261204 04/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:17",
+   "emp": "KINDER MORGAN INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "8-K",
+   "d": "2026-12-04",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05191-8",
    "c5": "20261204 04/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -378,19 +389,6 @@
   },
   {
    "h": "08:16",
-   "emp": "CITIGROUP INC.",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "Documento Diversos",
-   "d": "2026-12-04",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05010-5",
-   "c5": "20261204 04/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "08:16",
    "emp": "JPMORGAN CHASE & CO.",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -398,6 +396,19 @@
    "d": "2026-12-04",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05057-1",
+   "c5": "20261204 04/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:16",
+   "emp": "CITIGROUP INC.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Documento Diversos",
+   "d": "2026-12-04",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05010-5",
    "c5": "20261204 04/12/2026",
    "c8": "1",
    "c9": "AP"
