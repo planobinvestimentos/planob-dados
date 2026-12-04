@@ -1,13 +1,15 @@
 {
- "gerado": "2026-12-04T15:00:25.051Z",
+ "gerado": "2026-12-04T15:15:17.186Z",
  "hora": 12,
  "fnet": {
-  "linhas": 906,
-  "avisos": 355,
+  "linhas": 908,
+  "avisos": 357,
   "relatorios": 119
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FII TREECORP #1401427",
+  "FII SUPREMO #1401424",
   "RAMAL FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1401420",
   "FII P NEGRA #1401408",
   "XP HABITAT RENDA IMOBILIÁRIA II MASTER FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA #1400822",
@@ -24,11 +26,7 @@
   "BARZEL CEA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1400234",
   "GUARDIAN CORE RESIDENCIAL FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1400226"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 1,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "novos": [],
  "pdfs": 0
 }
