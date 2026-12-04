@@ -1,13 +1,14 @@
 {
- "gerado": "2026-12-04T18:30:14.884Z",
+ "gerado": "2026-12-04T18:45:14.261Z",
  "hora": 15,
  "fnet": {
-  "linhas": 917,
-  "avisos": 362,
+  "linhas": 920,
+  "avisos": 363,
   "relatorios": 120
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FII BRIO ME #1401993",
   "FII SC 401 #1401477",
   "FII SCP #1401467",
   "FII RENV #1401456",
