@@ -1,12 +1,14 @@
 {
- "gerado": "2026-12-04T19:45:13.860Z",
- "hora": 16,
+ "gerado": "2026-12-04T20:00:24.142Z",
+ "hora": 17,
  "fnet": {
-  "linhas": 942,
-  "avisos": 374,
+  "linhas": 944,
+  "avisos": 375,
   "relatorios": 120
  },
- "avisos_novos": [],
+ "avisos_novos": [
+  "FATN11:1402247"
+ ],
  "avisos_sem_ticker": [
   "BRASOL RENDA IMOBILIÁRIA SOLAR I FUNDO DE INVESTIMENTO IMOBILIÁRIO #1402104",
   "STARBOARD SPECIAL SITUATIONS III FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1402102",
@@ -35,6 +37,13 @@
   "MAUÁ CAPITAL LAJES CORPORATIVAS FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA #1400787"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 1,
+  "acoes": "não consultadas"
+ },
+ "pendentes": [
+  "FATN11"
+ ],
  "novos": [],
  "pdfs": 0
 }
