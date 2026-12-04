@@ -1,31 +1,30 @@
 {
- "gerado": "2026-12-04T10:28:39.988Z",
+ "gerado": "2026-12-04T10:52:06.869Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
   "modelo": "claude-haiku-5-5",
   "parada": "end_turn",
   "blocos": [
-   "thinking",
    "text"
   ],
   "usado": {
-   "input_tokens": 1512,
+   "input_tokens": 17,
    "cache_creation_input_tokens": 0,
    "cache_read_input_tokens": 0,
    "cache_creation": {
     "ephemeral_5m_input_tokens": 0,
     "ephemeral_1h_input_tokens": 0
    },
-   "output_tokens": 2121,
+   "output_tokens": 4,
    "output_tokens_details": {
-    "thinking_tokens": 1389
+    "thinking_tokens": 0
    },
    "service_tier": "standard",
    "inference_geo": "global",
    "speed": "standard"
   },
-  "texto": "{\"titulo\":\"Inepar: controlada Enisa vence leilão da ANEEL de baterias para a Bahia\",\"resumo\":\"Controlada Enisa venceu leilão da ANEEL com sistema de baterias na Bahia; receita fixa anual estimada de R$ 27.543.000,00. Resultado ainda depende de etapas regulatórias.\",\"paragrafos\":[\"A Inepar S.A. – Ind"
+  "texto": "ok"
  },
  "ia_teste": "ok: ok",
  "ipe": {
@@ -100,19 +99,18 @@
   "apos_juntar": 104
  },
  "itens": {
-  "novos": 1,
-  "enviados_agora": 1,
+  "novos": 0,
+  "enviados_agora": 0,
   "com_ia": 0,
   "ia_falhas": 0,
   "fora_do_filtro": 0,
-  "rotina_escondida": 1,
-  "materias": 1
+  "rotina_escondida": 0
  },
  "filtro": "sem filtro de lucro (todas as empresas)",
  "gasto_ia": {
   "mes": "2026-12",
   "usd": 0.0742,
-  "chamadas": 81,
+  "chamadas": 82,
   "teto_usd": 5
  },
  "recentes": [
@@ -162,7 +160,7 @@
    "tipo": "-",
    "ass": "Leilão Bateria BESS - Certame vencido pela Enisa",
    "d": "2026-12-04",
-   "st": "NOVO",
+   "st": "ja_enviado_antes",
    "c0": "00759-5",
    "c5": "20261203 03/12/2026",
    "c8": "1",
