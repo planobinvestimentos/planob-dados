@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-04T22:15:13.674Z",
+ "gerado": "2026-12-04T22:30:15.028Z",
  "hora": 19,
  "fnet": {
-  "linhas": 998,
+  "linhas": 1009,
   "avisos": 383,
-  "relatorios": 127
+  "relatorios": 129
  },
  "avisos_novos": [
   "FATN11:1402247"
