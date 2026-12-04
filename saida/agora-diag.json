@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-04T21:45:15.550Z",
- "hora": 18,
+ "gerado": "2026-12-04T22:00:14.964Z",
+ "hora": 19,
  "fnet": {
-  "linhas": 986,
+  "linhas": 993,
   "avisos": 383,
-  "relatorios": 125
+  "relatorios": 127
  },
  "avisos_novos": [
   "FATN11:1402247"
@@ -37,9 +37,13 @@
   "FII S F LIMA #1401434"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 1,
+  "acoes": "não consultadas"
+ },
  "pendentes": [
   "FATN11"
  ],
  "novos": [],
- "pdfs": 0
+ "pdfs": 1
 }
