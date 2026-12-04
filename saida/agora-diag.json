@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-04T00:00:24.963Z",
+ "gerado": "2026-12-04T00:15:15.575Z",
  "hora": 21,
  "fnet": {
   "linhas": 998,
@@ -31,11 +31,7 @@
   "LOTUS TOWER II FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1399601",
   "FII LOTUS TOWER FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1399600"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 1,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "novos": [],
  "pdfs": 0
 }
