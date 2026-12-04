@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-04T23:00:15.218Z",
+ "gerado": "2026-12-04T23:15:13.553Z",
  "hora": 20,
  "fnet": {
-  "linhas": 1025,
+  "linhas": 1029,
   "avisos": 383,
   "relatorios": 129
  },
@@ -36,11 +36,7 @@
   "FII BRCT #1401438",
   "FII S F LIMA #1401434"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 1,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "pendentes": [
   "FATN11"
  ],
