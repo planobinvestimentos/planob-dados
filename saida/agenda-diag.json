@@ -1,8 +1,10 @@
 {
- "gerado": "2026-12-03T12:17:23.761Z",
+ "gerado": "2026-12-04T09:30:27.058Z",
  "modo": "hoje",
- "hoje": "2026-12-03",
- "ibge_recebidos": 2,
+ "hoje": "2026-12-04",
+ "global_recebidos": 106,
+ "global": "ok (3 de alto impacto)",
+ "ibge_recebidos": 1,
  "ibge_chaves": [
   "id",
   "titulo",
@@ -21,18 +23,17 @@
   "link"
  ],
  "ibge_amostra": [
-  "{\"id\":4587,\"titulo\":\"Grau de Urbanização no Brasil\",\"descricao\":\"\",\"data_divulgacao\":\"03/12/2026 13:00:00\",\"tipo_id\":6,\"tipo\":\"Produtos da Geociências\",\"produto_id\":14748,\"nome_produto\":\"Tipologias do território\",\"alias_produto\":\"tipologias-do-territorio\",\"descricao_produto\":\"<p>Análises geográficas que classificam recortes territoriais segundo critérios sociais, econômicos e ambientais, agregando",
-  "{\"id\":4333,\"titulo\":\"Pesquisa Industrial Mensal: Produção Física - Brasil\",\"descricao\":\"\",\"data_divulgacao\":\"03/12/2026 12:00:00\",\"tipo_id\":1,\"tipo\":\"Divulgação de Indicadores\",\"produto_id\":9294,\"nome_produto\":\"PIM-PF Brasil#pimpf1\",\"alias_produto\":\"pesquisa-industrial-mensal-producao-fisica-brasil\",\"descricao_produto\":\"<p>A <strong>Pesquisa Industrial Mensal Produção Física – Brasil</strong> prod"
+  "{\"id\":4593,\"titulo\":\"Síntese de Indicadores Sociais\",\"descricao\":\"\",\"data_divulgacao\":\"04/12/2026 13:00:00\",\"tipo_id\":5,\"tipo\":\"Estudos e Pesquisas Estruturais e Especiais\",\"produto_id\":9221,\"nome_produto\":\"Síntese de Indicadores Sociais\",\"alias_produto\":\"sintese-de-indicadores-sociais\",\"descricao_produto\":\"\",\"ano_referencia_inicio\":2026,\"mes_referencia_inicio\":0,\"ano_referencia_fim\":0,\"mes_refere"
  ],
  "ibge_datas": [
-  "03/12/2026 12:00:00",
-  "03/12/2026 13:00:00"
+  "04/12/2026 13:00:00"
  ],
  "ibge": "ok (0 de interesse)",
- "global_recebidos": 106,
- "global": "ok (0 de alto impacto)",
  "regras": "ok (0)",
  "manual": "ok (0)",
- "eventos": 0,
- "por_fonte": {}
+ "traducao_ia": "ok (1)",
+ "eventos": 3,
+ "por_fonte": {
+  "global": 3
+ }
 }
