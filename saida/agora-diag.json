@@ -1,13 +1,14 @@
 {
- "gerado": "2026-12-04T15:30:21.715Z",
+ "gerado": "2026-12-04T15:45:15.436Z",
  "hora": 12,
  "fnet": {
-  "linhas": 911,
-  "avisos": 358,
+  "linhas": 912,
+  "avisos": 359,
   "relatorios": 119
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FII BRCT #1401438",
   "FII S F LIMA #1401434",
   "FII TREECORP #1401427",
   "FII SUPREMO #1401424",
