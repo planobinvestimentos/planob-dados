@@ -1,13 +1,14 @@
 {
- "gerado": "2026-12-04T17:00:19.208Z",
+ "gerado": "2026-12-04T17:15:14.805Z",
  "hora": 14,
  "fnet": {
-  "linhas": 913,
-  "avisos": 360,
+  "linhas": 915,
+  "avisos": 361,
   "relatorios": 119
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FII SCP #1401467",
   "FII RENV #1401456",
   "FII BRCT #1401438",
   "FII S F LIMA #1401434",
@@ -30,10 +31,6 @@
   "GUARDIAN CORE RESIDENCIAL FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1400226"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 1,
-  "acoes": "não consultadas"
- },
  "novos": [],
  "pdfs": 0
 }
