@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-04T15:00:58.504Z",
+ "gerado": "2026-12-04T18:00:35.734Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 139,
  "top": {
@@ -59,15 +59,15 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 302,
+  "linhas_vistas": 313,
   "categorias": {
-   "Assembleia": 58,
-   "Relatórios": 48,
-   "Informes Periódicos": 40,
+   "Assembleia": 60,
+   "Relatórios": 49,
+   "Informes Periódicos": 41,
+   "Aviso aos Cotistas - Estruturado": 28,
    "Comunicado ao Mercado": 27,
-   "Aviso aos Cotistas - Estruturado": 24,
+   "Aviso aos Cotistas": 22,
    "Oferta Pública de Distribuição de Cotas": 21,
-   "Aviso aos Cotistas": 19,
    "Fato Relevante": 19
   },
   "fatos_relevantes": 19,
@@ -88,19 +88,14 @@
   "SPX PORTFÓLIO ALFA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
   "FII BRGL"
  ],
- "analisados": 0,
+ "analisados": 1,
  "sem_texto": 0,
  "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
- "reprovadas": [
-  {
-   "id": 1401255,
-   "erro": "resposta da IA sem JSON"
-  }
- ],
- "materias_novas": 0,
+ "reprovadas": [],
+ "materias_novas": 1,
  "telegram": {
-  "enviados": 0,
+  "enviados": 1,
   "erros": []
  }
 }
