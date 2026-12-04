@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-04T20:30:17.388Z",
+ "gerado": "2026-12-04T22:23:54.173Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 139,
  "top": {
@@ -59,21 +59,24 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 348,
+  "linhas_vistas": 400,
   "categorias": {
-   "Assembleia": 65,
-   "Informes Periódicos": 52,
-   "Relatórios": 49,
-   "Aviso aos Cotistas - Estruturado": 36,
-   "Aviso aos Cotistas": 30,
-   "Comunicado ao Mercado": 28,
-   "Oferta Pública de Distribuição de Cotas": 22,
-   "Fato Relevante": 20
+   "Assembleia": 80,
+   "Relatórios": 61,
+   "Informes Periódicos": 58,
+   "Aviso aos Cotistas - Estruturado": 39,
+   "Aviso aos Cotistas": 33,
+   "Comunicado ao Mercado": 32,
+   "Fato Relevante": 25,
+   "Oferta Pública de Distribuição de Cotas": 24
   },
-  "fatos_relevantes": 20,
-  "de_fiis_liquidos": 6
+  "fatos_relevantes": 25,
+  "de_fiis_liquidos": 7
  },
  "fatos_sem_ticker": [
+  "FII CAMPUSFL",
+  "RIZA FORTIX PRÉ-FIXADO MASTER FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+  "PRIVILEGE REAL ESTATE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
   "FII HUSI",
   "FII RBRES IV",
   "RAIZZ DESENVOLVIMENTO III FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
@@ -89,14 +92,16 @@
   "SPX PORTFÓLIO ALFA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
   "FII BRGL"
  ],
- "analisados": 0,
+ "analisados": 1,
  "sem_texto": 0,
  "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
  "reprovadas": [],
- "materias_novas": 0,
+ "materias_novas": 1,
  "telegram": {
   "enviados": 0,
-  "erros": []
+  "erros": [
+   "TRBL11: fetch failed"
+  ]
  }
 }
