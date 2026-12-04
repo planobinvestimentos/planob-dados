@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-04T18:00:18.984Z",
+ "gerado": "2026-12-04T18:15:14.085Z",
  "hora": 15,
  "fnet": {
   "linhas": 917,
@@ -32,10 +32,6 @@
   "GUARDIAN CORE RESIDENCIAL FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1400226"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 1,
-  "acoes": "não consultadas"
- },
  "novos": [],
  "pdfs": 0
 }
