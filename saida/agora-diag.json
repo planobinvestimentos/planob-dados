@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-04T18:45:14.261Z",
- "hora": 15,
+ "gerado": "2026-12-04T19:00:15.184Z",
+ "hora": 16,
  "fnet": {
-  "linhas": 920,
+  "linhas": 928,
   "avisos": 363,
   "relatorios": 120
  },
@@ -32,7 +32,11 @@
   "BARZEL CEA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1400234",
   "GUARDIAN CORE RESIDENCIAL FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1400226"
  ],
- "acoes_nesta_rodada": false,
+ "acoes_nesta_rodada": true,
+ "varredura": {
+  "fii": 1,
+  "acoes": 0
+ },
  "novos": [],
  "pdfs": 0
 }
