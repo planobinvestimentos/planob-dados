@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-03T22:37:43.829Z",
+ "gerado": "2026-12-04T10:28:56.256Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 139,
  "top": {
@@ -59,19 +59,19 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 757,
+  "linhas_vistas": 284,
   "categorias": {
-   "Aviso aos Cotistas - Estruturado": 230,
-   "Aviso aos Cotistas": 139,
-   "Relatórios": 96,
-   "Comunicado ao Mercado": 77,
-   "Assembleia": 76,
-   "Informes Periódicos": 39,
-   "Oferta Pública de Distribuição de Cotas": 27,
-   "Regulamento": 22
+   "Assembleia": 57,
+   "Relatórios": 48,
+   "Informes Periódicos": 34,
+   "Comunicado ao Mercado": 27,
+   "Aviso aos Cotistas - Estruturado": 24,
+   "Oferta Pública de Distribuição de Cotas": 20,
+   "Fato Relevante": 18,
+   "Aviso aos Cotistas": 17
   },
-  "fatos_relevantes": 21,
-  "de_fiis_liquidos": 7
+  "fatos_relevantes": 18,
+  "de_fiis_liquidos": 5
  },
  "fatos_sem_ticker": [
   "FII RBRES IV",
@@ -86,8 +86,7 @@
   "FII ZAGH",
   "FII MCMV",
   "SPX PORTFÓLIO ALFA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-  "FII BRGL",
-  "FII RDCI"
+  "FII BRGL"
  ],
  "analisados": 0,
  "sem_texto": 0,
