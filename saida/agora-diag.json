@@ -1,15 +1,17 @@
 {
- "gerado": "2026-12-04T21:00:16.596Z",
+ "gerado": "2026-12-04T21:15:16.065Z",
  "hora": 18,
  "fnet": {
-  "linhas": 961,
-  "avisos": 381,
-  "relatorios": 120
+  "linhas": 972,
+  "avisos": 383,
+  "relatorios": 124
  },
  "avisos_novos": [
   "FATN11:1402247"
  ],
  "avisos_sem_ticker": [
+  "FII TINF #1402388",
+  "FII TPOS #1402387",
   "FII VINCI CI #1402371",
   "XP HABITAT RENDA IMOBILIÁRIA II FEEDER FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA #1402350",
   "MULTI RENDA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1402347",
@@ -32,15 +34,9 @@
   "FII SCP #1401467",
   "FII RENV #1401456",
   "FII BRCT #1401438",
-  "FII S F LIMA #1401434",
-  "FII TREECORP #1401427",
-  "FII SUPREMO #1401424"
+  "FII S F LIMA #1401434"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 1,
-  "acoes": "não consultadas"
- },
  "pendentes": [
   "FATN11"
  ],
