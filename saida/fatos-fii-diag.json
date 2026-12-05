@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-05T02:43:15.818Z",
+ "gerado": "2026-12-05T03:12:42.108Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 139,
  "top": {
@@ -59,19 +59,19 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 433,
+  "linhas_vistas": 323,
   "categorias": {
-   "Assembleia": 82,
-   "Relatórios": 64,
-   "Comunicado ao Mercado": 58,
-   "Informes Periódicos": 58,
-   "Aviso aos Cotistas - Estruturado": 39,
-   "Aviso aos Cotistas": 33,
-   "Fato Relevante": 27,
-   "Oferta Pública de Distribuição de Cotas": 24
+   "Assembleia": 61,
+   "Informes Periódicos": 46,
+   "Relatórios": 45,
+   "Comunicado ao Mercado": 45,
+   "Aviso aos Cotistas": 32,
+   "Aviso aos Cotistas - Estruturado": 25,
+   "Fato Relevante": 17,
+   "Oferta Pública de Distribuição de Cotas": 16
   },
-  "fatos_relevantes": 27,
-  "de_fiis_liquidos": 7
+  "fatos_relevantes": 17,
+  "de_fiis_liquidos": 3
  },
  "fatos_sem_ticker": [
   "LCP LOTES III FUNDO DE INVESTIMENTO IMOBILIÁRIO EXCLUSIVO RESPONSABILIDADE LIMITADA",
@@ -86,13 +86,7 @@
   "FII LOTS",
   "FII RZZV",
   "FII DIAMANTE",
-  "FII GRUL",
-  "FII ALIANZAC",
-  "FII RBR PR",
-  "FII ZAGH",
-  "FII MCMV",
-  "SPX PORTFÓLIO ALFA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-  "FII BRGL"
+  "FII GRUL"
  ],
  "analisados": 0,
  "sem_texto": 0,
