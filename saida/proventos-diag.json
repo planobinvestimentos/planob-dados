@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-05T03:54:42.529Z",
+ "gerado": "2026-12-05T04:39:39.265Z",
  "de": "2026-12-03",
  "ate": "2026-12-05",
  "fii": {
   "fonte": "B3 (fundos listados)",
   "fundos": 146,
   "amostra": {
-   "fundo": "FII AFHI CRI",
+   "fundo": "FII AUTONOMY",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -19,14 +19,14 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRAFHICTF005",
-    "paymentDate": "24/11/2026",
-    "rate": "0,97000000000",
-    "relatedTo": "Outubro-2026/2026",
-    "approvedOn": "16/11/2026",
-    "isinCode": "BRAFHICTF005",
+    "assetIssued": "BRAIECCTF009",
+    "paymentDate": "08/12/2026",
+    "rate": "0,38000000000",
+    "relatedTo": "Novembro/2026",
+    "approvedOn": "30/11/2026",
+    "isinCode": "BRAIECCTF009",
     "label": "RENDIMENTO",
-    "lastDatePrior": "16/11/2026",
+    "lastDatePrior": "30/11/2026",
     "remarks": ""
    }
   },
