@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-05T00:00:14.028Z",
+ "gerado": "2026-12-05T00:15:16.888Z",
  "hora": 21,
  "fnet": {
   "linhas": 1034,
@@ -34,11 +34,7 @@
   "FII BRCT #1401438",
   "FII S F LIMA #1401434"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 1,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "novos": [],
  "pdfs": 0
 }
