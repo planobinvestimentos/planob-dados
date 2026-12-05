@@ -1,91 +1,25 @@
 {
- "gerado": "2026-12-05T00:00:19.030Z",
+ "gerado": "2026-12-05T00:30:21.272Z",
  "de": "2026-12-02",
  "ate": "2026-12-04",
  "fii": {
   "fonte": "B3 (fundos listados)",
   "fundos": 146,
-  "amostra": {
-   "fundo": "FII ADSH    ",
-   "campos": [
-    "assetIssued",
-    "paymentDate",
-    "rate",
-    "relatedTo",
-    "approvedOn",
-    "isinCode",
-    "label",
-    "lastDatePrior",
-    "remarks"
-   ],
-   "primeiro": {
-    "assetIssued": "BRADSHCTF009",
-    "paymentDate": "23/11/2026",
-    "rate": "0,03000000000",
-    "relatedTo": "OUTUBRO/2026",
-    "approvedOn": "16/11/2026",
-    "isinCode": "BRADSHCTF009",
-    "label": "RENDIMENTO",
-    "lastDatePrior": "16/11/2026",
-    "remarks": ""
-   }
-  },
-  "ok": 146,
-  "falhas": 0,
-  "semRendimentos": 9,
-  "itens": 1
+  "amostra": null,
+  "erro": "as primeiras consultas falharam (The operation was aborted due to timeout): endereço bloqueado ou mudou",
+  "ok": 0,
+  "falhas": 8,
+  "semRendimentos": 0,
+  "itens": 0,
+  "aviso_regra": "FIIs não divulgados nesta rodada (sem lista de liquidez ou falha na B3)"
  },
  "acoes": {
   "emissoras": 280,
-  "amostra": {
-   "emissora": "AGRO",
-   "campos": [
-    "assetIssued",
-    "paymentDate",
-    "rate",
-    "relatedTo",
-    "approvedOn",
-    "isinCode",
-    "label",
-    "lastDatePrior",
-    "remarks"
-   ],
-   "primeiro": {
-    "assetIssued": "BRAGROACNOR7",
-    "paymentDate": "16/11/2026",
-    "rate": "0,30115808232",
-    "relatedTo": "Anual/2026",
-    "approvedOn": "21/10/2026",
-    "isinCode": "BRAGROACNOR7",
-    "label": "DIVIDENDO",
-    "lastDatePrior": "21/10/2026",
-    "remarks": ""
-   }
-  },
-  "amostraBonificacao": {
-   "emissora": "AGRO",
-   "campos": [
-    "assetIssued",
-    "factor",
-    "approvedOn",
-    "isinCode",
-    "label",
-    "lastDatePrior",
-    "remarks"
-   ],
-   "primeiro": {
-    "assetIssued": "BRAGROACNOR7",
-    "factor": "9.900,00000000000",
-    "approvedOn": "31/10/2007",
-    "isinCode": "BRAGROACNOR7",
-    "label": "DESDOBRAMENTO",
-    "lastDatePrior": "31/10/2007",
-    "remarks": ""
-   }
-  },
-  "ok": 280,
-  "falhas": 0,
-  "semDividendos": 86,
+  "amostra": null,
+  "erro": "as primeiras consultas falharam (The operation was aborted due to timeout): endereço bloqueado ou mudou",
+  "ok": 0,
+  "falhas": 8,
+  "semDividendos": 0,
   "itens": 0
  }
 }
