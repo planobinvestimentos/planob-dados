@@ -1,14 +1,12 @@
 {
- "gerado": "2026-12-07T23:00:16.203Z",
+ "gerado": "2026-12-07T23:15:15.889Z",
  "hora": 20,
  "fnet": {
-  "linhas": 1079,
+  "linhas": 1081,
   "avisos": 450,
   "relatorios": 131
  },
- "avisos_novos": [
-  "RECR11:1403265"
- ],
+ "avisos_novos": [],
  "avisos_sem_ticker": [
   "FII SPXT #1403577",
   "FII RDCI #1403523",
@@ -36,14 +34,7 @@
   "FII BMBRC LC #1403403",
   "SUNO GL3A FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1403402"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 0,
-  "acoes": 0
- },
- "desistiu": [
-  "RECR11"
- ],
+ "acoes_nesta_rodada": false,
  "novos": [],
  "pdfs": 0
 }
