@@ -1,19 +1,19 @@
 {
- "gerado": "2026-12-07T20:15:16.008Z",
+ "gerado": "2026-12-07T20:30:16.081Z",
  "hora": 17,
  "fnet": {
-  "linhas": 990,
-  "avisos": 435,
+  "linhas": 999,
+  "avisos": 438,
   "relatorios": 102
  },
  "avisos_novos": [
-  "RBRP11:1403426",
-  "DEVA11:1403419",
-  "HCTR11:1403413",
+  "BTCI11:1403462",
   "RECR11:1403265"
  ],
  "avisos_sem_ticker": [
-  "FII PHBS PAX #1403438",
+  "FII ZAGH #1403460",
+  "FII PHBS PAX #1403459",
+  "FII EUROPA #1403446",
   "FII DEVA PRO #1403434",
   "FII GLPF #1403427",
   "FII CAIXA CI #1403423",
@@ -35,23 +35,17 @@
   "FII LSOP #1403377",
   "SÃO MIGUEL DOS MILAGRES FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA - FII #1403374",
   "FII GCDL #1403371",
-  "FII QTZD #1403368",
-  "PULVERIZADO FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA #1403363",
-  "FII IMMB #1403359"
+  "FII QTZD #1403368"
  ],
  "acoes_nesta_rodada": false,
  "lido_do_aviso": [
-  "RBRP11",
-  "DEVA11",
-  "HCTR11"
+  "BTCI11"
  ],
  "pendentes": [
   "RECR11"
  ],
  "novos": [
-  "RBRP11 Rendimento",
-  "DEVA11 Rendimento",
-  "HCTR11 Rendimento"
+  "BTCI11 Rendimento"
  ],
  "pdfs": 1
 }
