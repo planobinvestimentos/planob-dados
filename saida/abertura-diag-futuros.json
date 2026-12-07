@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-07T12:10:16.111Z",
+ "gerado": "2026-12-07T12:40:14.234Z",
  "modo": "futuros",
- "b3_win": "erro: sem cotação para WINZ26",
- "b3_wdo": "erro: sem cotação para WDOF27",
  "brasil": [
+  "win",
+  "wdo",
   "ibov"
  ]
 }
