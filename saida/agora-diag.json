@@ -1,13 +1,19 @@
 {
- "gerado": "2026-12-07T16:30:15.241Z",
+ "gerado": "2026-12-07T16:45:16.335Z",
  "hora": 13,
  "fnet": {
-  "linhas": 902,
-  "avisos": 384,
+  "linhas": 907,
+  "avisos": 389,
   "relatorios": 102
  },
- "avisos_novos": [],
+ "avisos_novos": [
+  "RECT11:1403070",
+  "EMET11:1403068"
+ ],
  "avisos_sem_ticker": [
+  "FII VVDI #1403072",
+  "FII RMBS #1403071",
+  "FII FL RECEB #1403069",
   "BRASIL TIMBERLAND PARANÁ FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1402960",
   "FII CF3 IMOB #1402851",
   "FII EIRA #1402838",
@@ -18,6 +24,13 @@
   "FII FYTO #1402761"
  ],
  "acoes_nesta_rodada": false,
- "novos": [],
+ "lido_do_aviso": [
+  "RECT11",
+  "EMET11"
+ ],
+ "novos": [
+  "RECT11 Rendimento",
+  "EMET11 Rendimento"
+ ],
  "pdfs": 0
 }
