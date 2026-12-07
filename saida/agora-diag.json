@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-07T22:15:14.486Z",
+ "gerado": "2026-12-07T22:30:17.130Z",
  "hora": 19,
  "fnet": {
-  "linhas": 1065,
+  "linhas": 1072,
   "avisos": 450,
-  "relatorios": 123
+  "relatorios": 129
  },
  "avisos_novos": [
   "RECR11:1403265"
@@ -41,5 +41,5 @@
   "RECR11"
  ],
  "novos": [],
- "pdfs": 4
+ "pdfs": 1
 }
