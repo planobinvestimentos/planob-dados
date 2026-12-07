@@ -1,27 +1,13 @@
 {
- "gerado": "2026-12-07T18:30:16.238Z",
+ "gerado": "2026-12-07T18:45:16.790Z",
  "hora": 15,
+ "fnet_erro": "The operation was aborted due to timeout",
  "fnet": {
-  "linhas": 930,
-  "avisos": 390,
-  "relatorios": 102
+  "linhas": 0,
+  "avisos": 0,
+  "relatorios": 0
  },
  "avisos_novos": [],
- "avisos_sem_ticker": [
-  "FII DEVA FOF #1403234",
-  "FII RMBS #1403224",
-  "BRIO RENDA MAIS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1403113",
-  "FII VVDI #1403072",
-  "FII FL RECEB #1403069",
-  "BRASIL TIMBERLAND PARANÁ FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1402960",
-  "FII CF3 IMOB #1402851",
-  "FII EIRA #1402838",
-  "BUCAREST FUNDO DE INVESTIMENTO IMOBILIÁRIO #1402807",
-  "CANITAR INVEST FUNDO DE INVESTIMENTO IMOBILIARIO #1402805",
-  "PINHEIROS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1402804",
-  "FII LAGO PDR #1402778",
-  "FII FYTO #1402761"
- ],
  "acoes_nesta_rodada": false,
  "novos": [],
  "pdfs": 0
