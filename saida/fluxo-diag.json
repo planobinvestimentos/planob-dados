@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-04T21:22:36.365Z",
+ "gerado": "2026-12-07T13:00:28.541Z",
  "baixados": 1,
  "falhas": {
   "2026-11-20": "HTTP 500"
  },
  "lidos": 1,
- "dias_calculados": 52,
- "ultimo": "2026-12-02"
+ "dias_calculados": 53,
+ "ultimo": "2026-12-03"
 }
