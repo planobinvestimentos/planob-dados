@@ -1,16 +1,16 @@
 {
- "gerado": "2026-12-07T18:00:18.638Z",
+ "gerado": "2026-12-07T18:15:17.184Z",
  "hora": 15,
  "fnet": {
-  "linhas": 927,
-  "avisos": 389,
+  "linhas": 929,
+  "avisos": 390,
   "relatorios": 102
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FII RMBS #1403224",
   "BRIO RENDA MAIS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1403113",
   "FII VVDI #1403072",
-  "FII RMBS #1403071",
   "FII FL RECEB #1403069",
   "BRASIL TIMBERLAND PARANÁ FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1402960",
   "FII CF3 IMOB #1402851",
@@ -22,10 +22,6 @@
   "FII FYTO #1402761"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 0,
-  "acoes": "não consultadas"
- },
  "novos": [],
  "pdfs": 0
 }
