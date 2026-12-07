@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-07T17:00:15.877Z",
+ "gerado": "2026-12-07T17:15:16.865Z",
  "hora": 14,
  "fnet": {
-  "linhas": 907,
+  "linhas": 908,
   "avisos": 389,
   "relatorios": 102
  },
@@ -21,10 +21,6 @@
   "FII FYTO #1402761"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 0,
-  "acoes": "não consultadas"
- },
  "novos": [],
  "pdfs": 0
 }
