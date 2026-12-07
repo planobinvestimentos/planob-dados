@@ -1,13 +1,14 @@
 {
- "gerado": "2026-12-07T14:00:16.953Z",
+ "gerado": "2026-12-07T14:15:16.360Z",
  "hora": 11,
  "fnet": {
-  "linhas": 873,
-  "avisos": 381,
+  "linhas": 875,
+  "avisos": 382,
   "relatorios": 102
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FII EIRA #1402838",
   "BUCAREST FUNDO DE INVESTIMENTO IMOBILIÁRIO #1402807",
   "CANITAR INVEST FUNDO DE INVESTIMENTO IMOBILIARIO #1402805",
   "PINHEIROS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1402804",
@@ -15,10 +16,6 @@
   "FII FYTO #1402761"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 0,
-  "acoes": "não consultadas"
- },
  "novos": [],
  "pdfs": 0
 }
