@@ -1,17 +1,23 @@
 {
- "gerado": "2026-12-07T19:33:52.022Z",
+ "gerado": "2026-12-07T19:45:15.516Z",
  "hora": 16,
  "fnet": {
-  "linhas": 942,
-  "avisos": 401,
+  "linhas": 952,
+  "avisos": 409,
   "relatorios": 102
  },
  "avisos_novos": [
-  "BTHF11:1403337",
-  "BRCR11:1403334",
+  "FAED11:1403351",
   "RECR11:1403265"
  ],
  "avisos_sem_ticker": [
+  "FII IMMB #1403359",
+  "FII NAUI #1403357",
+  "FII HIRE RES #1403355",
+  "FII HIRE LOG #1403353",
+  "FII HECT DES #1403352",
+  "FII HYPI #1403349",
+  "FII PRAIA CS #1403343",
   "CIX MCMV FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1403340",
   "FII CEO CCP #1403336",
   "FII MAX RET #1403335",
@@ -29,22 +35,17 @@
   "FII CF3 IMOB #1402851",
   "FII EIRA #1402838",
   "BUCAREST FUNDO DE INVESTIMENTO IMOBILIÁRIO #1402807",
-  "CANITAR INVEST FUNDO DE INVESTIMENTO IMOBILIARIO #1402805",
-  "PINHEIROS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1402804",
-  "FII LAGO PDR #1402778",
-  "FII FYTO #1402761"
+  "CANITAR INVEST FUNDO DE INVESTIMENTO IMOBILIARIO #1402805"
  ],
  "acoes_nesta_rodada": false,
  "lido_do_aviso": [
-  "BTHF11",
-  "BRCR11"
+  "FAED11"
  ],
  "pendentes": [
   "RECR11"
  ],
  "novos": [
-  "BTHF11 Rendimento",
-  "BRCR11 Rendimento"
+  "FAED11 Rendimento"
  ],
  "pdfs": 0
 }
