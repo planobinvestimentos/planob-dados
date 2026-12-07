@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-07T12:15:22.890Z",
+ "gerado": "2026-12-07T12:30:17.035Z",
  "hora": 9,
  "fnet": {
   "linhas": 869,
@@ -8,6 +8,7 @@
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FII LAGO PDR #1402778",
   "FII FYTO #1402761"
  ],
  "acoes_nesta_rodada": false,
