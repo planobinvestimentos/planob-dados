@@ -1,13 +1,14 @@
 {
- "gerado": "2026-12-07T18:15:17.184Z",
+ "gerado": "2026-12-07T18:30:16.238Z",
  "hora": 15,
  "fnet": {
-  "linhas": 929,
+  "linhas": 930,
   "avisos": 390,
   "relatorios": 102
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FII DEVA FOF #1403234",
   "FII RMBS #1403224",
   "BRIO RENDA MAIS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1403113",
   "FII VVDI #1403072",
