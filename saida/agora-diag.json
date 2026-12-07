@@ -1,15 +1,12 @@
 {
- "gerado": "2026-12-07T16:45:16.335Z",
- "hora": 13,
+ "gerado": "2026-12-07T17:00:15.877Z",
+ "hora": 14,
  "fnet": {
   "linhas": 907,
   "avisos": 389,
   "relatorios": 102
  },
- "avisos_novos": [
-  "RECT11:1403070",
-  "EMET11:1403068"
- ],
+ "avisos_novos": [],
  "avisos_sem_ticker": [
   "FII VVDI #1403072",
   "FII RMBS #1403071",
@@ -24,13 +21,10 @@
   "FII FYTO #1402761"
  ],
  "acoes_nesta_rodada": false,
- "lido_do_aviso": [
-  "RECT11",
-  "EMET11"
- ],
- "novos": [
-  "RECT11 Rendimento",
-  "EMET11 Rendimento"
- ],
+ "varredura": {
+  "fii": 0,
+  "acoes": "não consultadas"
+ },
+ "novos": [],
  "pdfs": 0
 }
