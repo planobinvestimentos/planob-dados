@@ -1,13 +1,14 @@
 {
- "gerado": "2026-12-07T14:15:16.360Z",
+ "gerado": "2026-12-07T14:30:16.193Z",
  "hora": 11,
  "fnet": {
-  "linhas": 875,
-  "avisos": 382,
+  "linhas": 878,
+  "avisos": 383,
   "relatorios": 102
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FII CF3 IMOB #1402851",
   "FII EIRA #1402838",
   "BUCAREST FUNDO DE INVESTIMENTO IMOBILIÁRIO #1402807",
   "CANITAR INVEST FUNDO DE INVESTIMENTO IMOBILIARIO #1402805",
