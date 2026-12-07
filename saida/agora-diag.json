@@ -1,13 +1,14 @@
 {
- "gerado": "2026-12-07T15:30:19.464Z",
+ "gerado": "2026-12-07T15:45:16.871Z",
  "hora": 12,
  "fnet": {
-  "linhas": 892,
-  "avisos": 383,
+  "linhas": 901,
+  "avisos": 384,
   "relatorios": 102
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "BRASIL TIMBERLAND PARANÁ FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1402960",
   "FII CF3 IMOB #1402851",
   "FII EIRA #1402838",
   "BUCAREST FUNDO DE INVESTIMENTO IMOBILIÁRIO #1402807",
