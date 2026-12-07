@@ -1,9 +1,9 @@
 {
- "gerado": "2026-11-30T22:01:40.755Z",
+ "gerado": "2026-12-07T22:31:54.814Z",
  "anos": {
   "2025": {
-   "linhas_geral": 13679,
-   "linhas_complemento": 13679,
+   "linhas_geral": 13680,
+   "linhas_complemento": 13680,
    "colunas_geral": [
     "TIPO_FUNDO_CLASSE",
     "CNPJ_FUNDO_CLASSE",
@@ -77,8 +77,8 @@
    ]
   },
   "2026": {
-   "linhas_geral": 13133,
-   "linhas_complemento": 13133,
+   "linhas_geral": 13157,
+   "linhas_complemento": 13157,
    "colunas_geral": [
     "TIPO_FUNDO_CLASSE",
     "CNPJ_FUNDO_CLASSE",
@@ -152,10 +152,10 @@
    ]
   }
  },
- "isins_no_cadastro": 651,
- "fundos_no_informe": 1565,
- "tickers_ligados": 352,
- "sem_isin_no_cadastro": 1200,
+ "isins_no_cadastro": 657,
+ "fundos_no_informe": 1566,
+ "tickers_ligados": 356,
+ "sem_isin_no_cadastro": 1197,
  "sem_valor_patrimonial": 1,
  "exemplo": [
   [
@@ -206,19 +206,18 @@
    }
   ]
  ],
- "liquidos": 139,
- "liquidos_com_vp": 129,
+ "liquidos": 134,
+ "liquidos_com_vp": 125,
  "liquidos_sem_vp": [
-  "EMET11",
-  "SMRE11",
-  "PMLL11",
-  "RZLC11",
-  "PCIP11",
-  "PSEC11",
-  "FATN11",
   "FIIP11",
+  "PSEC11",
   "BTCI11",
-  "TVRI11"
+  "PMLL11",
+  "TVRI11",
+  "PCIP11",
+  "SMRE11",
+  "FATN11",
+  "RZLC11"
  ],
  "resultado": "ok"
 }
