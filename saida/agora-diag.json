@@ -1,15 +1,25 @@
 {
- "gerado": "2026-12-07T19:00:16.111Z",
+ "gerado": "2026-12-07T19:33:52.022Z",
  "hora": 16,
  "fnet": {
-  "linhas": 931,
-  "avisos": 391,
+  "linhas": 942,
+  "avisos": 401,
   "relatorios": 102
  },
  "avisos_novos": [
+  "BTHF11:1403337",
+  "BRCR11:1403334",
   "RECR11:1403265"
  ],
  "avisos_sem_ticker": [
+  "CIX MCMV FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1403340",
+  "FII CEO CCP #1403336",
+  "FII MAX RET #1403335",
+  "FII AERO #1403331",
+  "FII DAMA #1403330",
+  "ROOFTOP II FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1403329",
+  "FII RECM #1403314",
+  "FII BRIO V #1403313",
   "FII DEVA FOF #1403234",
   "FII RMBS #1403224",
   "BRIO RENDA MAIS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1403113",
@@ -24,14 +34,17 @@
   "FII LAGO PDR #1402778",
   "FII FYTO #1402761"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 0,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
+ "lido_do_aviso": [
+  "BTHF11",
+  "BRCR11"
+ ],
  "pendentes": [
   "RECR11"
  ],
- "novos": [],
+ "novos": [
+  "BTHF11 Rendimento",
+  "BRCR11 Rendimento"
+ ],
  "pdfs": 0
 }
