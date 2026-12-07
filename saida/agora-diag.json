@@ -1,13 +1,16 @@
 {
- "gerado": "2026-12-07T13:15:14.532Z",
+ "gerado": "2026-12-07T13:30:16.244Z",
  "hora": 10,
  "fnet": {
-  "linhas": 869,
-  "avisos": 378,
+  "linhas": 873,
+  "avisos": 381,
   "relatorios": 102
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "BUCAREST FUNDO DE INVESTIMENTO IMOBILIÁRIO #1402807",
+  "CANITAR INVEST FUNDO DE INVESTIMENTO IMOBILIARIO #1402805",
+  "PINHEIROS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1402804",
   "FII LAGO PDR #1402778",
   "FII FYTO #1402761"
  ],
