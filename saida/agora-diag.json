@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-08T14:00:19.239Z",
+ "gerado": "2026-12-08T14:15:16.684Z",
  "hora": 11,
  "fnet": {
-  "linhas": 1096,
+  "linhas": 1097,
   "avisos": 450,
   "relatorios": 135
  },
@@ -35,10 +35,6 @@
   "SUNO GL3A FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1403402"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 10,
-  "acoes": "não consultadas"
- },
  "novos": [],
  "pdfs": 0
 }
