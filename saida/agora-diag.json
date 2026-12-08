@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-08T22:57:56.919Z",
- "hora": 19,
+ "gerado": "2026-12-08T23:00:16.121Z",
+ "hora": 20,
  "fnet": {
   "linhas": 1206,
   "avisos": 472,
@@ -34,10 +34,10 @@
   "FUNDO DE INVESTIMENTO IMOBILIÁRIO XP RENDA IMOBILIÁRIA MASTER - RESPONSABILIDADE LIMITADA #1403485",
   "FUNDO DE INVESTIMENTO IMOBILIÁRIO TG EUROGARDEN MASTER RESPONSABILIDADE LIMITADA #1403483"
  ],
- "acoes_nesta_rodada": false,
+ "acoes_nesta_rodada": true,
  "varredura": {
   "fii": 10,
-  "acoes": "não consultadas"
+  "acoes": 0
  },
  "novos": [],
  "pdfs": 0
