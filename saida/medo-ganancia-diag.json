@@ -1,13 +1,12 @@
 {
- "gerado": "2026-12-08T11:00:48.073Z",
+ "gerado": "2026-12-08T11:03:33.424Z",
  "hoje": "2026-12-08",
- "hora": "08:00",
+ "hora": "08:03",
  "modo": "medo",
  "leitura": {
   "data": "2026-12-08",
   "valor": 7,
-  "proxima_atualizacao_em_segundos": "46752"
+  "proxima_atualizacao_em_segundos": "46587"
  },
- "erro": "fetch failed",
- "resultado": "medo e ganância não saiu: fetch failed (nova tentativa em 20 minutos)"
+ "resultado": "medo e ganância das 8h00 enviado (7, Medo extremo)"
 }
