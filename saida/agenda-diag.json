@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-07T10:00:33.090Z",
- "modo": "semana",
- "hoje": "2026-12-07",
- "global_recebidos": 103,
- "global": "ok (10 de alto impacto)",
- "ibge_recebidos": 10,
+ "gerado": "2026-12-08T09:30:15.058Z",
+ "modo": "hoje",
+ "hoje": "2026-12-08",
+ "global_recebidos": 104,
+ "global": "ok (0 de alto impacto)",
+ "ibge_recebidos": 2,
  "ibge_chaves": [
   "id",
   "titulo",
@@ -23,23 +23,16 @@
   "link"
  ],
  "ibge_amostra": [
-  "{\"id\":4337,\"titulo\":\"Índice Nacional de Preços ao Consumidor\",\"descricao\":\"\",\"data_divulgacao\":\"11/12/2026 12:00:00\",\"tipo_id\":1,\"tipo\":\"Divulgação de Indicadores\",\"produto_id\":9258,\"nome_produto\":\"Índice Nacional de Preços ao Consumidor\",\"alias_produto\":\"indice-nacional-de-precos-ao-consumidor\",\"descricao_produto\":\"<p>Texto na categoria</p>\",\"ano_referencia_inicio\":2026,\"mes_referencia_inicio\":11",
-  "{\"id\":4338,\"titulo\":\"Índice Nacional de Preços ao Consumidor Amplo\",\"descricao\":\"\",\"data_divulgacao\":\"11/12/2026 12:00:00\",\"tipo_id\":1,\"tipo\":\"Divulgação de Indicadores\",\"produto_id\":9256,\"nome_produto\":\"Índice Nacional de Preços ao Consumidor Amplo\",\"alias_produto\":\"indice-nacional-de-precos-ao-consumidor-amplo\",\"descricao_produto\":\"<p>Texto na categoria</p>\",\"ano_referencia_inicio\":2026,\"mes_ref",
-  "{\"id\":4339,\"titulo\":\"Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil\",\"descricao\":\"\",\"data_divulgacao\":\"11/12/2026 12:00:00\",\"tipo_id\":1,\"tipo\":\"Divulgação de Indicadores\",\"produto_id\":9270,\"nome_produto\":\"Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil\",\"alias_produto\":\"sistema-nacional-de-pesquisa-de-custos-e-indices-da-construcao-civil\",\"descricao_produ",
-  "{\"id\":4588,\"titulo\":\"Pesquisa Nacional por Amostra de Domicílios Contínua: Turismo\",\"descricao\":\"\",\"data_divulgacao\":\"10/12/2026 13:00:00\",\"tipo_id\":5,\"tipo\":\"Estudos e Pesquisas Estruturais e Especiais\",\"produto_id\":17270,\"nome_produto\":\"Divulgação anual#pnadc3\",\"alias_produto\":\"pnad-continua\",\"descricao_produto\":\"\",\"ano_referencia_inicio\":2025,\"mes_referencia_inicio\":0,\"ano_referencia_fim\":0,\"me"
+  "{\"id\":4586,\"titulo\":\"Atlas Nacional do Brasil Milton Santos, 2ª edição\",\"descricao\":\"\",\"data_divulgacao\":\"08/12/2026 18:00:00\",\"tipo_id\":6,\"tipo\":\"Produtos da Geociências\",\"produto_id\":0,\"nome_produto\":\"\",\"alias_produto\":\"\",\"descricao_produto\":\"\",\"ano_referencia_inicio\":0,\"mes_referencia_inicio\":0,\"ano_referencia_fim\":0,\"mes_referencia_fim\":0,\"link\":\"https://www.ibge.gov.br/comunicados/48499-o-ibg",
+  "{\"id\":4334,\"titulo\":\"Pesquisa Mensal de Comércio\",\"descricao\":\"\",\"data_divulgacao\":\"08/12/2026 12:00:00\",\"tipo_id\":1,\"tipo\":\"Divulgação de Indicadores\",\"produto_id\":9227,\"nome_produto\":\"Pesquisa Mensal de Comércio\",\"alias_produto\":\"pesquisa-mensal-de-comercio\",\"descricao_produto\":\"<p>A <strong>Pesquisa Mensal de Comércio</strong> produz indicadores que permitem acompanhar o comportamento conjuntur"
  ],
  "ibge_datas": [
-  "07/12/2026 13:00:00",
-  "11/12/2026 12:00:00"
+  "08/12/2026 12:00:00",
+  "08/12/2026 18:00:00"
  ],
- "ibge": "ok (4 de interesse)",
- "regras": "ok (3)",
+ "ibge": "ok (0 de interesse)",
+ "regras": "ok (0)",
  "manual": "ok (0)",
- "traducao_ia": "falhou: Unexpected end of JSON input",
- "eventos": 12,
- "por_fonte": {
-  "regra": 3,
-  "ibge": 4,
-  "global": 5
- }
+ "eventos": 0,
+ "por_fonte": {}
 }
