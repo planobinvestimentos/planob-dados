@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T15:01:00.489Z",
+ "gerado": "2026-12-08T18:01:07.905Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 134,
  "top": {
@@ -59,9 +59,9 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 244,
+  "linhas_vistas": 246,
   "categorias": {
-   "Informes Periódicos": 51,
+   "Informes Periódicos": 53,
    "Relatórios": 47,
    "Aviso aos Cotistas - Estruturado": 46,
    "Aviso aos Cotistas": 34,
@@ -76,14 +76,14 @@
  "fatos_sem_ticker": [
   "FII BREI"
  ],
- "analisados": 1,
+ "analisados": 0,
  "sem_texto": 0,
  "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
  "reprovadas": [],
- "materias_novas": 1,
+ "materias_novas": 0,
  "telegram": {
-  "enviados": 1,
+  "enviados": 0,
   "erros": []
  }
 }
