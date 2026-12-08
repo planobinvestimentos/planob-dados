@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T06:56:30.776Z",
+ "gerado": "2026-12-08T07:20:32.136Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
@@ -86,15 +86,15 @@
  },
  "enet": {
   "linhas": 1584,
-  "na_janela_e_categorias": 67,
+  "na_janela_e_categorias": 66,
   "sem_cnpj": 100,
   "entrega_mais_recente": "20261208 08/12/2026 00:49",
   "tentativa": 1
  },
  "fontes": {
-  "enet": 67,
+  "enet": 66,
   "ipe": 35,
-  "apos_juntar": 69
+  "apos_juntar": 68
  },
  "itens": {
   "novos": 0,
@@ -108,7 +108,7 @@
  "gasto_ia": {
   "mes": "2026-12",
   "usd": 0.1227,
-  "chamadas": 130,
+  "chamadas": 131,
   "teto_usd": 5
  },
  "recentes": [
