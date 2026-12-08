@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T00:00:19.311Z",
+ "gerado": "2026-12-08T00:15:15.269Z",
  "hora": 21,
  "fnet": {
   "linhas": 1085,
@@ -34,11 +34,7 @@
   "FII BMBRC LC #1403403",
   "SUNO GL3A FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1403402"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 0,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "novos": [],
- "pdfs": 1
+ "pdfs": 0
 }
