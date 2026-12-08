@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T04:01:36.951Z",
+ "gerado": "2026-12-08T05:56:32.771Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
@@ -102,13 +102,13 @@
   "com_ia": 0,
   "ia_falhas": 0,
   "fora_do_filtro": 0,
-  "rotina_escondida": 1
+  "rotina_escondida": 0
  },
  "filtro": "sem filtro de lucro (todas as empresas)",
  "gasto_ia": {
   "mes": "2026-12",
   "usd": 0.1227,
-  "chamadas": 128,
+  "chamadas": 129,
   "teto_usd": 5
  },
  "recentes": [
