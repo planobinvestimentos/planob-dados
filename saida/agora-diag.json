@@ -1,14 +1,12 @@
 {
- "gerado": "2026-12-08T21:15:15.290Z",
+ "gerado": "2026-12-08T21:30:21.423Z",
  "hora": 18,
  "fnet": {
-  "linhas": 1145,
+  "linhas": 1165,
   "avisos": 471,
-  "relatorios": 136
+  "relatorios": 140
  },
- "avisos_novos": [
-  "PCIP11:1404623"
- ],
+ "avisos_novos": [],
  "avisos_sem_ticker": [
   "FII A BRANCA #1404619",
   "PATRIA OPORTUNIDADES IMOBILIÁRIAS FUNDO DE INVESTIMENTO IMOBILIÁRIO #1404594",
@@ -37,11 +35,6 @@
   "FUNDO DE INVESTIMENTO IMOBILIÁRIO WINGS RENDA IMOBILIÁRIA MASTER - RESPONSABILIDADE LIMITADA #1403482"
  ],
  "acoes_nesta_rodada": false,
- "lido_do_aviso": [
-  "PCIP11"
- ],
- "novos": [
-  "PCIP11 Rendimento"
- ],
- "pdfs": 0
+ "novos": [],
+ "pdfs": 1
 }
