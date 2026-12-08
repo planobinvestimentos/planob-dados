@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-08T22:00:16.342Z",
+ "gerado": "2026-12-08T22:15:15.102Z",
  "hora": 19,
  "fnet": {
-  "linhas": 1189,
+  "linhas": 1191,
   "avisos": 471,
   "relatorios": 145
  },
@@ -35,10 +35,6 @@
   "FUNDO DE INVESTIMENTO IMOBILIÁRIO WINGS RENDA IMOBILIÁRIA MASTER - RESPONSABILIDADE LIMITADA #1403482"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 10,
-  "acoes": "não consultadas"
- },
  "novos": [],
  "pdfs": 0
 }
