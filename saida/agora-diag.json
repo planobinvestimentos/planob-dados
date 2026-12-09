@@ -1,13 +1,14 @@
 {
- "gerado": "2026-12-09T12:00:17.681Z",
+ "gerado": "2026-12-09T12:15:17.640Z",
  "hora": 9,
  "fnet": {
-  "linhas": 777,
-  "avisos": 159,
+  "linhas": 778,
+  "avisos": 160,
   "relatorios": 100
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FII RZRM #1405392",
   "FII PATL VBI #1405166",
   "FII A BRANCA #1404619",
   "PATRIA OPORTUNIDADES IMOBILIÁRIAS FUNDO DE INVESTIMENTO IMOBILIÁRIO #1404594",
@@ -28,10 +29,6 @@
   "RBR RENDA FIXA CDI+ FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1404535"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 14,
-  "acoes": "não consultadas"
- },
  "novos": [],
  "pdfs": 0
 }
