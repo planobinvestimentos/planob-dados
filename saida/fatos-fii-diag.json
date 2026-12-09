@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T12:01:13.413Z",
+ "gerado": "2026-12-09T15:00:56.865Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 134,
  "top": {
@@ -59,21 +59,22 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 378,
+  "linhas_vistas": 396,
   "categorias": {
-   "Informes Periódicos": 105,
-   "Aviso aos Cotistas - Estruturado": 61,
+   "Informes Periódicos": 112,
+   "Aviso aos Cotistas - Estruturado": 63,
    "Relatórios": 58,
+   "Assembleia": 42,
    "Aviso aos Cotistas": 41,
-   "Assembleia": 38,
    "Oferta Pública de Distribuição de Cotas": 21,
-   "Atos de Deliberação do Administrador": 16,
-   "Regulamento": 14
+   "Atos de Deliberação do Administrador": 17,
+   "Regulamento": 16
   },
-  "fatos_relevantes": 12,
+  "fatos_relevantes": 13,
   "de_fiis_liquidos": 6
  },
  "fatos_sem_ticker": [
+  "FII V2EDCORP",
   "FUNDO DE INVESTIMENTO IMOBILIÁRIO ATRIA RESPONSABILIDADE LIMITADA,",
   "BM FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
   "FII VECT REN",
