@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-08T22:04:01.265Z",
+ "gerado": "2026-12-09T09:30:17.151Z",
  "modo": "hoje",
- "hoje": "2026-12-08",
+ "hoje": "2026-12-09",
  "global_recebidos": 105,
- "global": "ok (0 de alto impacto)",
- "ibge_recebidos": 2,
+ "global": "ok (4 de alto impacto)",
+ "ibge_recebidos": 3,
  "ibge_chaves": [
   "id",
   "titulo",
@@ -23,16 +23,21 @@
   "link"
  ],
  "ibge_amostra": [
-  "{\"id\":4586,\"titulo\":\"Atlas Nacional do Brasil Milton Santos, 2ª edição\",\"descricao\":\"\",\"data_divulgacao\":\"08/12/2026 18:00:00\",\"tipo_id\":6,\"tipo\":\"Produtos da Geociências\",\"produto_id\":0,\"nome_produto\":\"\",\"alias_produto\":\"\",\"descricao_produto\":\"\",\"ano_referencia_inicio\":0,\"mes_referencia_inicio\":0,\"ano_referencia_fim\":0,\"mes_referencia_fim\":0,\"link\":\"https://www.ibge.gov.br/comunicados/48499-o-ibg",
-  "{\"id\":4334,\"titulo\":\"Pesquisa Mensal de Comércio\",\"descricao\":\"\",\"data_divulgacao\":\"08/12/2026 12:00:00\",\"tipo_id\":1,\"tipo\":\"Divulgação de Indicadores\",\"produto_id\":9227,\"nome_produto\":\"Pesquisa Mensal de Comércio\",\"alias_produto\":\"pesquisa-mensal-de-comercio\",\"descricao_produto\":\"<p>A <strong>Pesquisa Mensal de Comércio</strong> produz indicadores que permitem acompanhar o comportamento conjuntur"
+  "{\"id\":4578,\"titulo\":\"Estatísticas do Registro Civil\",\"descricao\":\"\",\"data_divulgacao\":\"09/12/2026 13:00:00\",\"tipo_id\":5,\"tipo\":\"Estudos e Pesquisas Estruturais e Especiais\",\"produto_id\":9110,\"nome_produto\":\"Estatísticas do Registro Civil#Vitais1\",\"alias_produto\":\"estatisticas-do-registro-civil\",\"descricao_produto\":\"\",\"ano_referencia_inicio\":2025,\"mes_referencia_inicio\":0,\"ano_referencia_fim\":0,\"me",
+  "{\"id\":4595,\"titulo\":\"Base Cartográfica Contínua do Estado do Rio Grande do Norte, escala 1:100.000, BC100_RN, versão 2026\",\"descricao\":\"\",\"data_divulgacao\":\"09/12/2026 13:00:00\",\"tipo_id\":6,\"tipo\":\"Produtos da Geociências\",\"produto_id\":15807,\"nome_produto\":\"Bases cartográficas contínuas - Estados\",\"alias_produto\":\"estados\",\"descricao_produto\":\"\",\"ano_referencia_inicio\":0,\"mes_referencia_inicio\":0,",
+  "{\"id\":4335,\"titulo\":\"Pesquisa Industrial Mensal: Produção Física - Regional\",\"descricao\":\"\",\"data_divulgacao\":\"09/12/2026 12:00:00\",\"tipo_id\":1,\"tipo\":\"Divulgação de Indicadores\",\"produto_id\":9296,\"nome_produto\":\"PIM-PF Regional#pimpf2\",\"alias_produto\":\"pesquisa-industrial-mensal-producao-fisica-regional\",\"descricao_produto\":\"<p>A <strong>Pesquisa Industrial Mensal Produção Física – Regional</stro"
  ],
  "ibge_datas": [
-  "08/12/2026 12:00:00",
-  "08/12/2026 18:00:00"
+  "09/12/2026 12:00:00",
+  "09/12/2026 13:00:00"
  ],
  "ibge": "ok (0 de interesse)",
- "regras": "ok (0)",
+ "regras": "ok (2)",
  "manual": "ok (0)",
- "eventos": 0,
- "por_fonte": {}
+ "traducao_ia": "falhou: Unexpected end of JSON input",
+ "eventos": 3,
+ "por_fonte": {
+  "regra": 2,
+  "global": 1
+ }
 }
