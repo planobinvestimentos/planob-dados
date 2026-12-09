@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T23:00:27.355Z",
+ "gerado": "2026-12-09T23:30:40.685Z",
  "de": "2026-12-07",
  "ate": "2026-12-09",
  "fii": {
@@ -30,15 +30,15 @@
     "remarks": ""
    }
   },
-  "ok": 141,
-  "falhas": 0,
+  "ok": 140,
+  "falhas": 1,
   "semRendimentos": 8,
   "itens": 14
  },
  "acoes": {
   "emissoras": 280,
   "amostra": {
-   "emissora": "AFLT",
+   "emissora": "AGRO",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -51,14 +51,14 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRAFLTACNOR1",
-    "paymentDate": "31/12/2026",
-    "rate": "0,15851704140",
-    "relatedTo": "Complementar/2026",
-    "approvedOn": "21/07/2026",
-    "isinCode": "BRAFLTACNOR1",
+    "assetIssued": "BRAGROACNOR7",
+    "paymentDate": "16/11/2026",
+    "rate": "0,30115808232",
+    "relatedTo": "Anual/2026",
+    "approvedOn": "21/10/2026",
+    "isinCode": "BRAGROACNOR7",
     "label": "DIVIDENDO",
-    "lastDatePrior": "24/07/2026",
+    "lastDatePrior": "21/10/2026",
     "remarks": ""
    }
   },
@@ -83,9 +83,9 @@
     "remarks": ""
    }
   },
-  "ok": 268,
-  "falhas": 12,
-  "semDividendos": 86,
+  "ok": 280,
+  "falhas": 0,
+  "semDividendos": 88,
   "itens": 0
  }
 }
