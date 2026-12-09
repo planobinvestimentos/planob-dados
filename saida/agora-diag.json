@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-09T18:00:16.428Z",
+ "gerado": "2026-12-09T18:15:17.683Z",
  "hora": 15,
  "fnet": {
-  "linhas": 808,
+  "linhas": 812,
   "avisos": 161,
   "relatorios": 100
  },
@@ -30,10 +30,6 @@
   "RBR RENDA FIXA CDI+ FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1404535"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 14,
-  "acoes": "não consultadas"
- },
  "novos": [],
  "pdfs": 0
 }
