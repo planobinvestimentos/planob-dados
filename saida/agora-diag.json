@@ -1,13 +1,14 @@
 {
- "gerado": "2026-12-09T12:45:15.715Z",
- "hora": 9,
+ "gerado": "2026-12-09T13:00:17.212Z",
+ "hora": 10,
  "fnet": {
-  "linhas": 781,
-  "avisos": 160,
+  "linhas": 785,
+  "avisos": 161,
   "relatorios": 100
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "REC - FAMI FUNDO DE CRI COTAS AMORTIZÁVEIS - FII - RESPONSABILIDADE LIMITADA #1405435",
   "FII RZRM #1405392",
   "FII PATL VBI #1405166",
   "FII A BRANCA #1404619",
@@ -29,6 +30,10 @@
   "RBR RENDA FIXA CDI+ FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1404535"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 14,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
