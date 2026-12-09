@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T12:33:27.290Z",
+ "gerado": "2026-12-09T13:14:12.932Z",
  "de": "2026-12-07",
  "ate": "2026-12-09",
  "fii": {
@@ -38,7 +38,7 @@
  "acoes": {
   "emissoras": 280,
   "amostra": {
-   "emissora": "ABCB",
+   "emissora": "AGRO",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -51,14 +51,14 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRABCBACNPR4",
-    "paymentDate": "12/08/2026",
-    "rate": "1,16800000000",
-    "relatedTo": "1º Semestre/2026",
-    "approvedOn": "24/06/2026",
-    "isinCode": "BRABCBACNPR4",
-    "label": "JRS CAP PROPRIO",
-    "lastDatePrior": "29/06/2026",
+    "assetIssued": "BRAGROACNOR7",
+    "paymentDate": "16/11/2026",
+    "rate": "0,30115808232",
+    "relatedTo": "Anual/2026",
+    "approvedOn": "21/10/2026",
+    "isinCode": "BRAGROACNOR7",
+    "label": "DIVIDENDO",
+    "lastDatePrior": "21/10/2026",
     "remarks": ""
    }
   },
@@ -83,9 +83,9 @@
     "remarks": ""
    }
   },
-  "ok": 280,
-  "falhas": 0,
-  "semDividendos": 88,
+  "ok": 240,
+  "falhas": 40,
+  "semDividendos": 79,
   "itens": 0
  }
 }
