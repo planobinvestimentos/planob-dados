@@ -1,13 +1,14 @@
 {
- "gerado": "2026-12-09T19:15:15.970Z",
+ "gerado": "2026-12-09T19:30:15.991Z",
  "hora": 16,
  "fnet": {
-  "linhas": 821,
-  "avisos": 161,
+  "linhas": 823,
+  "avisos": 162,
   "relatorios": 100
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FII BTHR #1405967",
   "REC - FAMI FUNDO DE CRI COTAS AMORTIZÁVEIS - FII - RESPONSABILIDADE LIMITADA #1405435",
   "FII RZRM #1405392",
   "FII PATL VBI #1405166",
