@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-09T21:45:16.600Z",
- "hora": 18,
+ "gerado": "2026-12-09T22:00:15.277Z",
+ "hora": 19,
  "fnet": {
-  "linhas": 867,
+  "linhas": 874,
   "avisos": 177,
-  "relatorios": 102
+  "relatorios": 103
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
@@ -35,6 +35,10 @@
   "FII TM #1404566"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 14,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
