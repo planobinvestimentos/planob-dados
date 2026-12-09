@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-09T14:45:16.846Z",
- "hora": 11,
+ "gerado": "2026-12-09T15:00:19.273Z",
+ "hora": 12,
  "fnet": {
-  "linhas": 791,
+  "linhas": 795,
   "avisos": 161,
   "relatorios": 100
  },
@@ -29,7 +29,11 @@
   "FUNDO DE INVESTIMENTO IMOBILIÁRIO - VBI CRÉDITO ALOCAÇÃO ESTRATÉGICA - RESPONSABILIDADE LIMITADA #1404549",
   "RBR RENDA FIXA CDI+ FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1404535"
  ],
- "acoes_nesta_rodada": false,
+ "acoes_nesta_rodada": true,
+ "varredura": {
+  "fii": 14,
+  "acoes": 0
+ },
  "novos": [],
  "pdfs": 0
 }
