@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-09T22:45:15.745Z",
- "hora": 19,
+ "gerado": "2026-12-09T23:00:23.866Z",
+ "hora": 20,
  "fnet": {
-  "linhas": 883,
+  "linhas": 884,
   "avisos": 177,
   "relatorios": 108
  },
@@ -34,7 +34,11 @@
   "HEDGE CRÉDITO CDI RENDA MAIS FUNDO DE FUNDO DE INVESTIMENTO IMOBILIÁRIO #1404576",
   "FII TM #1404566"
  ],
- "acoes_nesta_rodada": false,
+ "acoes_nesta_rodada": true,
+ "varredura": {
+  "fii": 14,
+  "acoes": 0
+ },
  "novos": [],
  "pdfs": 0
 }
