@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-09T21:00:19.540Z",
+ "gerado": "2026-12-09T21:15:22.845Z",
  "hora": 18,
  "fnet": {
-  "linhas": 847,
+  "linhas": 850,
   "avisos": 176,
-  "relatorios": 100
+  "relatorios": 101
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
@@ -35,10 +35,6 @@
   "J SAFRA RENDA ATIVA II FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1404565"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 14,
-  "acoes": "não consultadas"
- },
  "novos": [],
  "pdfs": 0
 }
