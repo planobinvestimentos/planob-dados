@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-09T09:30:17.151Z",
+ "gerado": "2026-12-10T09:30:19.352Z",
  "modo": "hoje",
- "hoje": "2026-12-09",
+ "hoje": "2026-12-10",
  "global_recebidos": 105,
  "global": "ok (4 de alto impacto)",
- "ibge_recebidos": 3,
+ "ibge_recebidos": 2,
  "ibge_chaves": [
   "id",
   "titulo",
@@ -23,21 +23,19 @@
   "link"
  ],
  "ibge_amostra": [
-  "{\"id\":4578,\"titulo\":\"Estatísticas do Registro Civil\",\"descricao\":\"\",\"data_divulgacao\":\"09/12/2026 13:00:00\",\"tipo_id\":5,\"tipo\":\"Estudos e Pesquisas Estruturais e Especiais\",\"produto_id\":9110,\"nome_produto\":\"Estatísticas do Registro Civil#Vitais1\",\"alias_produto\":\"estatisticas-do-registro-civil\",\"descricao_produto\":\"\",\"ano_referencia_inicio\":2025,\"mes_referencia_inicio\":0,\"ano_referencia_fim\":0,\"me",
-  "{\"id\":4595,\"titulo\":\"Base Cartográfica Contínua do Estado do Rio Grande do Norte, escala 1:100.000, BC100_RN, versão 2026\",\"descricao\":\"\",\"data_divulgacao\":\"09/12/2026 13:00:00\",\"tipo_id\":6,\"tipo\":\"Produtos da Geociências\",\"produto_id\":15807,\"nome_produto\":\"Bases cartográficas contínuas - Estados\",\"alias_produto\":\"estados\",\"descricao_produto\":\"\",\"ano_referencia_inicio\":0,\"mes_referencia_inicio\":0,",
-  "{\"id\":4335,\"titulo\":\"Pesquisa Industrial Mensal: Produção Física - Regional\",\"descricao\":\"\",\"data_divulgacao\":\"09/12/2026 12:00:00\",\"tipo_id\":1,\"tipo\":\"Divulgação de Indicadores\",\"produto_id\":9296,\"nome_produto\":\"PIM-PF Regional#pimpf2\",\"alias_produto\":\"pesquisa-industrial-mensal-producao-fisica-regional\",\"descricao_produto\":\"<p>A <strong>Pesquisa Industrial Mensal Produção Física – Regional</stro"
+  "{\"id\":4588,\"titulo\":\"Pesquisa Nacional por Amostra de Domicílios Contínua: Turismo\",\"descricao\":\"\",\"data_divulgacao\":\"10/12/2026 13:00:00\",\"tipo_id\":5,\"tipo\":\"Estudos e Pesquisas Estruturais e Especiais\",\"produto_id\":17270,\"nome_produto\":\"Divulgação anual#pnadc3\",\"alias_produto\":\"pnad-continua\",\"descricao_produto\":\"\",\"ano_referencia_inicio\":2025,\"mes_referencia_inicio\":0,\"ano_referencia_fim\":0,\"me",
+  "{\"id\":4336,\"titulo\":\"Pesquisa Mensal de Serviços\",\"descricao\":\"\",\"data_divulgacao\":\"10/12/2026 12:00:00\",\"tipo_id\":1,\"tipo\":\"Divulgação de Indicadores\",\"produto_id\":9229,\"nome_produto\":\"Pesquisa Mensal de Serviços\",\"alias_produto\":\"pesquisa-mensal-de-servicos\",\"descricao_produto\":\"<p align=\\\"justify\\\">A <strong>Pesquisa Mensal de Serviços</strong> produz indicadores que permitem acompanhar o compo"
  ],
  "ibge_datas": [
-  "09/12/2026 12:00:00",
-  "09/12/2026 13:00:00"
+  "10/12/2026 12:00:00",
+  "10/12/2026 13:00:00"
  ],
- "ibge": "ok (0 de interesse)",
- "regras": "ok (2)",
+ "ibge": "ok (1 de interesse)",
+ "regras": "ok (0)",
  "manual": "ok (0)",
- "traducao_ia": "falhou: Unexpected end of JSON input",
  "eventos": 3,
  "por_fonte": {
-  "regra": 2,
-  "global": 1
+  "ibge": 1,
+  "global": 2
  }
 }
