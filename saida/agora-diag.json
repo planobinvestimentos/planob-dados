@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-10T19:00:16.304Z",
+ "gerado": "2026-12-10T19:15:14.812Z",
  "hora": 16,
  "fnet": {
-  "linhas": 900,
+  "linhas": 902,
   "avisos": 168,
   "relatorios": 92
  },
@@ -27,11 +27,7 @@
   "REC - FAMI FUNDO DE CRI COTAS AMORTIZÁVEIS - FII - RESPONSABILIDADE LIMITADA #1405435",
   "FII RZRM #1405392"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 6,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "novos": [],
  "pdfs": 0
 }
