@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-10T21:00:18.620Z",
+ "gerado": "2026-12-10T21:15:15.332Z",
  "hora": 18,
  "fnet": {
-  "linhas": 929,
+  "linhas": 938,
   "avisos": 182,
-  "relatorios": 92
+  "relatorios": 100
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
@@ -35,10 +35,6 @@
   "FII VIOL #1406008"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 6,
-  "acoes": "não consultadas"
- },
  "novos": [],
- "pdfs": 0
+ "pdfs": 6
 }
