@@ -1,13 +1,19 @@
 {
- "gerado": "2026-12-10T19:30:16.170Z",
+ "gerado": "2026-12-10T19:45:40.160Z",
  "hora": 16,
  "fnet": {
-  "linhas": 903,
-  "avisos": 168,
+  "linhas": 914,
+  "avisos": 173,
   "relatorios": 92
  },
- "avisos_novos": [],
+ "avisos_novos": [
+  "MCCI11:1407404"
+ ],
  "avisos_sem_ticker": [
+  "FII RTEL #1407410",
+  "INVITATO DIRETTO REAL ESTATE CRÉDITO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1407409",
+  "MAUÁ CAPITAL CRÉDITO IMOBILIÁRIO ESTRUTURADO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE #1407408",
+  "FII TELM #1407407",
   "FII MAGM #1407151",
   "FII DOVEL #1406827",
   "ALIANZA CRÉDITO RENDA MAIS FUNDO DE INVESTIMENTO IMOBILIÁRIO MASTER - RESPONSABILIDADE LIMITADA #1406202",
@@ -28,6 +34,11 @@
   "FII RZRM #1405392"
  ],
  "acoes_nesta_rodada": false,
- "novos": [],
+ "lido_do_aviso": [
+  "MCCI11"
+ ],
+ "novos": [
+  "MCCI11 Rendimento"
+ ],
  "pdfs": 0
 }
