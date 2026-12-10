@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-10T12:00:35.568Z",
+ "gerado": "2026-12-10T15:01:22.991Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 134,
  "top": {
@@ -59,19 +59,19 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 554,
+  "linhas_vistas": 572,
   "categorias": {
-   "Informes Periódicos": 156,
-   "Aviso aos Cotistas - Estruturado": 73,
+   "Informes Periódicos": 161,
+   "Aviso aos Cotistas - Estruturado": 74,
    "Comunicado ao Mercado": 71,
-   "Relatórios": 69,
-   "Assembleia": 53,
+   "Relatórios": 70,
+   "Assembleia": 56,
    "Aviso aos Cotistas": 47,
-   "Oferta Pública de Distribuição de Cotas": 25,
-   "Regulamento": 22
+   "Oferta Pública de Distribuição de Cotas": 28,
+   "Regulamento": 24
   },
-  "fatos_relevantes": 14,
-  "de_fiis_liquidos": 7
+  "fatos_relevantes": 15,
+  "de_fiis_liquidos": 8
  },
  "fatos_sem_ticker": [
   "FII V2EDCORP",
@@ -82,14 +82,14 @@
   "FII HCTB",
   "FII BREI"
  ],
- "analisados": 0,
+ "analisados": 1,
  "sem_texto": 0,
  "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
  "reprovadas": [],
- "materias_novas": 0,
+ "materias_novas": 1,
  "telegram": {
-  "enviados": 0,
+  "enviados": 1,
   "erros": []
  }
 }
