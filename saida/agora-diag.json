@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-10T23:00:16.105Z",
+ "gerado": "2026-12-10T23:15:18.334Z",
  "hora": 20,
  "fnet": {
   "linhas": 969,
@@ -34,11 +34,7 @@
   "CLASSE ÚNICA DE COTAS DO AZ QUEST PANORAMA CRÉDITO VINTAGE I FI IMOBILIÁRIO RESP LIMITADA #1406014",
   "FII BREI #1406011"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 6,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "novos": [],
  "pdfs": 0
 }
