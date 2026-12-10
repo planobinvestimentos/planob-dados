@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-09T09:00:16.699Z",
+ "gerado": "2026-12-10T09:00:17.542Z",
  "modo": "manha",
  "coingecko": "ok",
  "cnbc": "ok: 22 itens",
- "yahoo": "5 ok",
+ "yahoo": "4 ok",
  "stooq": "0 ok",
  "minerio": "sina",
  "itens": {
@@ -11,6 +11,7 @@
   "stoxx": "cnbc",
   "dax": "cnbc",
   "ftse": "cnbc",
+  "cac": "cnbc",
   "ftmib": "cnbc",
   "ssec": "cnbc",
   "n225": "cnbc",
@@ -29,7 +30,6 @@
   "ymf": "yahoo",
   "esf": "yahoo",
   "nqf": "yahoo",
-  "cac": "yahoo",
   "tio": "yahoo"
  },
  "faltando": []
