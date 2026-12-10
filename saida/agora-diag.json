@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-10T12:45:17.086Z",
- "hora": 9,
+ "gerado": "2026-12-10T13:00:18.884Z",
+ "hora": 10,
  "fnet": {
-  "linhas": 847,
+  "linhas": 851,
   "avisos": 166,
-  "relatorios": 91
+  "relatorios": 92
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
@@ -26,6 +26,10 @@
   "FII RZRM #1405392"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 6,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
