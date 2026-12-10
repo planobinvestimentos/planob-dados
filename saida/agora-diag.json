@@ -1,13 +1,14 @@
 {
- "gerado": "2026-12-10T13:30:18.941Z",
+ "gerado": "2026-12-10T13:45:15.254Z",
  "hora": 10,
  "fnet": {
-  "linhas": 851,
-  "avisos": 166,
+  "linhas": 853,
+  "avisos": 167,
   "relatorios": 92
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FII DOVEL #1406827",
   "ALIANZA CRÉDITO RENDA MAIS FUNDO DE INVESTIMENTO IMOBILIÁRIO MASTER - RESPONSABILIDADE LIMITADA #1406202",
   "FII GUARD MU #1406145",
   "VALORA CDI RENDA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA #1406076",
