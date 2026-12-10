@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-10T02:39:00.164Z",
+ "gerado": "2026-12-10T05:32:15.505Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 134,
  "top": {
@@ -59,12 +59,12 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 550,
+  "linhas_vistas": 552,
   "categorias": {
    "Informes Periódicos": 156,
    "Aviso aos Cotistas - Estruturado": 73,
+   "Comunicado ao Mercado": 70,
    "Relatórios": 69,
-   "Comunicado ao Mercado": 68,
    "Assembleia": 52,
    "Aviso aos Cotistas": 47,
    "Oferta Pública de Distribuição de Cotas": 25,
@@ -82,19 +82,14 @@
   "FII HCTB",
   "FII BREI"
  ],
- "analisados": 0,
+ "analisados": 1,
  "sem_texto": 0,
  "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
- "reprovadas": [
-  {
-   "id": 1406252,
-   "erro": "resposta da IA sem JSON"
-  }
- ],
- "materias_novas": 0,
+ "reprovadas": [],
+ "materias_novas": 1,
  "telegram": {
-  "enviados": 0,
+  "enviados": 1,
   "erros": []
  }
 }
