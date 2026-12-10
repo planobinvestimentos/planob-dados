@@ -1,13 +1,18 @@
 {
- "gerado": "2026-12-10T20:00:17.269Z",
+ "gerado": "2026-12-10T20:15:18.900Z",
  "hora": 17,
  "fnet": {
-  "linhas": 916,
-  "avisos": 173,
+  "linhas": 923,
+  "avisos": 177,
   "relatorios": 92
  },
- "avisos_novos": [],
+ "avisos_novos": [
+  "VGIP11:1407525",
+  "VGIR11:1407524"
+ ],
  "avisos_sem_ticker": [
+  "FII SHOP PDP #1407523",
+  "FII MOGNO HT #1407522",
   "FII RTEL #1407410",
   "INVITATO DIRETTO REAL ESTATE CRÉDITO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1407409",
   "MAUÁ CAPITAL CRÉDITO IMOBILIÁRIO ESTRUTURADO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE #1407408",
@@ -32,10 +37,13 @@
   "FII RZRM #1405392"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 6,
-  "acoes": "não consultadas"
- },
- "novos": [],
+ "lido_do_aviso": [
+  "VGIP11",
+  "VGIR11"
+ ],
+ "novos": [
+  "VGIP11 Rendimento",
+  "VGIR11 Rendimento"
+ ],
  "pdfs": 0
 }
