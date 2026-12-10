@@ -1,14 +1,12 @@
 {
- "gerado": "2026-12-10T19:45:40.160Z",
- "hora": 16,
+ "gerado": "2026-12-10T20:00:17.269Z",
+ "hora": 17,
  "fnet": {
-  "linhas": 914,
+  "linhas": 916,
   "avisos": 173,
   "relatorios": 92
  },
- "avisos_novos": [
-  "MCCI11:1407404"
- ],
+ "avisos_novos": [],
  "avisos_sem_ticker": [
   "FII RTEL #1407410",
   "INVITATO DIRETTO REAL ESTATE CRÉDITO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1407409",
@@ -34,11 +32,10 @@
   "FII RZRM #1405392"
  ],
  "acoes_nesta_rodada": false,
- "lido_do_aviso": [
-  "MCCI11"
- ],
- "novos": [
-  "MCCI11 Rendimento"
- ],
+ "varredura": {
+  "fii": 6,
+  "acoes": "não consultadas"
+ },
+ "novos": [],
  "pdfs": 0
 }
