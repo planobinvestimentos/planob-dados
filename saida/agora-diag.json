@@ -1,13 +1,14 @@
 {
- "gerado": "2026-12-10T18:15:15.582Z",
+ "gerado": "2026-12-10T18:30:20.155Z",
  "hora": 15,
  "fnet": {
-  "linhas": 892,
-  "avisos": 167,
+  "linhas": 895,
+  "avisos": 168,
   "relatorios": 92
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FII MAGM #1407151",
   "FII DOVEL #1406827",
   "ALIANZA CRÉDITO RENDA MAIS FUNDO DE INVESTIMENTO IMOBILIÁRIO MASTER - RESPONSABILIDADE LIMITADA #1406202",
   "FII GUARD MU #1406145",
