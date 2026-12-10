@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-10T11:04:32.603Z",
+ "gerado": "2026-12-10T11:52:12.802Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
@@ -85,16 +85,16 @@
   "novos": 0
  },
  "enet": {
-  "linhas": 1725,
-  "na_janela_e_categorias": 73,
+  "linhas": 1735,
+  "na_janela_e_categorias": 74,
   "sem_cnpj": 102,
-  "entrega_mais_recente": "20261210 10/12/2026 05:32",
+  "entrega_mais_recente": "20261210 10/12/2026 08:43",
   "tentativa": 1
  },
  "fontes": {
-  "enet": 73,
+  "enet": 74,
   "ipe": 0,
-  "apos_juntar": 73
+  "apos_juntar": 74
  },
  "itens": {
   "novos": 0,
@@ -102,16 +102,146 @@
   "com_ia": 0,
   "ia_falhas": 0,
   "fora_do_filtro": 0,
-  "rotina_escondida": 0
+  "rotina_escondida": 1
  },
  "filtro": "sem filtro de lucro (todas as empresas)",
  "gasto_ia": {
   "mes": "2026-12",
   "usd": 0.1698,
-  "chamadas": 187,
+  "chamadas": 188,
   "teto_usd": 5
  },
  "recentes": [
+  {
+   "h": "08:43",
+   "emp": "EMBRAER S.A.",
+   "cat": "Código de Conduta",
+   "tipo": "-",
+   "ass": "",
+   "d": "2026-12-10",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02008-7",
+   "c5": "20260813 13/08/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:42",
+   "emp": "MOVIDA PARTICIPACOES SA",
+   "cat": "Calendário de Eventos Corporativos",
+   "tipo": "-",
+   "ass": "",
+   "d": "2026-12-10",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02382-5",
+   "c5": "20271231 31/12/2027",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:36",
+   "emp": "UNIPAR CARBOCLORO S.A.",
+   "cat": "Valores Mobiliários Negociados e Detidos",
+   "tipo": "Posição Consolidada",
+   "ass": "",
+   "d": "2026-12-10",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "01159-2",
+   "c5": "20261101 11/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:34",
+   "emp": "GRUPO TOKY S.A.",
+   "cat": "Fato Relevante",
+   "tipo": "-",
+   "ass": "Proposta da Administração para a AGE de 06/01/2027",
+   "d": "2026-12-10",
+   "st": "rotina_escondida",
+   "c0": "02546-1",
+   "c5": "20261210 10/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:33",
+   "emp": "GRUPO TOKY S.A.",
+   "cat": "Assembleia",
+   "tipo": "AGE",
+   "ass": "Manual para participação",
+   "d": "2026-12-10",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02546-1",
+   "c5": "20270106 06/01/2027 10:00",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:33",
+   "emp": "UNIPAR CARBOCLORO S.A.",
+   "cat": "Valores Mobiliários Negociados e Detidos",
+   "tipo": "Posição Individual - Cia, Controladas e Coligadas",
+   "ass": "",
+   "d": "2026-12-10",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "01159-2",
+   "c5": "20261101 11/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:32",
+   "emp": "GRUPO TOKY S.A.",
+   "cat": "Assembleia",
+   "tipo": "AGE",
+   "ass": "Ação de Responsabilidade Civil contra Administrador; Suspensão de direitos de acionistas; ",
+   "d": "2026-12-10",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02546-1",
+   "c5": "20260106 06/01/2026 10:00",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:25",
+   "emp": "MARCOPOLO S.A.",
+   "cat": "Calendário de Eventos Corporativos",
+   "tipo": "-",
+   "ass": "",
+   "d": "2026-12-10",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "00845-1",
+   "c5": "20271231 31/12/2027",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:23",
+   "emp": "VITTIA S.A.",
+   "cat": "Calendário de Eventos Corporativos",
+   "tipo": "-",
+   "ass": "",
+   "d": "2026-12-10",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02576-3",
+   "c5": "20271231 31/12/2027",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:12",
+   "emp": "GRUPO TOKY S.A.",
+   "cat": "Assembleia",
+   "tipo": "AGE",
+   "ass": "Eleição de Membros do Conselho Fiscal",
+   "d": "2026-12-10",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02546-1",
+   "c5": "20261211 11/12/2026 16:00",
+   "c8": "1",
+   "c9": "AP"
+  },
   {
    "h": "05:32",
    "emp": "SENDAS DISTRIBUIDORA S.A.",
