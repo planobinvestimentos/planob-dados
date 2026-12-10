@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-10T05:32:15.505Z",
+ "gerado": "2026-12-10T07:18:20.228Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 134,
  "top": {
@@ -82,14 +82,14 @@
   "FII HCTB",
   "FII BREI"
  ],
- "analisados": 1,
+ "analisados": 0,
  "sem_texto": 0,
  "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
  "reprovadas": [],
- "materias_novas": 1,
+ "materias_novas": 0,
  "telegram": {
-  "enviados": 1,
+  "enviados": 0,
   "erros": []
  }
 }
