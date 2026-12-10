@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T15:00:56.865Z",
+ "gerado": "2026-12-10T02:39:00.164Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 134,
  "top": {
@@ -59,19 +59,19 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 396,
+  "linhas_vistas": 550,
   "categorias": {
-   "Informes Periódicos": 112,
-   "Aviso aos Cotistas - Estruturado": 63,
-   "Relatórios": 58,
-   "Assembleia": 42,
-   "Aviso aos Cotistas": 41,
-   "Oferta Pública de Distribuição de Cotas": 21,
-   "Atos de Deliberação do Administrador": 17,
-   "Regulamento": 16
+   "Informes Periódicos": 156,
+   "Aviso aos Cotistas - Estruturado": 73,
+   "Relatórios": 69,
+   "Comunicado ao Mercado": 68,
+   "Assembleia": 52,
+   "Aviso aos Cotistas": 47,
+   "Oferta Pública de Distribuição de Cotas": 25,
+   "Regulamento": 22
   },
-  "fatos_relevantes": 13,
-  "de_fiis_liquidos": 6
+  "fatos_relevantes": 14,
+  "de_fiis_liquidos": 7
  },
  "fatos_sem_ticker": [
   "FII V2EDCORP",
@@ -86,7 +86,12 @@
  "sem_texto": 0,
  "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
- "reprovadas": [],
+ "reprovadas": [
+  {
+   "id": 1406252,
+   "erro": "resposta da IA sem JSON"
+  }
+ ],
  "materias_novas": 0,
  "telegram": {
   "enviados": 0,
