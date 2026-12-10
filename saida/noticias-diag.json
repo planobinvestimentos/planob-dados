@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-10T07:18:14.912Z",
+ "gerado": "2026-12-10T09:07:10.367Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
@@ -85,10 +85,10 @@
   "novos": 0
  },
  "enet": {
-  "linhas": 1723,
+  "linhas": 1725,
   "na_janela_e_categorias": 73,
   "sem_cnpj": 102,
-  "entrega_mais_recente": "20261210 10/12/2026 00:54",
+  "entrega_mais_recente": "20261210 10/12/2026 05:32",
   "tentativa": 1
  },
  "fontes": {
@@ -108,10 +108,36 @@
  "gasto_ia": {
   "mes": "2026-12",
   "usd": 0.1698,
-  "chamadas": 184,
+  "chamadas": 185,
   "teto_usd": 5
  },
  "recentes": [
+  {
+   "h": "05:32",
+   "emp": "SENDAS DISTRIBUIDORA S.A.",
+   "cat": "Valores Mobiliários Negociados e Detidos",
+   "tipo": "Posição Consolidada",
+   "ass": "",
+   "d": "2026-12-10",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02537-2",
+   "c5": "20261101 11/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "05:31",
+   "emp": "SENDAS DISTRIBUIDORA S.A.",
+   "cat": "Valores Mobiliários Negociados e Detidos",
+   "tipo": "Posição Individual - Cia, Controladas e Coligadas",
+   "ass": "",
+   "d": "2026-12-10",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02537-2",
+   "c5": "20261101 11/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
   {
    "h": "00:54",
    "emp": "GARMIN LTD",
