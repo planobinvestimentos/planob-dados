@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T05:33:31.043Z",
+ "gerado": "2026-12-11T07:29:23.787Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 134,
  "top": {
@@ -84,22 +84,14 @@
   "FII INHF",
   "FII HCTB"
  ],
- "analisados": 4,
+ "analisados": 0,
  "sem_texto": 0,
  "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
- "reprovadas": [
-  {
-   "id": 1407737,
-   "fundo": "LVBI11",
-   "numeros_fora_do_documento": [
-    "12"
-   ]
-  }
- ],
- "materias_novas": 3,
+ "reprovadas": [],
+ "materias_novas": 0,
  "telegram": {
-  "enviados": 3,
+  "enviados": 0,
   "erros": []
  }
 }

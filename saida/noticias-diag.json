@@ -1,31 +1,30 @@
 {
- "gerado": "2026-12-11T05:31:26.647Z",
+ "gerado": "2026-12-11T07:29:16.425Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
   "modelo": "claude-haiku-5-5",
   "parada": "end_turn",
   "blocos": [
-   "thinking",
    "text"
   ],
   "usado": {
-   "input_tokens": 6268,
+   "input_tokens": 17,
    "cache_creation_input_tokens": 0,
    "cache_read_input_tokens": 0,
    "cache_creation": {
     "ephemeral_5m_input_tokens": 0,
     "ephemeral_1h_input_tokens": 0
    },
-   "output_tokens": 2583,
+   "output_tokens": 4,
    "output_tokens_details": {
-    "thinking_tokens": 1787
+    "thinking_tokens": 0
    },
    "service_tier": "standard",
    "inference_geo": "global",
    "speed": "standard"
   },
-  "texto": "{\"titulo\":\"Banco Bmg aprova novo programa de recompra de até 7.024.235 ações preferenciais\",\"resumo\":\"O Banco Bmg encerra antecipadamente o programa atual e aprova novo programa de recompra de ações, com período de 11 de dezembro de 2026 a 7 de junho de 2028.\",\"paragrafos\":[\"O Banco Bmg S.A. (B3: BM"
+  "texto": "ok"
  },
  "ia_teste": "ok: ok",
  "ipe": {
@@ -94,43 +93,18 @@
   "apos_juntar": 91
  },
  "itens": {
-  "novos": 11,
-  "enviados_agora": 11,
-  "com_ia": 2,
+  "novos": 0,
+  "enviados_agora": 0,
+  "com_ia": 0,
   "ia_falhas": 0,
   "fora_do_filtro": 0,
-  "rotina_escondida": 0,
-  "materias": 6
+  "rotina_escondida": 0
  },
  "filtro": "sem filtro de lucro (todas as empresas)",
- "materias_reprovadas": [
-  {
-   "prot": "1599784",
-   "empresa": "AMBEV S.A.",
-   "numeros_fora_do_documento": [
-    "12"
-   ]
-  },
-  {
-   "prot": "1599494",
-   "empresa": "CIA GAS DE SAO PAULO - COMGAS",
-   "numeros_fora_do_documento": [
-    "5"
-   ]
-  },
-  {
-   "prot": "1599779",
-   "empresa": "BRB BCO DE BRASILIA S.A.",
-   "numeros_fora_do_documento": [
-    "3",
-    "4"
-   ]
-  }
- ],
  "gasto_ia": {
   "mes": "2026-12",
-  "usd": 0.1884,
-  "chamadas": 206,
+  "usd": 0.1942,
+  "chamadas": 211,
   "teto_usd": 5
  },
  "recentes": [
