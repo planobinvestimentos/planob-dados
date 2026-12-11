@@ -1,31 +1,30 @@
 {
- "gerado": "2026-12-11T11:55:16.141Z",
+ "gerado": "2026-12-11T12:00:25.247Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
   "modelo": "claude-haiku-5-5",
   "parada": "end_turn",
   "blocos": [
-   "thinking",
    "text"
   ],
   "usado": {
-   "input_tokens": 1701,
+   "input_tokens": 17,
    "cache_creation_input_tokens": 0,
    "cache_read_input_tokens": 0,
    "cache_creation": {
     "ephemeral_5m_input_tokens": 0,
     "ephemeral_1h_input_tokens": 0
    },
-   "output_tokens": 1977,
+   "output_tokens": 4,
    "output_tokens_details": {
-    "thinking_tokens": 1311
+    "thinking_tokens": 0
    },
    "service_tier": "standard",
    "inference_geo": "global",
    "speed": "standard"
   },
-  "texto": "{\"titulo\":\"PLPL3: grupo de controle passa a ter 75,75% do capital da Companhia\",\"resumo\":\"Bloco de controle da PLPL3 informou participação de 75,75% após aquisições de ações. Acordo de acionistas segue em vigor.\",\"paragrafos\":[\"A PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A. (PLPL3) divulgou, em 11"
+  "texto": "ok"
  },
  "ia_teste": "ok: ok",
  "ipe": {
@@ -82,10 +81,10 @@
   "novos": 0
  },
  "enet": {
-  "linhas": 2532,
+  "linhas": 2554,
   "na_janela_e_categorias": 98,
   "sem_cnpj": 128,
-  "entrega_mais_recente": "20261211 11/12/2026 08:48",
+  "entrega_mais_recente": "20261211 11/12/2026 08:56",
   "tentativa": 1
  },
  "fontes": {
@@ -94,31 +93,307 @@
   "apos_juntar": 98
  },
  "itens": {
-  "novos": 2,
-  "enviados_agora": 2,
+  "novos": 0,
+  "enviados_agora": 0,
   "com_ia": 0,
   "ia_falhas": 0,
   "fora_do_filtro": 0,
-  "rotina_escondida": 0,
-  "materias": 1
+  "rotina_escondida": 0
  },
  "filtro": "sem filtro de lucro (todas as empresas)",
- "materias_reprovadas": [
-  {
-   "prot": "1599862",
-   "empresa": "PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.",
-   "numeros_fora_do_documento": [
-    "3"
-   ]
-  }
- ],
  "gasto_ia": {
   "mes": "2026-12",
   "usd": 0.2015,
-  "chamadas": 221,
+  "chamadas": 222,
   "teto_usd": 5
  },
  "recentes": [
+  {
+   "h": "08:56",
+   "emp": "CACI INTERNATIONAL INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-11",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05812-2",
+   "c5": "20261211 11/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:56",
+   "emp": "RH",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "8-K/A",
+   "d": "2026-12-11",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05761-4",
+   "c5": "20261211 11/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:56",
+   "emp": "GODADDY INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "8-K",
+   "d": "2026-12-11",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05753-3",
+   "c5": "20261211 11/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:56",
+   "emp": "SEA LTD",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-11",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05729-0",
+   "c5": "20261211 11/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:56",
+   "emp": "SK TELECOM CO LTD",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "6-K",
+   "d": "2026-12-11",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05701-0",
+   "c5": "20261211 11/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:56",
+   "emp": "POSCO HOLDINGS INC.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "6-K",
+   "d": "2026-12-11",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05695-2",
+   "c5": "20261211 11/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:56",
+   "emp": "ICICI BANK LTD",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "6-K",
+   "d": "2026-12-11",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05678-2",
+   "c5": "20261211 11/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:55",
+   "emp": "CITIGROUP INC.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "FWP",
+   "d": "2026-12-11",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05010-5",
+   "c5": "20261211 11/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:55",
+   "emp": "CISCO SYSTEMS, INC.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "PX14A6G",
+   "d": "2026-12-11",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05012-1",
+   "c5": "20261211 11/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:55",
+   "emp": "CABLE ONE INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "8-K",
+   "d": "2026-12-11",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05602-2",
+   "c5": "20261211 11/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:55",
+   "emp": "NEWS CORP",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "8-K",
+   "d": "2026-12-11",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05492-5",
+   "c5": "20261211 11/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:55",
+   "emp": "CH ROBINSON WORLDWIDE INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "EFFECT",
+   "d": "2026-12-11",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05452-6",
+   "c5": "20261211 11/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:55",
+   "emp": "THE CIGNA GROUP",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "8-K",
+   "d": "2026-12-11",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05370-8",
+   "c5": "20261211 11/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:55",
+   "emp": "NXP SEMICONDUCTORS NV",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "8-K",
+   "d": "2026-12-11",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05330-9",
+   "c5": "20261211 11/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:55",
+   "emp": "TAKEDA PHARMACEUTICAL CO LTD",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "6-K",
+   "d": "2026-12-11",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05261-2",
+   "c5": "20261211 11/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:55",
+   "emp": "NETEASE INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "6-K",
+   "d": "2026-12-11",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05241-8",
+   "c5": "20261211 11/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:55",
+   "emp": "NOMURA HOLDINGS INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "6-K",
+   "d": "2026-12-11",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05240-0",
+   "c5": "20261211 11/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:55",
+   "emp": "GOLDMAN SACHS GROUP INC.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Documento Diversos",
+   "d": "2026-12-11",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05009-1",
+   "c5": "20261211 11/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:55",
+   "emp": "BANK OF AMERICA CORPORATION",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "424B2",
+   "d": "2026-12-11",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05005-9",
+   "c5": "20261211 11/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:55",
+   "emp": "ARCELORMITTAL",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "6-K",
+   "d": "2026-12-11",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05008-3",
+   "c5": "20261211 11/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:55",
+   "emp": "JPMORGAN CHASE & CO.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "424B2",
+   "d": "2026-12-11",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05057-1",
+   "c5": "20261211 11/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:55",
+   "emp": "WELLS FARGO & COMPANY",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Documento Diversos",
+   "d": "2026-12-11",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05013-0",
+   "c5": "20261211 11/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
   {
    "h": "08:48",
    "emp": "BRK AMBIENTAL - REGIÃO METROPOLITANA DE MACEIÓ S.A",
@@ -152,7 +427,7 @@
    "tipo": "Aquisição/Alienação de Participação Acionária Relevante",
    "ass": "Declaração de Aquisição de Participação Acionária Relevante",
    "d": "2026-12-11",
-   "st": "NOVO",
+   "st": "ja_enviado_antes",
    "c0": "02507-0",
    "c5": "20261211 11/12/2026",
    "c8": "1",
@@ -204,7 +479,7 @@
    "tipo": "Outros avisos",
    "ass": "Dividendos/Juros sobre Capital Próprio",
    "d": "2026-12-11",
-   "st": "NOVO",
+   "st": "ja_enviado_antes",
    "c0": "00329-8",
    "c5": "20261211 11/12/2026",
    "c8": "1",
