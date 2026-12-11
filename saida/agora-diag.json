@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-11T15:45:15.497Z",
- "hora": 12,
+ "gerado": "2026-12-11T16:00:24.044Z",
+ "hora": 13,
  "fnet": {
   "linhas": 904,
   "avisos": 178,
@@ -28,6 +28,10 @@
   "FII DOVEL #1406827"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 5,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
