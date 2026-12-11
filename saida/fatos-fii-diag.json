@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-10T18:00:48.411Z",
+ "gerado": "2026-12-11T05:33:31.043Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 134,
  "top": {
@@ -59,37 +59,47 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 603,
+  "linhas_vistas": 460,
   "categorias": {
-   "Informes Periódicos": 174,
-   "Aviso aos Cotistas - Estruturado": 74,
-   "Comunicado ao Mercado": 71,
-   "Assembleia": 70,
-   "Relatórios": 70,
-   "Aviso aos Cotistas": 47,
-   "Oferta Pública de Distribuição de Cotas": 29,
-   "Regulamento": 25
+   "Informes Periódicos": 147,
+   "Comunicado ao Mercado": 66,
+   "Relatórios": 52,
+   "Assembleia": 52,
+   "Aviso aos Cotistas - Estruturado": 37,
+   "Oferta Pública de Distribuição de Cotas": 26,
+   "Aviso aos Cotistas": 20,
+   "Fato Relevante": 19
   },
-  "fatos_relevantes": 15,
-  "de_fiis_liquidos": 8
+  "fatos_relevantes": 19,
+  "de_fiis_liquidos": 10
  },
  "fatos_sem_ticker": [
+  "FII RCAP FOF",
+  "FII BTOWERS",
+  "FII XP MACAE",
   "FII V2EDCORP",
   "FUNDO DE INVESTIMENTO IMOBILIÁRIO ATRIA RESPONSABILIDADE LIMITADA,",
   "BM FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
   "FII VECT REN",
   "FII INHF",
-  "FII HCTB",
-  "FII BREI"
+  "FII HCTB"
  ],
- "analisados": 0,
+ "analisados": 4,
  "sem_texto": 0,
  "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
- "reprovadas": [],
- "materias_novas": 0,
+ "reprovadas": [
+  {
+   "id": 1407737,
+   "fundo": "LVBI11",
+   "numeros_fora_do_documento": [
+    "12"
+   ]
+  }
+ ],
+ "materias_novas": 3,
  "telegram": {
-  "enviados": 0,
+  "enviados": 3,
   "erros": []
  }
 }
