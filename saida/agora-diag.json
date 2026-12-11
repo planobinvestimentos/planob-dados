@@ -1,13 +1,14 @@
 {
- "gerado": "2026-12-11T14:00:17.644Z",
+ "gerado": "2026-12-11T14:15:15.113Z",
  "hora": 11,
  "fnet": {
-  "linhas": 891,
-  "avisos": 177,
-  "relatorios": 99
+  "linhas": 896,
+  "avisos": 178,
+  "relatorios": 103
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "Jacarandá Fundo de Investimento Imobiliário #1408126",
   "BLUE SECURITIES FUNDO DE INVESTIMENTO IMOBILIÁRIO #1408067",
   "FII SUNO LG #1408064",
   "FII BLOG #1408062",
@@ -27,10 +28,6 @@
   "FII DOVEL #1406827"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 5,
-  "acoes": "não consultadas"
- },
  "novos": [],
  "pdfs": 0
 }
