@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T11:14:58.832Z",
+ "gerado": "2026-12-11T11:55:16.141Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
@@ -10,22 +10,22 @@
    "text"
   ],
   "usado": {
-   "input_tokens": 1907,
+   "input_tokens": 1701,
    "cache_creation_input_tokens": 0,
    "cache_read_input_tokens": 0,
    "cache_creation": {
     "ephemeral_5m_input_tokens": 0,
     "ephemeral_1h_input_tokens": 0
    },
-   "output_tokens": 2299,
+   "output_tokens": 1977,
    "output_tokens_details": {
-    "thinking_tokens": 1530
+    "thinking_tokens": 1311
    },
    "service_tier": "standard",
    "inference_geo": "global",
    "speed": "standard"
   },
-  "texto": "```json\n{\"titulo\":\"Fertilizantes Heringer comunica mediação iniciada por controladora indireta\",\"resumo\":\"A controladora indireta da Heringer (FHER3) iniciou mediação e pediu suspensão de 60 dias de cobranças. A companhia afirma que não é parte do processo.\",\"paragrafos\":[\"A Fertilizantes Heringer S"
+  "texto": "{\"titulo\":\"PLPL3: grupo de controle passa a ter 75,75% do capital da Companhia\",\"resumo\":\"Bloco de controle da PLPL3 informou participação de 75,75% após aquisições de ações. Acordo de acionistas segue em vigor.\",\"paragrafos\":[\"A PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A. (PLPL3) divulgou, em 11"
  },
  "ia_teste": "ok: ok",
  "ipe": {
@@ -82,20 +82,20 @@
   "novos": 0
  },
  "enet": {
-  "linhas": 2524,
-  "na_janela_e_categorias": 94,
+  "linhas": 2532,
+  "na_janela_e_categorias": 98,
   "sem_cnpj": 128,
-  "entrega_mais_recente": "20261211 11/12/2026 08:13",
+  "entrega_mais_recente": "20261211 11/12/2026 08:48",
   "tentativa": 1
  },
  "fontes": {
-  "enet": 94,
+  "enet": 98,
   "ipe": 0,
-  "apos_juntar": 94
+  "apos_juntar": 98
  },
  "itens": {
-  "novos": 1,
-  "enviados_agora": 1,
+  "novos": 2,
+  "enviados_agora": 2,
   "com_ia": 0,
   "ia_falhas": 0,
   "fora_do_filtro": 0,
@@ -103,13 +103,126 @@
   "materias": 1
  },
  "filtro": "sem filtro de lucro (todas as empresas)",
+ "materias_reprovadas": [
+  {
+   "prot": "1599862",
+   "empresa": "PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.",
+   "numeros_fora_do_documento": [
+    "3"
+   ]
+  }
+ ],
  "gasto_ia": {
   "mes": "2026-12",
-  "usd": 0.1989,
-  "chamadas": 218,
+  "usd": 0.2015,
+  "chamadas": 221,
   "teto_usd": 5
  },
  "recentes": [
+  {
+   "h": "08:48",
+   "emp": "BRK AMBIENTAL - REGIÃO METROPOLITANA DE MACEIÓ S.A",
+   "cat": "Valores Mobiliários Negociados e Detidos",
+   "tipo": "Posição Consolidada",
+   "ass": "",
+   "d": "2026-12-11",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02699-9",
+   "c5": "20261101 11/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:45",
+   "emp": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
+   "cat": "Fato Relevante",
+   "tipo": "-",
+   "ass": "Programa de Recompra e Equity Swap",
+   "d": "2026-12-11",
+   "st": "sem_ticker_para_o_cnpj",
+   "c0": "02161-0",
+   "c5": "20261210 10/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:43",
+   "emp": "PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Aquisição/Alienação de Participação Acionária Relevante",
+   "ass": "Declaração de Aquisição de Participação Acionária Relevante",
+   "d": "2026-12-11",
+   "st": "NOVO",
+   "c0": "02507-0",
+   "c5": "20261211 11/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:38",
+   "emp": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
+   "cat": "Fato Relevante",
+   "tipo": "-",
+   "ass": "Guidance 2027",
+   "d": "2026-12-11",
+   "st": "sem_ticker_para_o_cnpj",
+   "c0": "02161-0",
+   "c5": "20261211 11/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:34",
+   "emp": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
+   "cat": "Reunião da Administração",
+   "tipo": "Conselho de Administração",
+   "ass": "Programa de Recompra, Equity Swap e Guidance 2027",
+   "d": "2026-12-11",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02161-0",
+   "c5": "20261210 10/12/2026 12:30",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:33",
+   "emp": "COPEL DISTRIBUIÇÃO S A",
+   "cat": "Reunião da Administração",
+   "tipo": "Conselho de Administração",
+   "ass": "Distribuição de Dividendos/Juros sobre Capital Próprio; Capex 2026-2030; Orçamento Corpora",
+   "d": "2026-12-11",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02680-8",
+   "c5": "20261118 18/11/2026 11:00",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:31",
+   "emp": "CIA HABITASUL DE PARTICIPACOES",
+   "cat": "Aviso aos Acionistas",
+   "tipo": "Outros avisos",
+   "ass": "Dividendos/Juros sobre Capital Próprio",
+   "d": "2026-12-11",
+   "st": "NOVO",
+   "c0": "00329-8",
+   "c5": "20261211 11/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:25",
+   "emp": "ECORODOVIAS INFRAESTRUTURA E LOGÍSTICA S.A.",
+   "cat": "Reunião da Administração",
+   "tipo": "Conselho Fiscal",
+   "ass": "Tomar conhecimento do falecimento do membro titular do Conselho Fiscal José Boeing e sua s",
+   "d": "2026-12-11",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "01945-3",
+   "c5": "20261207 07/12/2026 10:00",
+   "c8": "1",
+   "c9": "AP"
+  },
   {
    "h": "08:13",
    "emp": "SOLAR BEBIDAS S.A.",
@@ -182,7 +295,7 @@
    "tipo": "-",
    "ass": "Mediação ECPQ",
    "d": "2026-12-11",
-   "st": "NOVO",
+   "st": "ja_enviado_antes",
    "c0": "02062-1",
    "c5": "20261211 11/12/2026",
    "c8": "1",
