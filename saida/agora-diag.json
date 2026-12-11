@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-11T23:00:17.055Z",
+ "gerado": "2026-12-11T23:15:15.135Z",
  "hora": 20,
  "fnet": {
-  "linhas": 1059,
+  "linhas": 1215,
   "avisos": 216,
   "relatorios": 107
  },
@@ -36,11 +36,7 @@
   "FII RZZI #1408511",
   "FII RZZV #1408510"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 5,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "pendentes": [
   "URPR11"
  ],
