@@ -1,15 +1,16 @@
 {
- "gerado": "2026-12-11T23:30:22.743Z",
+ "gerado": "2026-12-11T23:45:15.762Z",
  "hora": 20,
  "fnet": {
-  "linhas": 1262,
-  "avisos": 216,
+  "linhas": 1288,
+  "avisos": 217,
   "relatorios": 107
  },
  "avisos_novos": [
   "URPR11:1408659"
  ],
  "avisos_sem_ticker": [
+  "IC LOTEAMENTOS E RECEBÍVEIS FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA #1409281",
   "FII AVUR #1408738",
   "FII JHSF CJ #1408733",
   "FII JCSC #1408719",
@@ -33,8 +34,7 @@
   "FII CENU PAX #1408525",
   "FII RCRI #1408516",
   "BTG PACTUAL REAL ESTATE HEDGE FUND MULTIESTRATÉGIA FII RESPONSABILIDADE LIMITADA #1408514",
-  "FII RZZI #1408511",
-  "FII RZZV #1408510"
+  "FII RZZI #1408511"
  ],
  "acoes_nesta_rodada": false,
  "pendentes": [
