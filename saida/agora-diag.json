@@ -1,12 +1,14 @@
 {
- "gerado": "2026-12-11T20:15:24.326Z",
+ "gerado": "2026-12-11T20:30:14.506Z",
  "hora": 17,
  "fnet": {
-  "linhas": 997,
-  "avisos": 209,
+  "linhas": 1002,
+  "avisos": 210,
   "relatorios": 103
  },
- "avisos_novos": [],
+ "avisos_novos": [
+  "URPR11:1408659"
+ ],
  "avisos_sem_ticker": [
   "FII JCIN #1408650",
   "ORIZ RE CRÉDITO ESTRUTURADO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1408639",
@@ -35,6 +37,9 @@
   "FII RZZR #1408496"
  ],
  "acoes_nesta_rodada": false,
+ "pendentes": [
+  "URPR11"
+ ],
  "novos": [],
  "pdfs": 0
 }
