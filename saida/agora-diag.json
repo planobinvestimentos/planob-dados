@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-11T14:45:14.055Z",
- "hora": 11,
+ "gerado": "2026-12-11T15:00:16.269Z",
+ "hora": 12,
  "fnet": {
-  "linhas": 897,
+  "linhas": 899,
   "avisos": 178,
   "relatorios": 103
  },
@@ -27,7 +27,11 @@
   "FII MAGM #1407151",
   "FII DOVEL #1406827"
  ],
- "acoes_nesta_rodada": false,
+ "acoes_nesta_rodada": true,
+ "varredura": {
+  "fii": 5,
+  "acoes": 0
+ },
  "novos": [],
  "pdfs": 0
 }
