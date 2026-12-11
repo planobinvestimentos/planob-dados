@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-11T20:45:15.696Z",
- "hora": 17,
+ "gerado": "2026-12-11T21:00:25.790Z",
+ "hora": 18,
  "fnet": {
-  "linhas": 1009,
+  "linhas": 1011,
   "avisos": 212,
   "relatorios": 103
  },
@@ -37,6 +37,10 @@
   "CONTE BIANCAMANO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1408501"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 5,
+  "acoes": "não consultadas"
+ },
  "pendentes": [
   "URPR11"
  ],
