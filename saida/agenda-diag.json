@@ -1,41 +1,14 @@
 {
- "gerado": "2026-12-10T09:30:19.352Z",
+ "gerado": "2026-12-11T03:02:20.230Z",
  "modo": "hoje",
- "hoje": "2026-12-10",
+ "hoje": "2026-12-11",
  "global_recebidos": 105,
- "global": "ok (4 de alto impacto)",
- "ibge_recebidos": 2,
- "ibge_chaves": [
-  "id",
-  "titulo",
-  "descricao",
-  "data_divulgacao",
-  "tipo_id",
-  "tipo",
-  "produto_id",
-  "nome_produto",
-  "alias_produto",
-  "descricao_produto",
-  "ano_referencia_inicio",
-  "mes_referencia_inicio",
-  "ano_referencia_fim",
-  "mes_referencia_fim",
-  "link"
- ],
- "ibge_amostra": [
-  "{\"id\":4588,\"titulo\":\"Pesquisa Nacional por Amostra de Domicílios Contínua: Turismo\",\"descricao\":\"\",\"data_divulgacao\":\"10/12/2026 13:00:00\",\"tipo_id\":5,\"tipo\":\"Estudos e Pesquisas Estruturais e Especiais\",\"produto_id\":17270,\"nome_produto\":\"Divulgação anual#pnadc3\",\"alias_produto\":\"pnad-continua\",\"descricao_produto\":\"\",\"ano_referencia_inicio\":2025,\"mes_referencia_inicio\":0,\"ano_referencia_fim\":0,\"me",
-  "{\"id\":4336,\"titulo\":\"Pesquisa Mensal de Serviços\",\"descricao\":\"\",\"data_divulgacao\":\"10/12/2026 12:00:00\",\"tipo_id\":1,\"tipo\":\"Divulgação de Indicadores\",\"produto_id\":9229,\"nome_produto\":\"Pesquisa Mensal de Serviços\",\"alias_produto\":\"pesquisa-mensal-de-servicos\",\"descricao_produto\":\"<p align=\\\"justify\\\">A <strong>Pesquisa Mensal de Serviços</strong> produz indicadores que permitem acompanhar o compo"
- ],
- "ibge_datas": [
-  "10/12/2026 12:00:00",
-  "10/12/2026 13:00:00"
- ],
- "ibge": "ok (1 de interesse)",
+ "global": "ok (1 de alto impacto)",
+ "ibge": "falhou: The operation was aborted due to timeout",
  "regras": "ok (0)",
  "manual": "ok (0)",
- "eventos": 3,
+ "eventos": 1,
  "por_fonte": {
-  "ibge": 1,
-  "global": 2
+  "global": 1
  }
 }
