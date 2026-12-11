@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-11T02:30:20.725Z",
- "de": "2026-12-08",
- "ate": "2026-12-10",
+ "gerado": "2026-12-11T11:50:11.766Z",
+ "de": "2026-12-09",
+ "ate": "2026-12-11",
  "fii": {
   "fonte": "B3 (fundos listados)",
   "fundos": 141,
@@ -33,7 +33,7 @@
   "ok": 141,
   "falhas": 0,
   "semRendimentos": 8,
-  "itens": 6
+  "itens": 5
  },
  "acoes": {
   "emissoras": 280,
