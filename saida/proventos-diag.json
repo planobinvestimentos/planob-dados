@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-11T23:30:47.689Z",
+ "gerado": "2026-12-12T00:00:16.155Z",
  "de": "2026-12-09",
  "ate": "2026-12-11",
  "fii": {
   "fonte": "B3 (fundos listados)",
   "fundos": 141,
   "amostra": {
-   "fundo": "FII AUTONOMY",
+   "fundo": "FII AFHI CRI",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -19,14 +19,14 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRAIECCTF009",
-    "paymentDate": "08/12/2026",
-    "rate": "0,38000000000",
-    "relatedTo": "Novembro/2026",
-    "approvedOn": "30/11/2026",
-    "isinCode": "BRAIECCTF009",
+    "assetIssued": "BRAFHICTF005",
+    "paymentDate": "24/11/2026",
+    "rate": "0,97000000000",
+    "relatedTo": "Outubro-2026/2026",
+    "approvedOn": "16/11/2026",
+    "isinCode": "BRAFHICTF005",
     "label": "RENDIMENTO",
-    "lastDatePrior": "30/11/2026",
+    "lastDatePrior": "16/11/2026",
     "remarks": ""
    }
   },
@@ -38,7 +38,7 @@
  "acoes": {
   "emissoras": 280,
   "amostra": {
-   "emissora": "ABCB",
+   "emissora": "AFLT",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -51,19 +51,19 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRABCBACNPR4",
-    "paymentDate": "12/08/2026",
-    "rate": "1,16800000000",
-    "relatedTo": "1º Semestre/2026",
-    "approvedOn": "24/06/2026",
-    "isinCode": "BRABCBACNPR4",
-    "label": "JRS CAP PROPRIO",
-    "lastDatePrior": "29/06/2026",
+    "assetIssued": "BRAFLTACNOR1",
+    "paymentDate": "22/12/2026",
+    "rate": "0,15851704140",
+    "relatedTo": "Complementar/2026",
+    "approvedOn": "21/07/2026",
+    "isinCode": "BRAFLTACNOR1",
+    "label": "DIVIDENDO",
+    "lastDatePrior": "24/07/2026",
     "remarks": ""
    }
   },
   "amostraBonificacao": {
-   "emissora": "AGRO",
+   "emissora": "ALUP",
    "campos": [
     "assetIssued",
     "factor",
@@ -74,18 +74,18 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRAGROACNOR7",
-    "factor": "9.900,00000000000",
-    "approvedOn": "31/10/2007",
-    "isinCode": "BRAGROACNOR7",
-    "label": "DESDOBRAMENTO",
-    "lastDatePrior": "31/10/2007",
+    "assetIssued": "BRALUPACNOR8",
+    "factor": "4,00000000000",
+    "approvedOn": "16/04/2025",
+    "isinCode": "BRALUPACNOR8",
+    "label": "BONIFICACAO",
+    "lastDatePrior": "16/04/2025",
     "remarks": ""
    }
   },
-  "ok": 280,
-  "falhas": 0,
-  "semDividendos": 89,
+  "ok": 272,
+  "falhas": 8,
+  "semDividendos": 86,
   "itens": 0
  }
 }
