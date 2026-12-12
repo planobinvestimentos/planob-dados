@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-12T05:26:26.388Z",
+ "gerado": "2026-12-12T07:25:17.560Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 134,
  "top": {
@@ -85,14 +85,14 @@
   "FII XP MACAE",
   "FII V2EDCORP"
  ],
- "analisados": 5,
+ "analisados": 0,
  "sem_texto": 0,
- "fora_do_escopo": 3,
+ "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
  "reprovadas": [],
- "materias_novas": 2,
+ "materias_novas": 0,
  "telegram": {
-  "enviados": 2,
+  "enviados": 0,
   "erros": []
  }
 }
