@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-12T02:30:20.691Z",
- "de": "2026-12-09",
- "ate": "2026-12-11",
+ "gerado": "2026-12-12T12:00:29.453Z",
+ "de": "2026-12-10",
+ "ate": "2026-12-12",
  "fii": {
   "fonte": "B3 (fundos listados)",
   "fundos": 141,
   "amostra": {
-   "fundo": "FII AFHI CRI",
+   "fundo": "FII ADSH    ",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -19,26 +19,26 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRAFHICTF005",
-    "paymentDate": "24/11/2026",
-    "rate": "0,97000000000",
-    "relatedTo": "Outubro-2026/2026",
+    "assetIssued": "BRADSHCTF009",
+    "paymentDate": "23/11/2026",
+    "rate": "0,03000000000",
+    "relatedTo": "OUTUBRO/2026",
     "approvedOn": "16/11/2026",
-    "isinCode": "BRAFHICTF005",
+    "isinCode": "BRADSHCTF009",
     "label": "RENDIMENTO",
     "lastDatePrior": "16/11/2026",
     "remarks": ""
    }
   },
-  "ok": 140,
-  "falhas": 1,
-  "semRendimentos": 8,
-  "itens": 5
+  "ok": 139,
+  "falhas": 2,
+  "semRendimentos": 9,
+  "itens": 3
  },
  "acoes": {
   "emissoras": 280,
   "amostra": {
-   "emissora": "AGRO",
+   "emissora": "ABEV",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -51,14 +51,14 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRAGROACNOR7",
-    "paymentDate": "16/11/2026",
-    "rate": "0,30115808232",
+    "assetIssued": "BRABEVACNOR1",
+    "paymentDate": "31/12/2026",
+    "rate": "0,07130000000",
     "relatedTo": "Anual/2026",
-    "approvedOn": "21/10/2026",
-    "isinCode": "BRAGROACNOR7",
-    "label": "DIVIDENDO",
-    "lastDatePrior": "21/10/2026",
+    "approvedOn": "29/07/2026",
+    "isinCode": "BRABEVACNOR1",
+    "label": "JRS CAP PROPRIO",
+    "lastDatePrior": "21/09/2026",
     "remarks": ""
    }
   },
@@ -85,7 +85,7 @@
   },
   "ok": 280,
   "falhas": 0,
-  "semDividendos": 89,
+  "semDividendos": 90,
   "itens": 0
  }
 }
