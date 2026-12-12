@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-12T14:56:39.570Z",
+ "gerado": "2026-12-12T15:30:07.114Z",
  "de": "2026-12-10",
  "ate": "2026-12-12",
  "fii": {
   "fonte": "B3 (fundos listados)",
   "fundos": 141,
   "amostra": {
-   "fundo": "FII AUTONOMY",
+   "fundo": "FII AFHI CRI",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -19,14 +19,14 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRAIECCTF009",
-    "paymentDate": "08/12/2026",
-    "rate": "0,38000000000",
-    "relatedTo": "Novembro/2026",
-    "approvedOn": "30/11/2026",
-    "isinCode": "BRAIECCTF009",
+    "assetIssued": "BRAFHICTF005",
+    "paymentDate": "24/11/2026",
+    "rate": "0,97000000000",
+    "relatedTo": "Outubro-2026/2026",
+    "approvedOn": "16/11/2026",
+    "isinCode": "BRAFHICTF005",
     "label": "RENDIMENTO",
-    "lastDatePrior": "30/11/2026",
+    "lastDatePrior": "16/11/2026",
     "remarks": ""
    }
   },
@@ -38,7 +38,7 @@
  "acoes": {
   "emissoras": 280,
   "amostra": {
-   "emissora": "AFLT",
+   "emissora": "AGRO",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -51,14 +51,14 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRAFLTACNOR1",
-    "paymentDate": "22/12/2026",
-    "rate": "0,15851704140",
-    "relatedTo": "Complementar/2026",
-    "approvedOn": "21/07/2026",
-    "isinCode": "BRAFLTACNOR1",
+    "assetIssued": "BRAGROACNOR7",
+    "paymentDate": "16/11/2026",
+    "rate": "0,30115808232",
+    "relatedTo": "Anual/2026",
+    "approvedOn": "21/10/2026",
+    "isinCode": "BRAGROACNOR7",
     "label": "DIVIDENDO",
-    "lastDatePrior": "24/07/2026",
+    "lastDatePrior": "21/10/2026",
     "remarks": ""
    }
   },
