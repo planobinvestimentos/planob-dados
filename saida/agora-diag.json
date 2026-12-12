@@ -1,14 +1,12 @@
 {
- "gerado": "2026-12-12T00:15:15.901Z",
- "hora": 21,
+ "gerado": "2026-12-12T14:10:53.686Z",
+ "hora": 11,
  "fnet": {
-  "linhas": 1290,
-  "avisos": 217,
-  "relatorios": 107
+  "linhas": 1230,
+  "avisos": 203,
+  "relatorios": 102
  },
- "avisos_novos": [
-  "URPR11:1408659"
- ],
+ "avisos_novos": [],
  "avisos_sem_ticker": [
   "IC LOTEAMENTOS E RECEBÍVEIS FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA #1409281",
   "FII AVUR #1408738",
@@ -37,9 +35,10 @@
   "FII RZZI #1408511"
  ],
  "acoes_nesta_rodada": false,
- "desistiu": [
-  "URPR11"
- ],
+ "varredura": {
+  "fii": 3,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
