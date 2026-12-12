@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-11T23:45:15.762Z",
- "hora": 20,
+ "gerado": "2026-12-12T00:00:15.570Z",
+ "hora": 21,
  "fnet": {
-  "linhas": 1288,
+  "linhas": 1290,
   "avisos": 217,
   "relatorios": 107
  },
@@ -36,7 +36,11 @@
   "BTG PACTUAL REAL ESTATE HEDGE FUND MULTIESTRATÉGIA FII RESPONSABILIDADE LIMITADA #1408514",
   "FII RZZI #1408511"
  ],
- "acoes_nesta_rodada": false,
+ "acoes_nesta_rodada": true,
+ "varredura": {
+  "fii": 5,
+  "acoes": 0
+ },
  "pendentes": [
   "URPR11"
  ],
