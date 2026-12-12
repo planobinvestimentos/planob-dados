@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-11T11:00:31.123Z",
+ "gerado": "2026-12-12T00:30:31.916Z",
  "hoje": "2026-12-11",
- "hora": "08:00",
+ "hora": "21:30",
  "modo": "medo",
  "leitura": {
-  "data": "2026-12-11",
-  "valor": 5,
-  "proxima_atualizacao_em_segundos": "46769"
+  "data": "2026-12-12",
+  "valor": 7,
+  "proxima_atualizacao_em_segundos": "84568"
  },
- "resultado": "medo e ganância das 8h00 enviado (5, Medo extremo)"
+ "resultado": "medo e ganância das 21h30 enviado (7, Medo extremo)"
 }
