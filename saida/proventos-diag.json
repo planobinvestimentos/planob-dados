@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-12T00:30:22.006Z",
+ "gerado": "2026-12-12T01:00:22.588Z",
  "de": "2026-12-09",
  "ate": "2026-12-11",
  "fii": {
@@ -30,9 +30,9 @@
     "remarks": ""
    }
   },
-  "ok": 137,
-  "falhas": 4,
-  "semRendimentos": 8,
+  "ok": 130,
+  "falhas": 11,
+  "semRendimentos": 7,
   "itens": 5
  },
  "acoes": {
@@ -83,9 +83,9 @@
     "remarks": ""
    }
   },
-  "ok": 268,
-  "falhas": 12,
-  "semDividendos": 86,
+  "ok": 280,
+  "falhas": 0,
+  "semDividendos": 89,
   "itens": 0
  }
 }
