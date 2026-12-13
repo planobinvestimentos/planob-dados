@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-12T03:35:12.208Z",
+ "gerado": "2026-12-13T02:11:52.223Z",
  "consultados": 973,
  "com_dados": 385,
  "sem_dados": 342,
@@ -13,8 +13,8 @@
   "AGRX11",
   "ALUG11",
   "AMAR3",
-  "AMER3",
   "AMOB3",
+  "AMER3",
   "APXR11",
   "APXU11",
   "ARGE11",
@@ -40,8 +40,8 @@
  "via_b3": 0,
  "b3": {
   "consultadas": 320,
-  "ok": 320,
-  "falhas": 0,
+  "ok": 317,
+  "falhas": 3,
   "recuperados": 0,
   "erro": null,
   "amostra": null
