@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-14T19:00:17.853Z",
+ "gerado": "2026-12-14T19:15:16.091Z",
  "hora": 16,
  "fnet": {
-  "linhas": 1377,
+  "linhas": 1381,
   "avisos": 185,
   "relatorios": 95
  },
@@ -17,11 +17,7 @@
   "AUGME CRÉDITO ESTRUTURADO FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA #1410439",
   "FII AFHF #1409564"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 0,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "pendentes": [
   "AJFI11",
   "ADSH11"
