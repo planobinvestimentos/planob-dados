@@ -1,16 +1,21 @@
 {
- "gerado": "2026-12-14T16:15:16.481Z",
+ "gerado": "2026-12-14T16:30:22.638Z",
  "hora": 13,
  "fnet": {
-  "linhas": 1315,
-  "avisos": 179,
+  "linhas": 1316,
+  "avisos": 180,
   "relatorios": 95
  },
- "avisos_novos": [],
+ "avisos_novos": [
+  "ADSH11:1410433"
+ ],
  "avisos_sem_ticker": [
   "FII AFHF #1409564"
  ],
  "acoes_nesta_rodada": false,
+ "pendentes": [
+  "ADSH11"
+ ],
  "novos": [],
  "pdfs": 0
 }
