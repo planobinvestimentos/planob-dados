@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-14T15:45:16.026Z",
- "hora": 12,
+ "gerado": "2026-12-14T16:00:18.796Z",
+ "hora": 13,
  "fnet": {
-  "linhas": 1280,
+  "linhas": 1305,
   "avisos": 179,
   "relatorios": 95
  },
@@ -11,6 +11,10 @@
   "FII AFHF #1409564"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 0,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
