@@ -1,23 +1,16 @@
 {
- "gerado": "2026-12-14T15:15:15.755Z",
+ "gerado": "2026-12-14T15:30:17.415Z",
  "hora": 12,
  "fnet": {
-  "linhas": 1251,
+  "linhas": 1266,
   "avisos": 179,
   "relatorios": 95
  },
- "avisos_novos": [
-  "MIDW11:1410041"
- ],
+ "avisos_novos": [],
  "avisos_sem_ticker": [
   "FII AFHF #1409564"
  ],
  "acoes_nesta_rodada": false,
- "lido_do_aviso": [
-  "MIDW11"
- ],
- "novos": [
-  "MIDW11 Rendimento"
- ],
+ "novos": [],
  "pdfs": 0
 }
