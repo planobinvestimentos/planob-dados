@@ -1,19 +1,20 @@
 {
- "gerado": "2026-12-14T19:45:23.250Z",
- "hora": 16,
+ "gerado": "2026-12-14T20:00:22.561Z",
+ "hora": 17,
  "fnet": {
-  "linhas": 1403,
-  "avisos": 200,
+  "linhas": 1418,
+  "avisos": 203,
   "relatorios": 95
  },
  "avisos_novos": [
   "RBRK11:1410780",
-  "RBRX11:1410770",
-  "RZAK11:1410767",
   "AJFI11:1410438",
   "ADSH11:1410433"
  ],
  "avisos_sem_ticker": [
+  "FII GSRF #1410834",
+  "FII GFDL #1410830",
+  "FII HOMS #1410827",
   "IRIDIUM GERAÇÃO DISTRIBUÍDA IVI FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1410774",
   "ARTON CAPITÂNIA FOF FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1410773",
   "FII SHPP #1410772",
@@ -33,18 +34,15 @@
   "FII AFHF #1409564"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 0,
+  "acoes": "não consultadas"
+ },
  "pendentes": [
   "RBRK11",
   "AJFI11",
   "ADSH11"
  ],
- "lido_do_aviso": [
-  "RBRX11",
-  "RZAK11"
- ],
- "novos": [
-  "RBRX11 Rendimento",
-  "RZAK11 Rendimento"
- ],
+ "novos": [],
  "pdfs": 0
 }
