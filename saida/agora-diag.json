@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-14T22:00:14.997Z",
+ "gerado": "2026-12-14T22:15:16.145Z",
  "hora": 19,
  "fnet": {
-  "linhas": 1541,
+  "linhas": 1546,
   "avisos": 220,
   "relatorios": 107
  },
@@ -38,10 +38,6 @@
   "CAPITÂNIA HEDGE FUND FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1410749"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 0,
-  "acoes": "não consultadas"
- },
  "pendentes": [
   "CPUR11",
   "RBRK11"
