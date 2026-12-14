@@ -1,17 +1,17 @@
 {
- "gerado": "2026-12-14T20:45:15.641Z",
- "hora": 17,
+ "gerado": "2026-12-14T21:00:18.476Z",
+ "hora": 18,
  "fnet": {
-  "linhas": 1461,
-  "avisos": 216,
-  "relatorios": 95
+  "linhas": 1465,
+  "avisos": 217,
+  "relatorios": 97
  },
  "avisos_novos": [
-  "CPSH11:1411018",
-  "CPUR11:1411014",
+  "CPUR11:1411065",
   "RBRK11:1410780"
  ],
  "avisos_sem_ticker": [
+  "FII DAYC REM #1411062",
   "FII RJDA #1410911",
   "FII SHPP #1410886",
   "FII VENUS #1410873",
@@ -35,19 +35,17 @@
   "FII MCMV #1410754",
   "CAPITÂNIA HEDGE FUND FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1410749",
   "SC JIVEMAUÁ CORPORATE FUNDO DE INVESTIMENTO IMOBILIÁRIO #1410446",
-  "FUNDO DE INVESTIMENTO IMOBILIÁRIO TG RENDA URBANA FEEDER - RESPONSABILIDADE LIMITADA #1410443",
-  "MAUÁ CAPITAL HIGH GRADE FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA #1410442"
+  "FUNDO DE INVESTIMENTO IMOBILIÁRIO TG RENDA URBANA FEEDER - RESPONSABILIDADE LIMITADA #1410443"
  ],
  "acoes_nesta_rodada": false,
- "lido_do_aviso": [
-  "CPSH11"
- ],
+ "varredura": {
+  "fii": 0,
+  "acoes": "não consultadas"
+ },
  "pendentes": [
   "CPUR11",
   "RBRK11"
  ],
- "novos": [
-  "CPSH11 Rendimento"
- ],
+ "novos": [],
  "pdfs": 0
 }
