@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-12T12:47:12.278Z",
+ "gerado": "2026-12-14T12:02:25.513Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 134,
  "top": {
@@ -59,19 +59,19 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 732,
+  "linhas_vistas": 423,
   "categorias": {
-   "Informes Periódicos": 365,
-   "Comunicado ao Mercado": 69,
-   "Assembleia": 69,
-   "Relatórios": 53,
-   "Aviso aos Cotistas - Estruturado": 45,
-   "Aviso aos Cotistas": 33,
-   "Oferta Pública de Distribuição de Cotas": 27,
-   "Fato Relevante": 24
+   "Informes Periódicos": 279,
+   "Assembleia": 30,
+   "Aviso aos Cotistas - Estruturado": 24,
+   "Aviso aos Cotistas": 20,
+   "Relatórios": 15,
+   "Fato Relevante": 14,
+   "Oferta Pública de Distribuição de Cotas": 13,
+   "Atos de Deliberação do Administrador": 12
   },
-  "fatos_relevantes": 24,
-  "de_fiis_liquidos": 11
+  "fatos_relevantes": 14,
+  "de_fiis_liquidos": 5
  },
  "fatos_sem_ticker": [
   "FII HCTB",
@@ -79,11 +79,7 @@
   "FII ZAGH",
   "FII INHF",
   "FII ICDI",
-  "FII HUSI",
-  "FII RCAP FOF",
-  "FII BTOWERS",
-  "FII XP MACAE",
-  "FII V2EDCORP"
+  "FII HUSI"
  ],
  "analisados": 0,
  "sem_texto": 0,
