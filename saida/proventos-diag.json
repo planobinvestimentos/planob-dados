@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-14T00:00:22.234Z",
+ "gerado": "2026-12-14T00:30:17.948Z",
  "de": "2026-12-11",
  "ate": "2026-12-13",
  "fii": {
@@ -15,11 +15,55 @@
  },
  "acoes": {
   "emissoras": 280,
-  "amostra": null,
-  "erro": "as primeiras consultas falharam (The operation was aborted due to timeout): endereço bloqueado ou mudou",
-  "ok": 0,
-  "falhas": 8,
-  "semDividendos": 0,
+  "amostra": {
+   "emissora": "ALLD",
+   "campos": [
+    "assetIssued",
+    "paymentDate",
+    "rate",
+    "relatedTo",
+    "approvedOn",
+    "isinCode",
+    "label",
+    "lastDatePrior",
+    "remarks"
+   ],
+   "primeiro": {
+    "assetIssued": "BRALLDACNOR3",
+    "paymentDate": "12/11/2026",
+    "rate": "0,48124087968",
+    "relatedTo": "Complementar/2025",
+    "approvedOn": "29/09/2026",
+    "isinCode": "BRALLDACNOR3",
+    "label": "JRS CAP PROPRIO",
+    "lastDatePrior": "05/10/2026",
+    "remarks": ""
+   }
+  },
+  "amostraBonificacao": {
+   "emissora": "ALPA",
+   "campos": [
+    "assetIssued",
+    "factor",
+    "approvedOn",
+    "isinCode",
+    "label",
+    "lastDatePrior",
+    "remarks"
+   ],
+   "primeiro": {
+    "assetIssued": "BRALPAACNOR0",
+    "factor": "25,00000000000",
+    "approvedOn": "20/03/2019",
+    "isinCode": "BRALPAACNOR0",
+    "label": "BONIFICACAO",
+    "lastDatePrior": "20/03/2019",
+    "remarks": ""
+   }
+  },
+  "ok": 276,
+  "falhas": 4,
+  "semDividendos": 89,
   "itens": 0
  }
 }
