@@ -1,14 +1,12 @@
 {
- "gerado": "2026-12-14T21:15:20.460Z",
+ "gerado": "2026-12-14T21:30:20.492Z",
  "hora": 18,
  "fnet": {
-  "linhas": 1476,
+  "linhas": 1483,
   "avisos": 220,
-  "relatorios": 99
+  "relatorios": 102
  },
  "avisos_novos": [
-  "WTSP11:1411069",
-  "HBCR11:1411068",
   "CPUR11:1411065",
   "RBRK11:1410780"
  ],
@@ -40,17 +38,10 @@
   "CAPITÂNIA HEDGE FUND FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1410749"
  ],
  "acoes_nesta_rodada": false,
- "lido_do_aviso": [
-  "WTSP11",
-  "HBCR11"
- ],
  "pendentes": [
   "CPUR11",
   "RBRK11"
  ],
- "novos": [
-  "WTSP11 Rendimento",
-  "HBCR11 Rendimento"
- ],
+ "novos": [],
  "pdfs": 0
 }
