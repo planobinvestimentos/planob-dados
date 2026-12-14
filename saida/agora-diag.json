@@ -1,20 +1,23 @@
 {
- "gerado": "2026-12-14T12:00:19.154Z",
+ "gerado": "2026-12-14T12:15:14.304Z",
  "hora": 9,
  "fnet": {
-  "linhas": 1093,
-  "avisos": 177,
+  "linhas": 1094,
+  "avisos": 178,
   "relatorios": 91
  },
- "avisos_novos": [],
+ "avisos_novos": [
+  "AFHI11:1409581"
+ ],
  "avisos_sem_ticker": [
   "FII AFHF #1409564"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 0,
-  "acoes": "não consultadas"
- },
- "novos": [],
+ "lido_do_aviso": [
+  "AFHI11"
+ ],
+ "novos": [
+  "AFHI11 Rendimento"
+ ],
  "pdfs": 0
 }
