@@ -1,16 +1,20 @@
 {
- "gerado": "2026-12-14T21:00:18.476Z",
+ "gerado": "2026-12-14T21:15:20.460Z",
  "hora": 18,
  "fnet": {
-  "linhas": 1465,
-  "avisos": 217,
-  "relatorios": 97
+  "linhas": 1476,
+  "avisos": 220,
+  "relatorios": 99
  },
  "avisos_novos": [
+  "WTSP11:1411069",
+  "HBCR11:1411068",
   "CPUR11:1411065",
   "RBRK11:1410780"
  ],
  "avisos_sem_ticker": [
+  "FII ELDORADO #1411079",
+  "FII TRUEMULT #1411078",
   "FII DAYC REM #1411062",
   "FII RJDA #1410911",
   "FII SHPP #1410886",
@@ -33,19 +37,20 @@
   "FII RDLI #1410758",
   "FII TRANSINC #1410756",
   "FII MCMV #1410754",
-  "CAPITÂNIA HEDGE FUND FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1410749",
-  "SC JIVEMAUÁ CORPORATE FUNDO DE INVESTIMENTO IMOBILIÁRIO #1410446",
-  "FUNDO DE INVESTIMENTO IMOBILIÁRIO TG RENDA URBANA FEEDER - RESPONSABILIDADE LIMITADA #1410443"
+  "CAPITÂNIA HEDGE FUND FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1410749"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 0,
-  "acoes": "não consultadas"
- },
+ "lido_do_aviso": [
+  "WTSP11",
+  "HBCR11"
+ ],
  "pendentes": [
   "CPUR11",
   "RBRK11"
  ],
- "novos": [],
+ "novos": [
+  "WTSP11 Rendimento",
+  "HBCR11 Rendimento"
+ ],
  "pdfs": 0
 }
