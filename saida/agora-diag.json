@@ -1,14 +1,13 @@
 {
- "gerado": "2026-12-14T23:30:16.817Z",
+ "gerado": "2026-12-14T23:45:20.762Z",
  "hora": 20,
  "fnet": {
-  "linhas": 1658,
+  "linhas": 1664,
   "avisos": 220,
-  "relatorios": 110
+  "relatorios": 112
  },
  "avisos_novos": [
-  "CPUR11:1411065",
-  "RBRK11:1410780"
+  "CPUR11:1411065"
  ],
  "avisos_sem_ticker": [
   "FII ELDORADO #1411079",
@@ -40,9 +39,6 @@
  "acoes_nesta_rodada": false,
  "pendentes": [
   "CPUR11"
- ],
- "desistiu": [
-  "RBRK11"
  ],
  "novos": [],
  "pdfs": 0
