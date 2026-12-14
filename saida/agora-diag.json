@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-14T23:15:14.909Z",
+ "gerado": "2026-12-14T23:30:16.817Z",
  "hora": 20,
  "fnet": {
-  "linhas": 1594,
+  "linhas": 1658,
   "avisos": 220,
   "relatorios": 110
  },
@@ -39,7 +39,9 @@
  ],
  "acoes_nesta_rodada": false,
  "pendentes": [
-  "CPUR11",
+  "CPUR11"
+ ],
+ "desistiu": [
   "RBRK11"
  ],
  "novos": [],
