@@ -1,16 +1,14 @@
 {
- "gerado": "2026-12-15T12:30:19.526Z",
+ "gerado": "2026-12-15T12:45:17.302Z",
  "hora": 9,
  "fnet": {
-  "linhas": 1709,
-  "avisos": 223,
-  "relatorios": 112
+  "linhas": 1712,
+  "avisos": 224,
+  "relatorios": 114
  },
- "avisos_novos": [
-  "SNME11:1411928",
-  "SNCI11:1411927"
- ],
+ "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FUNDO DE INVESTIMENTO IMOBILIÁRIO RIZA MALLS FEEDER - RESPONSABILIDADE LIMITADA #1411946",
   "FII ELDORADO #1411079",
   "FII TRUEMULT #1411078",
   "FII WTC SP #1411069",
@@ -34,17 +32,9 @@
   "FII AINE #1410763",
   "JGP DESENVOLVIMENTO I FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1410761",
   "FII RZZE #1410759",
-  "FII RDLI #1410758",
-  "FII TRANSINC #1410756"
+  "FII RDLI #1410758"
  ],
  "acoes_nesta_rodada": false,
- "lido_do_aviso": [
-  "SNME11",
-  "SNCI11"
- ],
- "novos": [
-  "SNME11 Rendimento",
-  "SNCI11 Rendimento"
- ],
+ "novos": [],
  "pdfs": 0
 }
