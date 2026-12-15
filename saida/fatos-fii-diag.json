@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-15T09:45:53.945Z",
+ "gerado": "2026-12-15T11:52:24.919Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 130,
  "top": {
@@ -59,27 +59,27 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 616,
+  "linhas_vistas": 619,
   "categorias": {
    "Informes Periódicos": 444,
    "Relatórios": 36,
    "Assembleia": 33,
-   "Aviso aos Cotistas - Estruturado": 27,
+   "Aviso aos Cotistas - Estruturado": 28,
    "Aviso aos Cotistas": 20,
    "Outras Informações": 13,
    "Regulamento": 12,
    "Atos de Deliberação do Administrador": 11
   },
-  "fatos_relevantes": 5,
-  "de_fiis_liquidos": 3
+  "fatos_relevantes": 7,
+  "de_fiis_liquidos": 5
  },
  "fatos_sem_ticker": [
   "FII BLUE LOG",
   "FII AFHF"
  ],
- "analisados": 3,
+ "analisados": 2,
  "sem_texto": 0,
- "fora_do_escopo": 1,
+ "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
  "reprovadas": [],
  "materias_novas": 2,
