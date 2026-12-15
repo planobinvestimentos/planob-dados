@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-15T17:00:22.405Z",
+ "gerado": "2026-12-15T17:15:24.229Z",
  "hora": 14,
  "fnet": {
-  "linhas": 1753,
+  "linhas": 1752,
   "avisos": 224,
   "relatorios": 115
  },
@@ -35,13 +35,6 @@
   "FII RDLI #1410758"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 12,
-  "acoes": "não consultadas"
- },
- "novos": [
-  "ADSH11 Rendimento",
-  "AJFI11 Rendimento"
- ],
+ "novos": [],
  "pdfs": 0
 }
