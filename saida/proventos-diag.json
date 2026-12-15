@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-15T17:18:39.166Z",
+ "gerado": "2026-12-15T19:41:57.884Z",
  "de": "2026-12-13",
  "ate": "2026-12-15",
  "fii": {
   "fonte": "B3 (fundos listados)",
   "fundos": 137,
   "amostra": {
-   "fundo": "FII ADSH    ",
+   "fundo": "FII AFHI CRI",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -19,12 +19,12 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRADSHCTF009",
+    "assetIssued": "BRAFHICTF005",
     "paymentDate": "21/12/2026",
-    "rate": "0,03000000000",
-    "relatedTo": "NOVEMBRO/2026",
+    "rate": "0,97000000000",
+    "relatedTo": "Novembro-2026/2026",
     "approvedOn": "14/12/2026",
-    "isinCode": "BRADSHCTF009",
+    "isinCode": "BRAFHICTF005",
     "label": "RENDIMENTO",
     "lastDatePrior": "14/12/2026",
     "remarks": ""
