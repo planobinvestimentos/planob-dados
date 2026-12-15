@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-15T19:15:17.705Z",
+ "gerado": "2026-12-15T19:30:17.239Z",
  "hora": 16,
  "fnet": {
   "linhas": 1962,
@@ -34,11 +34,7 @@
   "FII RDLI #1410758",
   "FII TRANSINC #1410756"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 12,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "novos": [],
  "pdfs": 0
 }
