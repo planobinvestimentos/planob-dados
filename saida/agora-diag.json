@@ -1,17 +1,19 @@
 {
- "gerado": "2026-12-15T00:15:16.362Z",
- "hora": 21,
+ "gerado": "2026-12-15T12:00:22.054Z",
+ "hora": 9,
  "fnet": {
-  "linhas": 1670,
-  "avisos": 220,
+  "linhas": 1700,
+  "avisos": 221,
   "relatorios": 112
  },
  "avisos_novos": [
+  "SNEL11:1411892",
   "CPUR11:1411065"
  ],
  "avisos_sem_ticker": [
   "FII ELDORADO #1411079",
   "FII TRUEMULT #1411078",
+  "FII WTC SP #1411069",
   "FII DAYC REM #1411062",
   "FII RJDA #1410911",
   "FII SHPP #1410886",
@@ -24,6 +26,7 @@
   "FII GSRF #1410834",
   "FII GFDL #1410830",
   "FII HOMS #1410827",
+  "FII RBRK PAX #1410780",
   "IRIDIUM GERAÇÃO DISTRIBUÍDA IVI FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1410774",
   "ARTON CAPITÂNIA FOF FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1410773",
   "FII JASC REN #1410768",
@@ -32,14 +35,21 @@
   "JGP DESENVOLVIMENTO I FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1410761",
   "FII RZZE #1410759",
   "FII RDLI #1410758",
-  "FII TRANSINC #1410756",
-  "FII MCMV #1410754",
-  "CAPITÂNIA HEDGE FUND FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1410749"
+  "FII TRANSINC #1410756"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 0,
+  "acoes": "não consultadas"
+ },
+ "lido_do_aviso": [
+  "SNEL11"
+ ],
  "pendentes": [
   "CPUR11"
  ],
- "novos": [],
+ "novos": [
+  "SNEL11 Rendimento"
+ ],
  "pdfs": 0
 }
