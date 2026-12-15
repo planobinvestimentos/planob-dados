@@ -1,13 +1,12 @@
 {
- "gerado": "2026-12-15T12:00:22.054Z",
+ "gerado": "2026-12-15T12:15:16.395Z",
  "hora": 9,
  "fnet": {
-  "linhas": 1700,
+  "linhas": 1701,
   "avisos": 221,
   "relatorios": 112
  },
  "avisos_novos": [
-  "SNEL11:1411892",
   "CPUR11:1411065"
  ],
  "avisos_sem_ticker": [
@@ -38,18 +37,8 @@
   "FII TRANSINC #1410756"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 0,
-  "acoes": "não consultadas"
- },
- "lido_do_aviso": [
-  "SNEL11"
- ],
- "pendentes": [
-  "CPUR11"
- ],
  "novos": [
-  "SNEL11 Rendimento"
+  "CPUR11 Rendimento"
  ],
  "pdfs": 0
 }
