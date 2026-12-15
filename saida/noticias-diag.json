@@ -1,30 +1,31 @@
 {
- "gerado": "2026-12-15T15:51:09.743Z",
+ "gerado": "2026-12-15T16:24:41.911Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
   "modelo": "claude-haiku-5-5",
   "parada": "end_turn",
   "blocos": [
+   "thinking",
    "text"
   ],
   "usado": {
-   "input_tokens": 17,
+   "input_tokens": 2370,
    "cache_creation_input_tokens": 0,
    "cache_read_input_tokens": 0,
    "cache_creation": {
     "ephemeral_5m_input_tokens": 0,
     "ephemeral_1h_input_tokens": 0
    },
-   "output_tokens": 4,
+   "output_tokens": 2085,
    "output_tokens_details": {
-    "thinking_tokens": 0
+    "thinking_tokens": 1307
    },
    "service_tier": "standard",
    "inference_geo": "global",
    "speed": "standard"
   },
-  "texto": "ok"
+  "texto": "```json\n{\"titulo\":\"Motiva (MOTV3): Governo de SP decreta intervenção nas Linhas 8 e 9 por até 180 dias\",\"resumo\":\"Governo de SP decretou intervenção na concessão das Linhas 8-Diamante e 9-Esmeralda por até 180 (cento e oitenta) dias, informa fato relevante da Motiva.\",\"paragrafos\":[\"A Motiva Infraes"
  },
  "ia_teste": "ok: ok",
  "ipe": {
@@ -76,33 +77,290 @@
   "novos": 0
  },
  "enet": {
-  "linhas": 1827,
-  "na_janela_e_categorias": 89,
+  "linhas": 1846,
+  "na_janela_e_categorias": 90,
   "sem_cnpj": 92,
-  "entrega_mais_recente": "20261215 15/12/2026 12:48",
+  "entrega_mais_recente": "20261215 15/12/2026 13:23",
   "tentativa": 1
  },
  "fontes": {
-  "enet": 89,
+  "enet": 90,
   "ipe": 47,
-  "apos_juntar": 93
+  "apos_juntar": 94
  },
  "itens": {
-  "novos": 0,
-  "enviados_agora": 0,
+  "novos": 1,
+  "enviados_agora": 1,
   "com_ia": 0,
   "ia_falhas": 0,
   "fora_do_filtro": 0,
-  "rotina_escondida": 0
+  "rotina_escondida": 0,
+  "materias": 0
  },
  "filtro": "sem filtro de lucro (todas as empresas)",
+ "materias_reprovadas": [
+  {
+   "prot": "1600893",
+   "empresa": "MOTIVA INFRAESTRUTURA DE MOBILIDADE S.A.",
+   "numeros_fora_do_documento": [
+    "12"
+   ]
+  }
+ ],
  "gasto_ia": {
   "mes": "2026-12",
-  "usd": 0.2635,
-  "chamadas": 281,
+  "usd": 0.2648,
+  "chamadas": 283,
   "teto_usd": 5
  },
  "recentes": [
+  {
+   "h": "13:23",
+   "emp": "CIA DISTRIB DE GAS DO RIO DE JANEIRO-CEG",
+   "cat": "Assembleia",
+   "tipo": "AGE",
+   "ass": "Mapa de Votação do Escriturador",
+   "d": "2026-12-15",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "01661-6",
+   "c5": "20261217 17/12/2026 11:00",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "13:22",
+   "emp": "MOTIVA INFRAESTRUTURA DE MOBILIDADE S.A.",
+   "cat": "Fato Relevante",
+   "tipo": "-",
+   "ass": "Fato Relevante - Intervenção Linhas 8 & 9",
+   "d": "2026-12-15",
+   "st": "NOVO",
+   "c0": "01882-1",
+   "c5": "20261215 15/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "13:07",
+   "emp": "CONSTRUTORA ADOLPHO LINDENBERG S.A.",
+   "cat": "Reunião da Administração",
+   "tipo": "Conselho de Administração",
+   "ass": "Prévia BP 2027; agenda de reunião para 2027; aprovação de transação entre partes relaciona",
+   "d": "2026-12-15",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "00472-3",
+   "c5": "20261209 09/12/2026 14:30",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:56",
+   "emp": "DRAFTKINGS INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "144",
+   "d": "2026-12-15",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05725-8",
+   "c5": "20261215 15/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:56",
+   "emp": "BP PLC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "6-K",
+   "d": "2026-12-15",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05659-6",
+   "c5": "20261215 15/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:56",
+   "emp": "OTIS WORLDWIDE CORPORATION",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "25-NSE",
+   "d": "2026-12-15",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05630-8",
+   "c5": "20261215 15/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:56",
+   "emp": "TERADYNE INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "144",
+   "d": "2026-12-15",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05882-3",
+   "c5": "20261215 15/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:55",
+   "emp": "JPMORGAN CHASE & CO.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "424B2",
+   "d": "2026-12-15",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05057-1",
+   "c5": "20261215 15/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:55",
+   "emp": "FORD MOTORS COMPANY",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "8-K",
+   "d": "2026-12-15",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05047-4",
+   "c5": "20261215 15/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:55",
+   "emp": "CITIGROUP INC.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "424B2",
+   "d": "2026-12-15",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05010-5",
+   "c5": "20261215 15/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:55",
+   "emp": "BANK OF AMERICA CORPORATION",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "424B2",
+   "d": "2026-12-15",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05005-9",
+   "c5": "20261215 15/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:55",
+   "emp": "KEYCORP",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "25-NSE",
+   "d": "2026-12-15",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05312-0",
+   "c5": "20261215 15/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:55",
+   "emp": "ANALOG DEVICES INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "144",
+   "d": "2026-12-15",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05268-0",
+   "c5": "20261215 15/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:55",
+   "emp": "NOMURA HOLDINGS INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "424B2",
+   "d": "2026-12-15",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05240-0",
+   "c5": "20261215 15/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:55",
+   "emp": "BANCO SANTANDER SA",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Documento Diversos",
+   "d": "2026-12-15",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05246-9",
+   "c5": "20261215 15/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:55",
+   "emp": "JEFFERIES FINANCIAL GROUP INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "424B2",
+   "d": "2026-12-15",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05560-3",
+   "c5": "20261215 15/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:55",
+   "emp": "MCKESSON CORP",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "144",
+   "d": "2026-12-15",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05489-5",
+   "c5": "20261215 15/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:55",
+   "emp": "BECTON DICKINSON AND CO",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "25-NSE",
+   "d": "2026-12-15",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05448-8",
+   "c5": "20261215 15/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:55",
+   "emp": "TE CONNECTIVITY PLC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-15",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05425-9",
+   "c5": "20261215 15/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
   {
    "h": "12:48",
    "emp": "BB SEGURIDADE PARTICIPAÇÕES S.A.",
@@ -113,19 +371,6 @@
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "02315-9",
    "c5": "20261216 16/12/2026 15:00",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "11:59",
-   "emp": "JOHNSON & JOHNSON",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "Comunicado ao Mercado",
-   "d": "2026-12-15",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05035-0",
-   "c5": "20261215 15/12/2026",
    "c8": "1",
    "c9": "AP"
   },
@@ -143,6 +388,19 @@
    "c9": "AP"
   },
   {
+   "h": "11:59",
+   "emp": "JOHNSON & JOHNSON",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Comunicado ao Mercado",
+   "d": "2026-12-15",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05035-0",
+   "c5": "20261215 15/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
    "h": "11:56",
    "emp": "CONCEBRA - CONCESSIONARIA DAS RODOVIAS CENTRAIS DO BRASIL",
    "cat": "Fato Relevante",
@@ -151,19 +409,6 @@
    "d": "2026-12-15",
    "st": "sem_ticker_para_o_cnpj",
    "c0": "02386-8",
-   "c5": "20261215 15/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "11:55",
-   "emp": "CITIGROUP INC.",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "424B2",
-   "d": "2026-12-15",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05010-5",
    "c5": "20261215 15/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -183,13 +428,13 @@
   },
   {
    "h": "11:55",
-   "emp": "BANK OF AMERICA CORPORATION",
+   "emp": "CITIGROUP INC.",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
    "ass": "424B2",
    "d": "2026-12-15",
    "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05005-9",
+   "c0": "05010-5",
    "c5": "20261215 15/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -229,6 +474,19 @@
    "d": "2026-12-15",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05246-9",
+   "c5": "20261215 15/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "11:55",
+   "emp": "BANK OF AMERICA CORPORATION",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "424B2",
+   "d": "2026-12-15",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05005-9",
    "c5": "20261215 15/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -352,19 +610,6 @@
   },
   {
    "h": "10:55",
-   "emp": "NUCOR CORP",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "8-K",
-   "d": "2026-12-15",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05411-9",
-   "c5": "20261215 15/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "10:55",
    "emp": "AFLAC INC",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -424,6 +669,19 @@
    "d": "2026-12-15",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05696-0",
+   "c5": "20261215 15/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:55",
+   "emp": "NUCOR CORP",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "8-K",
+   "d": "2026-12-15",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05411-9",
    "c5": "20261215 15/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -664,19 +922,6 @@
   },
   {
    "h": "09:56",
-   "emp": "JD.COM INC",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "6-K",
-   "d": "2026-12-15",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05239-6",
-   "c5": "20261215 15/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "09:56",
    "emp": "PFIZER INC.",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -723,6 +968,19 @@
    "d": "2026-12-15",
    "st": "sem_cnpj",
    "c0": "05498-4",
+   "c5": "20261215 15/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "09:56",
+   "emp": "JD.COM INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "6-K",
+   "d": "2026-12-15",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05239-6",
    "c5": "20261215 15/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -847,19 +1105,6 @@
   {
    "h": "09:45",
    "emp": "HRZ TRANSMISSÃO E PARTICIPAÇÕES S.A.",
-   "cat": "Documentos de Oferta de Distribuição Pública",
-   "tipo": "Anúncio de Início de Distribuição Pública",
-   "ass": "Anúncio de Início",
-   "d": "2026-12-15",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "91643-7",
-   "c5": "20261214 14/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "09:45",
-   "emp": "HRZ TRANSMISSÃO E PARTICIPAÇÕES S.A.",
    "cat": "Termo de Emissão de Nota Comercial",
    "tipo": "-",
    "ass": "Termo de Emissão de Notas Comerciais",
@@ -867,6 +1112,19 @@
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "91643-7",
    "c5": "20241211 12/2024",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "09:45",
+   "emp": "HRZ TRANSMISSÃO E PARTICIPAÇÕES S.A.",
+   "cat": "Documentos de Oferta de Distribuição Pública",
+   "tipo": "Anúncio de Início de Distribuição Pública",
+   "ass": "Anúncio de Início",
+   "d": "2026-12-15",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "91643-7",
+   "c5": "20261214 14/12/2026",
    "c8": "1",
    "c9": "AP"
   },
@@ -1132,19 +1390,6 @@
   },
   {
    "h": "08:55",
-   "emp": "NOVO NORDISK A/S",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "6-K",
-   "d": "2026-12-15",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05692-8",
-   "c5": "20261215 15/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "08:55",
    "emp": "HDFC BANK LTD",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -1243,6 +1488,19 @@
    "d": "2026-12-15",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05693-6",
+   "c5": "20261215 15/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:55",
+   "emp": "NOVO NORDISK A/S",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "6-K",
+   "d": "2026-12-15",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05692-8",
    "c5": "20261215 15/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -1413,123 +1671,6 @@
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "00951-2",
    "c5": "20261101 11/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "19:13",
-   "emp": "PETROLEO BRASILEIRO S.A. PETROBRAS",
-   "cat": "Valores Mobiliários Negociados e Detidos",
-   "tipo": "Posição Individual - Cia, Controladas e Coligadas",
-   "ass": "",
-   "d": "2026-12-10",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "00951-2",
-   "c5": "20261101 11/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "19:07",
-   "emp": "PETROLEO BRASILEIRO S.A. PETROBRAS",
-   "cat": "Calendário de Eventos Corporativos",
-   "tipo": "-",
-   "ass": "",
-   "d": "2026-12-10",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "00951-2",
-   "c5": "20271231 31/12/2027",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "18:47",
-   "emp": "VALE S.A.",
-   "cat": "Valores Mobiliários Negociados e Detidos",
-   "tipo": "Posição Consolidada",
-   "ass": "",
-   "d": "2026-12-10",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "00417-0",
-   "c5": "20261101 11/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "18:36",
-   "emp": "VALE S.A.",
-   "cat": "Valores Mobiliários Negociados e Detidos",
-   "tipo": "Posição Individual - Cia, Controladas e Coligadas",
-   "ass": "",
-   "d": "2026-12-10",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "00417-0",
-   "c5": "20261101 11/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "18:23",
-   "emp": "PETROLEO BRASILEIRO S.A. PETROBRAS",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "Petrobras informa sobre a forma de distribuição da remuneração aos acionistas relativa ao ",
-   "d": "2026-12-10",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "00951-2",
-   "c5": "20261210 10/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "18:15",
-   "emp": "VALE S.A.",
-   "cat": "Calendário de Eventos Corporativos",
-   "tipo": "-",
-   "ass": "",
-   "d": "2026-12-10",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "00417-0",
-   "c5": "20271231 31/12/2027",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "18:12",
-   "emp": "ITAUSA S.A.",
-   "cat": "Valores Mobiliários Negociados e Detidos",
-   "tipo": "Posição Consolidada",
-   "ass": "",
-   "d": "2026-12-10",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "00761-7",
-   "c5": "20261101 11/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "18:11",
-   "emp": "ITAUSA S.A.",
-   "cat": "Valores Mobiliários Negociados e Detidos",
-   "tipo": "Posição Individual - Cia, Controladas e Coligadas",
-   "ass": "",
-   "d": "2026-12-10",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "00761-7",
-   "c5": "20261101 11/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "17:35",
-   "emp": "BCO BRADESCO S.A.",
-   "cat": "Calendário de Eventos Corporativos",
-   "tipo": "-",
-   "ass": "",
-   "d": "2026-12-10",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "00090-6",
-   "c5": "20271231 31/12/2027",
    "c8": "1",
    "c9": "AP"
   }
