@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-15T18:15:17.380Z",
+ "gerado": "2026-12-15T18:30:21.555Z",
  "hora": 15,
  "fnet": {
-  "linhas": 1945,
-  "avisos": 224,
+  "linhas": 1954,
+  "avisos": 223,
   "relatorios": 115
  },
  "avisos_novos": [],
@@ -15,7 +15,6 @@
   "FII DAYC REM #1411062",
   "FII RJDA #1410911",
   "FII SHPP #1410886",
-  "FII VENUS #1410873",
   "FII GLCR #1410872",
   "FII CPHG #1410869",
   "FII ONDA ME #1410866",
@@ -32,7 +31,8 @@
   "FII AINE #1410763",
   "JGP DESENVOLVIMENTO I FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1410761",
   "FII RZZE #1410759",
-  "FII RDLI #1410758"
+  "FII RDLI #1410758",
+  "FII TRANSINC #1410756"
  ],
  "acoes_nesta_rodada": false,
  "novos": [],
