@@ -1,13 +1,14 @@
 {
- "gerado": "2026-12-15T12:15:16.395Z",
+ "gerado": "2026-12-15T12:30:19.526Z",
  "hora": 9,
  "fnet": {
-  "linhas": 1701,
-  "avisos": 221,
+  "linhas": 1709,
+  "avisos": 223,
   "relatorios": 112
  },
  "avisos_novos": [
-  "CPUR11:1411065"
+  "SNME11:1411928",
+  "SNCI11:1411927"
  ],
  "avisos_sem_ticker": [
   "FII ELDORADO #1411079",
@@ -37,8 +38,13 @@
   "FII TRANSINC #1410756"
  ],
  "acoes_nesta_rodada": false,
+ "lido_do_aviso": [
+  "SNME11",
+  "SNCI11"
+ ],
  "novos": [
-  "CPUR11 Rendimento"
+  "SNME11 Rendimento",
+  "SNCI11 Rendimento"
  ],
  "pdfs": 0
 }
