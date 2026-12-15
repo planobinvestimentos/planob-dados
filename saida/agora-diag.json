@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-15T18:45:17.320Z",
+ "gerado": "2026-12-15T18:59:36.404Z",
  "hora": 15,
  "fnet": {
   "linhas": 1963,
-  "avisos": 222,
+  "avisos": 218,
   "relatorios": 115
  },
  "avisos_novos": [],
@@ -35,6 +35,10 @@
   "FII TRANSINC #1410756"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 12,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
