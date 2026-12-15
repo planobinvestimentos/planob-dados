@@ -1,14 +1,13 @@
 {
- "gerado": "2026-12-15T20:15:15.488Z",
+ "gerado": "2026-12-15T20:30:15.252Z",
  "hora": 17,
  "fnet": {
-  "linhas": 1963,
-  "avisos": 217,
+  "linhas": 1962,
+  "avisos": 218,
   "relatorios": 115
  },
  "avisos_novos": [
-  "MCRE11:1413149",
-  "BTLG11:1413148"
+  "CPOF11:1413228"
  ],
  "avisos_sem_ticker": [
   "BTG PACTUAL PRIME HOSPITALIDADE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1413153",
@@ -38,17 +37,9 @@
   "FII KONG #1410764"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 12,
-  "acoes": "não consultadas"
- },
- "lido_do_aviso": [
-  "MCRE11",
-  "BTLG11"
+ "pendentes": [
+  "CPOF11"
  ],
- "novos": [
-  "MCRE11 Rendimento",
-  "BTLG11 Rendimento"
- ],
- "pdfs": 1
+ "novos": [],
+ "pdfs": 0
 }
