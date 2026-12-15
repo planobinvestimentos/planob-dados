@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-15T00:00:18.228Z",
+ "gerado": "2026-12-15T00:15:16.362Z",
  "hora": 21,
  "fnet": {
-  "linhas": 1666,
+  "linhas": 1670,
   "avisos": 220,
   "relatorios": 112
  },
@@ -36,11 +36,7 @@
   "FII MCMV #1410754",
   "CAPITÂNIA HEDGE FUND FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1410749"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 0,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "pendentes": [
   "CPUR11"
  ],
