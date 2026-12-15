@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-07T22:31:54.814Z",
+ "gerado": "2026-12-15T06:12:32.075Z",
  "anos": {
   "2025": {
-   "linhas_geral": 13680,
-   "linhas_complemento": 13680,
+   "linhas_geral": 13685,
+   "linhas_complemento": 13685,
    "colunas_geral": [
     "TIPO_FUNDO_CLASSE",
     "CNPJ_FUNDO_CLASSE",
@@ -77,8 +77,8 @@
    ]
   },
   "2026": {
-   "linhas_geral": 13157,
-   "linhas_complemento": 13157,
+   "linhas_geral": 13595,
+   "linhas_complemento": 13595,
    "colunas_geral": [
     "TIPO_FUNDO_CLASSE",
     "CNPJ_FUNDO_CLASSE",
@@ -152,11 +152,11 @@
    ]
   }
  },
- "isins_no_cadastro": 657,
- "fundos_no_informe": 1566,
- "tickers_ligados": 356,
- "sem_isin_no_cadastro": 1197,
- "sem_valor_patrimonial": 1,
+ "isins_no_cadastro": 667,
+ "fundos_no_informe": 1574,
+ "tickers_ligados": 362,
+ "sem_isin_no_cadastro": 1199,
+ "sem_valor_patrimonial": 3,
  "exemplo": [
   [
    "FVPQ11",
@@ -196,28 +196,28 @@
    }
   ],
   [
-   "FMOF11",
+   "FTCE11",
    {
-    "seg": "Escritórios",
-    "vp": 21.4905,
+    "seg": "Multicategoria",
+    "vp": 2984.4018,
     "ref": "2026-10",
-    "cotistas": 374,
-    "pl": 10917335
+    "cotistas": 124,
+    "pl": 4041291905
    }
   ]
  ],
- "liquidos": 134,
- "liquidos_com_vp": 125,
+ "liquidos": 130,
+ "liquidos_com_vp": 121,
  "liquidos_sem_vp": [
-  "FIIP11",
-  "PSEC11",
-  "BTCI11",
   "PMLL11",
+  "BTCI11",
   "TVRI11",
-  "PCIP11",
-  "SMRE11",
+  "PSEC11",
   "FATN11",
-  "RZLC11"
+  "RZLC11",
+  "SMRE11",
+  "PCIP11",
+  "FIIP11"
  ],
  "resultado": "ok"
 }
