@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-15T21:45:15.336Z",
- "hora": 18,
- "fnet_erro": "HTTP 502",
+ "gerado": "2026-12-15T22:00:22.183Z",
+ "hora": 19,
+ "fnet_erro": "The operation was aborted due to timeout",
  "fnet": {
   "linhas": 0,
   "avisos": 0,
