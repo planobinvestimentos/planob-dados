@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-14T10:00:35.524Z",
- "modo": "semana",
- "hoje": "2026-12-14",
- "global_recebidos": 132,
- "global": "ok (15 de alto impacto)",
- "ibge_recebidos": 9,
+ "gerado": "2026-12-15T07:23:36.465Z",
+ "modo": "hoje",
+ "hoje": "2026-12-15",
+ "global_recebidos": 131,
+ "global": "ok (3 de alto impacto)",
+ "ibge_recebidos": 4,
  "ibge_chaves": [
   "id",
   "titulo",
@@ -23,22 +23,20 @@
   "link"
  ],
  "ibge_amostra": [
-  "{\"id\":4585,\"titulo\":\"Pesquisa Nacional de Demografia e Saúde: Características gerais, acesso e utilização ao serviço de saúde e violência contra a mulher\",\"descricao\":\"\",\"data_divulgacao\":\"18/12/2026 13:00:00\",\"tipo_id\":5,\"tipo\":\"Estudos e Pesquisas Estruturais e Especiais\",\"produto_id\":0,\"nome_produto\":\"\",\"alias_produto\":\"\",\"descricao_produto\":\"\",\"ano_referencia_inicio\":2023,\"mes_referencia_inici",
-  "{\"id\":4577,\"titulo\":\"Pesquisa Nacional por Amostra de Domicílios Contínua: Outras formas de trabalho\",\"descricao\":\"\",\"data_divulgacao\":\"16/12/2026 13:00:00\",\"tipo_id\":5,\"tipo\":\"Estudos e Pesquisas Estruturais e Especiais\",\"produto_id\":17270,\"nome_produto\":\"Divulgação anual#pnadc3\",\"alias_produto\":\"pnad-continua\",\"descricao_produto\":\"\",\"ano_referencia_inicio\":2025,\"mes_referencia_inicio\":0,\"ano_ref",
-  "{\"id\":4589,\"titulo\":\"Pesquisa urbanística do entorno dos domicílios: metodologia de seleção dos setores censitários no Censo Demográfico 2022\",\"descricao\":\"\",\"data_divulgacao\":\"16/12/2026 13:00:00\",\"tipo_id\":6,\"tipo\":\"Produtos da Geociências\",\"produto_id\":0,\"nome_produto\":\"\",\"alias_produto\":\"\",\"descricao_produto\":\"\",\"ano_referencia_inicio\":0,\"mes_referencia_inicio\":0,\"ano_referencia_fim\":0,\"mes_re",
-  "{\"id\":4590,\"titulo\":\"Características Urbanísticas do Entorno dos Domicílios 2022: Resultados Experimentais e dados derivados\",\"descricao\":\"\",\"data_divulgacao\":\"16/12/2026 13:00:00\",\"tipo_id\":6,\"tipo\":\"Produtos da Geociências\",\"produto_id\":0,\"nome_produto\":\"\",\"alias_produto\":\"\",\"descricao_produto\":\"\",\"ano_referencia_inicio\":0,\"mes_referencia_inicio\":0,\"ano_referencia_fim\":0,\"mes_referencia_fim\":0,\""
+  "{\"id\":4592,\"titulo\":\"Quadro Geográfico de Referência para Produção, Análise e Disseminação de Estatísticas - 3ª Edição\",\"descricao\":\"\",\"data_divulgacao\":\"15/12/2026 13:00:00\",\"tipo_id\":6,\"tipo\":\"Produtos da Geociências\",\"produto_id\":24233,\"nome_produto\":\"Quadro Geográfico de Referência para Produção, Análise e Disseminação de Estatísticas\",\"alias_produto\":\"quadro-geografico-de-referencia-para-prod",
+  "{\"id\":4340,\"titulo\":\"Pesquisas Trimestrais do Abate de Animais, do Leite, do Couro e da Produção de Ovos de Galinha\",\"descricao\":\"\",\"data_divulgacao\":\"15/12/2026 12:00:00\",\"tipo_id\":1,\"tipo\":\"Divulgação de Indicadores\",\"produto_id\":19111,\"nome_produto\":\"Pesquisas Trimestrais do Abate de Animais, do Leite, do Couro e da Produção de Ovos de Galinha\",\"alias_produto\":\"pesquisas-trimestrais-do-abate-de",
+  "{\"id\":4341,\"titulo\":\"Levantamento Sistemático da Produção Agrícola\",\"descricao\":\"\",\"data_divulgacao\":\"15/12/2026 12:00:00\",\"tipo_id\":1,\"tipo\":\"Divulgação de Indicadores\",\"produto_id\":9201,\"nome_produto\":\"Levantamento Sistemático da Produção Agrícola\",\"alias_produto\":\"levantamento-sistematico-da-producao-agricola\",\"descricao_produto\":\"<p>Obtém informações mensais sobre previsão e acompanhamento de ",
+  "{\"id\":4342,\"titulo\":\"Prognóstico da Safra (2º prognóstico)\",\"descricao\":\"\",\"data_divulgacao\":\"15/12/2026 12:00:00\",\"tipo_id\":1,\"tipo\":\"Divulgação de Indicadores\",\"produto_id\":19068,\"nome_produto\":\"Prognóstico da Safra\",\"alias_produto\":\"prognostico-da-safra\",\"descricao_produto\":\"\",\"ano_referencia_inicio\":2027,\"mes_referencia_inicio\":0,\"ano_referencia_fim\":0,\"mes_referencia_fim\":0,\"link\":\"\"}"
  ],
  "ibge_datas": [
   "15/12/2026 12:00:00",
-  "18/12/2026 13:00:00"
+  "15/12/2026 13:00:00"
  ],
  "ibge": "ok (0 de interesse)",
- "regras": "ok (1)",
+ "regras": "ok (0)",
  "manual": "ok (0)",
- "traducao_ia": "falhou: Unexpected end of JSON input",
- "eventos": 12,
+ "eventos": 3,
  "por_fonte": {
-  "regra": 1,
-  "global": 11
+  "global": 3
  }
 }
