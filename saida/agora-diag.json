@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-15T15:00:18.364Z",
+ "gerado": "2026-12-15T15:15:18.667Z",
  "hora": 12,
  "fnet": {
-  "linhas": 1740,
+  "linhas": 1742,
   "avisos": 224,
-  "relatorios": 114
+  "relatorios": 115
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
@@ -34,11 +34,7 @@
   "FII RZZE #1410759",
   "FII RDLI #1410758"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 0,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "novos": [],
  "pdfs": 0
 }
