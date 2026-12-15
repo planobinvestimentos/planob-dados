@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-15T14:45:16.198Z",
- "hora": 11,
+ "gerado": "2026-12-15T15:00:18.364Z",
+ "hora": 12,
  "fnet": {
-  "linhas": 1738,
+  "linhas": 1740,
   "avisos": 224,
   "relatorios": 114
  },
@@ -34,7 +34,11 @@
   "FII RZZE #1410759",
   "FII RDLI #1410758"
  ],
- "acoes_nesta_rodada": false,
+ "acoes_nesta_rodada": true,
+ "varredura": {
+  "fii": 0,
+  "acoes": 0
+ },
  "novos": [],
  "pdfs": 0
 }
