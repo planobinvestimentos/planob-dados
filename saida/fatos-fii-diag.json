@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-16T22:32:48.087Z",
+ "gerado": "2026-12-16T23:43:20.123Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 130,
  "top": {
@@ -59,7 +59,7 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 1354,
+  "linhas_vistas": 1356,
   "categorias": {
    "Informes Periódicos": 1002,
    "Relatórios": 63,
@@ -70,10 +70,11 @@
    "Oferta Pública de Distribuição de Cotas": 29,
    "Regulamento": 28
   },
-  "fatos_relevantes": 18,
-  "de_fiis_liquidos": 10
+  "fatos_relevantes": 20,
+  "de_fiis_liquidos": 11
  },
  "fatos_sem_ticker": [
+  "MAG OPORTUNIDADES IMOBILIÁRIAS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
   "FII SEQUOIA",
   "FII VENUS",
   "FII V2 RECE",
@@ -82,14 +83,14 @@
   "FII BLUE LOG",
   "FII AFHF"
  ],
- "analisados": 2,
+ "analisados": 1,
  "sem_texto": 0,
- "fora_do_escopo": 1,
- "abaixo_do_minimo": 0,
+ "fora_do_escopo": 0,
+ "abaixo_do_minimo": 1,
  "reprovadas": [],
- "materias_novas": 1,
+ "materias_novas": 0,
  "telegram": {
-  "enviados": 1,
+  "enviados": 0,
   "erros": []
  }
 }
