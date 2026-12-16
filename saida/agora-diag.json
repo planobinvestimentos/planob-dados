@@ -1,14 +1,34 @@
 {
- "gerado": "2026-12-16T00:15:15.528Z",
- "hora": 21,
- "fnet_erro": "The operation was aborted due to timeout",
+ "gerado": "2026-12-16T12:00:19.534Z",
+ "hora": 9,
  "fnet": {
-  "linhas": 0,
-  "avisos": 0,
-  "relatorios": 0
+  "linhas": 1961,
+  "avisos": 135,
+  "relatorios": 80
  },
- "avisos_novos": [],
+ "avisos_novos": [
+  "CPOF11:1413228"
+ ],
+ "avisos_sem_ticker": [
+  "TRX MASTER FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1413566",
+  "FII B VAREJO #1413439",
+  "BTG PACTUAL PRIME HOSPITALIDADE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1413153",
+  "FII BETW #1413151",
+  "FUNDO DE INVESTIMENTO IMOBILIÁRIO PATRIA OPORTUNIDADES EM CRÉDITO IMOBILIÁRIO RL #1413150",
+  "FII CYLD #1413066",
+  "FII ALIANZAC #1413065",
+  "FUNDO DE INVESTIMENTO IMOBILIÁRIO RIZA MALLS FEEDER - RESPONSABILIDADE LIMITADA #1411946"
+ ],
  "acoes_nesta_rodada": false,
- "novos": [],
+ "varredura": {
+  "fii": 21,
+  "acoes": "não consultadas"
+ },
+ "novos": [
+  "CPOF11 Rendimento",
+  "COIN11 Rendimento",
+  "CPUR11 Rendimento",
+  "ETHY11 Rendimento"
+ ],
  "pdfs": 0
 }
