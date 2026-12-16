@@ -1,13 +1,21 @@
 {
- "gerado": "2026-12-16T20:00:23.553Z",
+ "gerado": "2026-12-16T20:15:15.634Z",
  "hora": 17,
  "fnet": {
-  "linhas": 1957,
-  "avisos": 144,
+  "linhas": 1958,
+  "avisos": 151,
   "relatorios": 81
  },
- "avisos_novos": [],
+ "avisos_novos": [
+  "XPML11:1414489",
+  "BROF11:1414486",
+  "BPML11:1414485"
+ ],
  "avisos_sem_ticker": [
+  "FII XP INDL #1414499",
+  "BTG PACTUAL RENDA METROPOLITANA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1414488",
+  "REC ONE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1414487",
+  "FII VCTH #1414484",
   "FII V2 RENDA #1414366",
   "FII V2 RECE #1414365",
   "FII CAMPUSFL #1414364",
@@ -29,10 +37,15 @@
   "FUNDO DE INVESTIMENTO IMOBILIÁRIO RIZA MALLS FEEDER - RESPONSABILIDADE LIMITADA #1411946"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 21,
-  "acoes": "não consultadas"
- },
- "novos": [],
+ "lido_do_aviso": [
+  "XPML11",
+  "BROF11",
+  "BPML11"
+ ],
+ "novos": [
+  "XPML11 Rendimento",
+  "BROF11 Rendimento",
+  "BPML11 Rendimento"
+ ],
  "pdfs": 0
 }
