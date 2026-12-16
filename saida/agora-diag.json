@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-16T15:00:22.587Z",
+ "gerado": "2026-12-16T15:15:21.484Z",
  "hora": 12,
  "fnet": {
   "linhas": 1960,
-  "avisos": 136,
+  "avisos": 135,
   "relatorios": 79
  },
  "avisos_novos": [],
@@ -18,11 +18,7 @@
   "FII ALIANZAC #1413065",
   "FUNDO DE INVESTIMENTO IMOBILIÁRIO RIZA MALLS FEEDER - RESPONSABILIDADE LIMITADA #1411946"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 21,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "novos": [],
  "pdfs": 0
 }
