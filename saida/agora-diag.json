@@ -1,14 +1,12 @@
 {
- "gerado": "2026-12-16T21:30:17.763Z",
+ "gerado": "2026-12-16T21:45:21.582Z",
  "hora": 18,
  "fnet": {
   "linhas": 1957,
-  "avisos": 139,
-  "relatorios": 84
+  "avisos": 138,
+  "relatorios": 86
  },
- "avisos_novos": [
-  "ALZR11:1414583"
- ],
+ "avisos_novos": [],
  "avisos_sem_ticker": [
   "FII ASA RET #1414513",
   "FII XP INDL #1414499",
@@ -36,11 +34,6 @@
   "FUNDO DE INVESTIMENTO IMOBILIÁRIO RIZA MALLS FEEDER - RESPONSABILIDADE LIMITADA #1411946"
  ],
  "acoes_nesta_rodada": false,
- "lido_do_aviso": [
-  "ALZR11"
- ],
- "novos": [
-  "ALZR11 Rendimento"
- ],
- "pdfs": 1
+ "novos": [],
+ "pdfs": 0
 }
