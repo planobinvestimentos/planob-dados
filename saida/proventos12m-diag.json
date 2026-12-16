@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-13T02:11:52.223Z",
- "consultados": 973,
- "com_dados": 385,
- "sem_dados": 342,
+ "gerado": "2026-12-16T04:51:19.292Z",
+ "consultados": 971,
+ "com_dados": 386,
+ "sem_dados": 346,
  "erros": 0,
  "exemplos_erro": [],
  "exemplos_sem_dados": [
@@ -13,8 +13,8 @@
   "AGRX11",
   "ALUG11",
   "AMAR3",
-  "AMOB3",
   "AMER3",
+  "AMOB3",
   "APXR11",
   "APXU11",
   "ARGE11",
@@ -39,9 +39,9 @@
  ],
  "via_b3": 0,
  "b3": {
-  "consultadas": 320,
-  "ok": 317,
-  "falhas": 3,
+  "consultadas": 323,
+  "ok": 323,
+  "falhas": 0,
   "recuperados": 0,
   "erro": null,
   "amostra": null
