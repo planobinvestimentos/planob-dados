@@ -1,69 +1,25 @@
 {
- "gerado": "2026-12-16T02:30:18.085Z",
- "de": "2026-12-13",
- "ate": "2026-12-15",
+ "gerado": "2026-12-16T09:59:10.285Z",
+ "de": "2026-12-14",
+ "ate": "2026-12-16",
  "fii": {
   "fonte": "B3 (fundos listados)",
   "fundos": 137,
   "amostra": null,
-  "erro": "as primeiras consultas falharam (The operation was aborted due to timeout): endereço bloqueado ou mudou",
+  "erro": "as primeiras consultas falharam (Unexpected end of JSON input): endereço bloqueado ou mudou",
   "ok": 0,
-  "falhas": 8,
+  "falhas": 10,
   "semRendimentos": 0,
   "itens": 0,
   "aviso_regra": "FIIs não divulgados nesta rodada (sem lista de liquidez ou falha na B3)"
  },
  "acoes": {
   "emissoras": 279,
-  "amostra": {
-   "emissora": "ALPK",
-   "campos": [
-    "assetIssued",
-    "paymentDate",
-    "rate",
-    "relatedTo",
-    "approvedOn",
-    "isinCode",
-    "label",
-    "lastDatePrior",
-    "remarks"
-   ],
-   "primeiro": {
-    "assetIssued": "BRALPKACNOR9",
-    "paymentDate": "29/05/2026",
-    "rate": "0,00766361084",
-    "relatedTo": "Anual/2025",
-    "approvedOn": "24/04/2026",
-    "isinCode": "BRALPKACNOR9",
-    "label": "DIVIDENDO",
-    "lastDatePrior": "24/04/2026",
-    "remarks": ""
-   }
-  },
-  "amostraBonificacao": {
-   "emissora": "ALPA",
-   "campos": [
-    "assetIssued",
-    "factor",
-    "approvedOn",
-    "isinCode",
-    "label",
-    "lastDatePrior",
-    "remarks"
-   ],
-   "primeiro": {
-    "assetIssued": "BRALPAACNOR0",
-    "factor": "25,00000000000",
-    "approvedOn": "20/03/2019",
-    "isinCode": "BRALPAACNOR0",
-    "label": "BONIFICACAO",
-    "lastDatePrior": "20/03/2019",
-    "remarks": ""
-   }
-  },
-  "ok": 275,
-  "falhas": 4,
-  "semDividendos": 91,
+  "amostra": null,
+  "erro": "as primeiras consultas falharam (Unexpected end of JSON input): endereço bloqueado ou mudou",
+  "ok": 0,
+  "falhas": 10,
+  "semDividendos": 0,
   "itens": 0
  }
 }
