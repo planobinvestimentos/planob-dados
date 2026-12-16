@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-16T05:42:03.649Z",
+ "gerado": "2026-12-16T07:18:07.931Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
@@ -10,22 +10,22 @@
    "text"
   ],
   "usado": {
-   "input_tokens": 2931,
+   "input_tokens": 3223,
    "cache_creation_input_tokens": 0,
    "cache_read_input_tokens": 0,
    "cache_creation": {
     "ephemeral_5m_input_tokens": 0,
     "ephemeral_1h_input_tokens": 0
    },
-   "output_tokens": 1616,
+   "output_tokens": 2159,
    "output_tokens_details": {
-    "thinking_tokens": 837
+    "thinking_tokens": 1549
    },
    "service_tier": "standard",
    "inference_geo": "global",
    "speed": "standard"
   },
-  "texto": "{\"titulo\":\"PDG Realty (PDGR3) informa desenquadramento de cotação mínima de R$1,00 na B3\",\"resumo\":\"A B3 comunicou que as ações PDGR3 estão cotadas abaixo de R$1,00 desde 15/10/2026. A empresa avalia medidas para reenquadramento.\",\"paragrafos\":[\"A PDG Realty S.A. Empreendimentos e Participações (PDG"
+  "texto": "{\"titulo\":\"Kopernik informa participação de 5,12% em ações preferenciais da Usiminas\",\"resumo\":\"A Kopernik Global Investors comunicou à Usiminas participação de 28.054.700 ações preferenciais (USIM5), equivalente a 5,12% do total dessa classe.\",\"paragrafos\":[\"A Usiminas comunicou ao mercado que rece"
  },
  "ia_teste": "ok: ok",
  "ipe": {
@@ -89,30 +89,36 @@
   "apos_juntar": 105
  },
  "itens": {
-  "novos": 19,
-  "enviados_agora": 15,
+  "novos": 4,
+  "enviados_agora": 4,
   "com_ia": 0,
-  "ia_falhas": 2,
+  "ia_falhas": 0,
   "fora_do_filtro": 0,
-  "rotina_escondida": 2,
-  "materias": 6
+  "rotina_escondida": 0,
+  "materias": 2
  },
  "filtro": "sem filtro de lucro (todas as empresas)",
- "ia_erro": "IA (claude-haiku-5-5) respondeu sem texto (parada: max_tokens, blocos: thinking)",
  "materias_reprovadas": [
   {
-   "prot": "1601190",
-   "empresa": "COMPASS GAS E ENERGIA S.A.",
+   "prot": "1601235",
+   "empresa": "PROFARMA DISTRIB PROD FARMACEUTICOS S.A.",
    "numeros_fora_do_documento": [
-    "5",
-    "6"
+    "3"
+   ]
+  },
+  {
+   "prot": "1601204",
+   "empresa": "ALUPAR INVESTIMENTO S/A",
+   "numeros_fora_do_documento": [
+    "11",
+    "12"
    ]
   }
  ],
  "gasto_ia": {
   "mes": "2026-12",
-  "usd": 0.2795,
-  "chamadas": 296,
+  "usd": 0.2846,
+  "chamadas": 301,
   "teto_usd": 5
  },
  "recentes": [
