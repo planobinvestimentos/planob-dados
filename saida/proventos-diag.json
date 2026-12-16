@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-16T09:59:10.285Z",
+ "gerado": "2026-12-16T10:16:02.771Z",
  "de": "2026-12-14",
  "ate": "2026-12-16",
  "fii": {
@@ -18,7 +18,7 @@
   "amostra": null,
   "erro": "as primeiras consultas falharam (Unexpected end of JSON input): endereço bloqueado ou mudou",
   "ok": 0,
-  "falhas": 10,
+  "falhas": 8,
   "semDividendos": 0,
   "itens": 0
  }
