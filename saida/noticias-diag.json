@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-16T10:28:19.025Z",
+ "gerado": "2026-12-16T12:00:40.088Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
@@ -76,33 +76,100 @@
   "novos": 0
  },
  "enet": {
-  "linhas": 1423,
-  "na_janela_e_categorias": 102,
+  "linhas": 1428,
+  "na_janela_e_categorias": 103,
   "sem_cnpj": 70,
-  "entrega_mais_recente": "20261215 15/12/2026 23:56",
+  "entrega_mais_recente": "20261216 16/12/2026 08:42",
   "tentativa": 1
  },
  "fontes": {
-  "enet": 102,
+  "enet": 103,
   "ipe": 31,
-  "apos_juntar": 105
+  "apos_juntar": 106
  },
  "itens": {
-  "novos": 0,
-  "enviados_agora": 0,
+  "novos": 1,
+  "enviados_agora": 1,
   "com_ia": 0,
   "ia_falhas": 0,
   "fora_do_filtro": 0,
-  "rotina_escondida": 0
+  "rotina_escondida": 0,
+  "materias": 0
  },
  "filtro": "sem filtro de lucro (todas as empresas)",
+ "materia_erro": "formato de documento não suportado",
  "gasto_ia": {
   "mes": "2026-12",
   "usd": 0.2856,
-  "chamadas": 307,
+  "chamadas": 308,
   "teto_usd": 5
  },
  "recentes": [
+  {
+   "h": "08:42",
+   "emp": "LAVVI EMPREENDIMENTOS IMOBILIÁRIOS S.A.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Apresentações a analistas/agentes do mercado",
+   "ass": "Apresentação Institucional",
+   "d": "2026-12-16",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02506-2",
+   "c5": "20261216 16/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:42",
+   "emp": "AZUL LINHAS AEREAS BRASILEIRAS S.A.",
+   "cat": "Documentos de Oferta de Distribuição Pública",
+   "tipo": "Anúncio de Início de Distribuição Pública",
+   "ass": "6ª Série da 13ª Emissão de Debêntures - Anúncio de Início",
+   "d": "2026-12-16",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "90050-6",
+   "c5": "20261215 15/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:41",
+   "emp": "AZUL LINHAS AEREAS BRASILEIRAS S.A.",
+   "cat": "Escrituras e aditamentos de debêntures",
+   "tipo": "-",
+   "ass": "6º Aditamento à Escritura da 13ª Emissão de Debêntures Simples",
+   "d": "2026-12-16",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "90050-6",
+   "c5": "20261215 15/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:29",
+   "emp": "RAIZEN S.A.",
+   "cat": "Fato Relevante",
+   "tipo": "-",
+   "ass": "Alteração do Cronograma do Início da Negociação das Units",
+   "d": "2026-12-16",
+   "st": "NOVO",
+   "c0": "02591-7",
+   "c5": "20261216 16/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "08:13",
+   "emp": "CONC ROTA DAS BANDEIRAS S.A.",
+   "cat": "Reunião da Administração",
+   "tipo": "Conselho de Administração",
+   "ass": "(a) Reuniões CA 2027; (b) Submissão à AGE de distribuição de dividendos e contabilização d",
+   "d": "2026-12-16",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02207-1",
+   "c5": "20261211 11/12/2026 13:00",
+   "c8": "1",
+   "c9": "AP"
+  },
   {
    "h": "22:23",
    "emp": "PETROLEO BRASILEIRO S.A. PETROBRAS",
