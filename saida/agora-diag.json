@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-16T13:00:19.618Z",
+ "gerado": "2026-12-16T13:15:20.522Z",
  "hora": 10,
  "fnet": {
   "linhas": 1961,
@@ -18,10 +18,6 @@
   "FUNDO DE INVESTIMENTO IMOBILIÁRIO RIZA MALLS FEEDER - RESPONSABILIDADE LIMITADA #1411946"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 21,
-  "acoes": "não consultadas"
- },
  "novos": [],
  "pdfs": 0
 }
