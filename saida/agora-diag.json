@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-17T21:45:14.462Z",
- "hora": 18,
+ "gerado": "2026-12-17T22:00:21.460Z",
+ "hora": 19,
  "fnet": {
   "linhas": 1957,
   "avisos": 157,
-  "relatorios": 92
+  "relatorios": 93
  },
  "avisos_novos": [
   "MCCI11:1415032",
@@ -38,6 +38,10 @@
   "FII CAMPUSFL #1414364"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 8,
+  "acoes": "não consultadas"
+ },
  "pendentes": [
   "MCCI11",
   "EXES11"
