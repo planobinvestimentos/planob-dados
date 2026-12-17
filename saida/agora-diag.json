@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-17T18:45:34.188Z",
- "hora": 15,
+ "gerado": "2026-12-17T19:00:22.091Z",
+ "hora": 16,
  "fnet": {
   "linhas": 1955,
   "avisos": 138,
-  "relatorios": 84
+  "relatorios": 85
  },
  "avisos_novos": [
   "TJKB11:1414957"
@@ -28,7 +28,11 @@
   "FII SPXL #1414355",
   "FII RBRDESIV #1414354"
  ],
- "acoes_nesta_rodada": false,
+ "acoes_nesta_rodada": true,
+ "varredura": {
+  "fii": 8,
+  "acoes": 0
+ },
  "pendentes": [
   "TJKB11"
  ],
