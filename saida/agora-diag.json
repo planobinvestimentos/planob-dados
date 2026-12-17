@@ -1,15 +1,12 @@
 {
- "gerado": "2026-12-17T23:30:21.939Z",
+ "gerado": "2026-12-17T23:45:26.169Z",
  "hora": 20,
  "fnet": {
   "linhas": 1957,
-  "avisos": 157,
+  "avisos": 156,
   "relatorios": 94
  },
- "avisos_novos": [
-  "MCCI11:1415032",
-  "EXES11:1415031"
- ],
+ "avisos_novos": [],
  "avisos_sem_ticker": [
   "FII TVMO #1415202",
   "TISHMAN SPEYER JARDINS FII ORIZ XP FEEDER FUNDO DE INVESTIMENTO IMOBILIÁRIO #1415168",
@@ -38,10 +35,6 @@
   "FII CAMPUSFL #1414364"
  ],
  "acoes_nesta_rodada": false,
- "desistiu": [
-  "MCCI11",
-  "EXES11"
- ],
  "novos": [],
  "pdfs": 0
 }
