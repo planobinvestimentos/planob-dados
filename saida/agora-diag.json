@@ -1,17 +1,17 @@
 {
- "gerado": "2026-12-17T21:00:22.719Z",
+ "gerado": "2026-12-17T21:15:36.190Z",
  "hora": 18,
  "fnet": {
   "linhas": 1955,
-  "avisos": 156,
-  "relatorios": 85
+  "avisos": 157,
+  "relatorios": 86
  },
  "avisos_novos": [
   "MCCI11:1415032",
-  "EXES11:1415031",
-  "TJKB11:1414957"
+  "EXES11:1415031"
  ],
  "avisos_sem_ticker": [
+  "FII TVMO #1415202",
   "TISHMAN SPEYER JARDINS FII ORIZ XP FEEDER FUNDO DE INVESTIMENTO IMOBILIÁRIO #1415168",
   "FII ICNE #1415158",
   "FII APXU #1415061",
@@ -35,20 +35,12 @@
   "FII VCTH #1414484",
   "FII V2 RENDA #1414366",
   "FII V2 RECE #1414365",
-  "FII CAMPUSFL #1414364",
-  "FUNDO DE INVESTIMENTO IMOBILIÁRIO MULTIESTRATÉGIA SANTA CATARINA - FII RESPONSABILIDADE LIMITADA #1414361"
+  "FII CAMPUSFL #1414364"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 8,
-  "acoes": "não consultadas"
- },
  "pendentes": [
   "MCCI11",
   "EXES11"
- ],
- "desistiu": [
-  "TJKB11"
  ],
  "novos": [],
  "pdfs": 0
