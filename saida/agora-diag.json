@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-17T21:15:36.190Z",
+ "gerado": "2026-12-17T21:30:02.494Z",
  "hora": 18,
  "fnet": {
   "linhas": 1955,
   "avisos": 157,
-  "relatorios": 86
+  "relatorios": 91
  },
  "avisos_novos": [
   "MCCI11:1415032",
