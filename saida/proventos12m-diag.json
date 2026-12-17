@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-16T20:04:14.377Z",
- "consultados": 971,
+ "gerado": "2026-12-17T16:48:47.842Z",
+ "consultados": 973,
  "com_dados": 387,
- "sem_dados": 345,
+ "sem_dados": 351,
  "erros": 0,
  "exemplos_erro": [],
  "exemplos_sem_dados": [
@@ -11,6 +11,8 @@
   "AGGX11",
   "AGRI11",
   "AGRX11",
+  "ALPA3",
+  "ALPA4",
   "ALUG11",
   "AMAR3",
   "AMER3",
@@ -33,17 +35,15 @@
   "AZUL98",
   "AZUL99",
   "BBOI11",
-  "BBOV11",
-  "BBSD11",
-  "BCIC11"
+  "BBOV11"
  ],
  "via_b3": 0,
  "b3": {
-  "consultadas": 322,
-  "ok": 0,
-  "falhas": 9,
+  "consultadas": 327,
+  "ok": 327,
+  "falhas": 0,
   "recuperados": 0,
-  "erro": "as primeiras consultas à B3 falharam (The operation was aborted due to timeout): endereço bloqueado ou mudou",
+  "erro": null,
   "amostra": null
  },
  "etfs_destaque": {
