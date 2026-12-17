@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-17T12:00:18.452Z",
+ "gerado": "2026-12-17T12:15:15.155Z",
  "hora": 9,
  "fnet": {
   "linhas": 1960,
   "avisos": 137,
-  "relatorios": 91
+  "relatorios": 90
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
@@ -26,10 +26,6 @@
   "SPX PORTFÓLIO ALFA FUNDO DE INVESTIMENTO IMOBILIÁRIO #1414135"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 8,
-  "acoes": "não consultadas"
- },
  "novos": [],
  "pdfs": 0
 }
