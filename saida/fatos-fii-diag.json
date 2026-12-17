@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-17T15:01:31.812Z",
+ "gerado": "2026-12-17T17:46:14.763Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 130,
  "top": {
@@ -59,16 +59,16 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 1379,
+  "linhas_vistas": 1389,
   "categorias": {
    "Informes Periódicos": 1005,
    "Relatórios": 67,
-   "Assembleia": 64,
-   "Aviso aos Cotistas - Estruturado": 53,
+   "Assembleia": 66,
+   "Aviso aos Cotistas - Estruturado": 54,
+   "Atos de Deliberação do Administrador": 35,
+   "Regulamento": 33,
    "Aviso aos Cotistas": 33,
-   "Atos de Deliberação do Administrador": 32,
-   "Regulamento": 31,
-   "Oferta Pública de Distribuição de Cotas": 29
+   "Oferta Pública de Distribuição de Cotas": 31
   },
   "fatos_relevantes": 20,
   "de_fiis_liquidos": 11
