@@ -1,12 +1,14 @@
 {
- "gerado": "2026-12-17T17:15:17.184Z",
+ "gerado": "2026-12-17T17:30:17.217Z",
  "hora": 14,
  "fnet": {
   "linhas": 1956,
-  "avisos": 137,
+  "avisos": 138,
   "relatorios": 84
  },
- "avisos_novos": [],
+ "avisos_novos": [
+  "TJKB11:1414957"
+ ],
  "avisos_sem_ticker": [
   "SPX PORTFÓLIO ALFA FUNDO DE INVESTIMENTO IMOBILIÁRIO #1414836",
   "FII AVUR #1414829",
@@ -27,6 +29,9 @@
   "FII RBRDESIV #1414354"
  ],
  "acoes_nesta_rodada": false,
+ "pendentes": [
+  "TJKB11"
+ ],
  "novos": [],
  "pdfs": 0
 }
