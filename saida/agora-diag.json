@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-17T20:45:15.663Z",
- "hora": 17,
+ "gerado": "2026-12-17T21:00:22.719Z",
+ "hora": 18,
  "fnet": {
   "linhas": 1955,
   "avisos": 156,
@@ -39,9 +39,15 @@
   "FUNDO DE INVESTIMENTO IMOBILIÁRIO MULTIESTRATÉGIA SANTA CATARINA - FII RESPONSABILIDADE LIMITADA #1414361"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 8,
+  "acoes": "não consultadas"
+ },
  "pendentes": [
   "MCCI11",
-  "EXES11",
+  "EXES11"
+ ],
+ "desistiu": [
   "TJKB11"
  ],
  "novos": [],
