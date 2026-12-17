@@ -1,42 +1,19 @@
 {
- "gerado": "2026-12-16T04:28:47.788Z",
+ "gerado": "2026-12-17T09:30:29.487Z",
  "modo": "hoje",
- "hoje": "2026-12-16",
+ "hoje": "2026-12-17",
  "global_recebidos": 132,
- "global": "ok (3 de alto impacto)",
- "ibge_recebidos": 4,
- "ibge_chaves": [
-  "id",
-  "titulo",
-  "descricao",
-  "data_divulgacao",
-  "tipo_id",
-  "tipo",
-  "produto_id",
-  "nome_produto",
-  "alias_produto",
-  "descricao_produto",
-  "ano_referencia_inicio",
-  "mes_referencia_inicio",
-  "ano_referencia_fim",
-  "mes_referencia_fim",
-  "link"
- ],
- "ibge_amostra": [
-  "{\"id\":4577,\"titulo\":\"Pesquisa Nacional por Amostra de Domicílios Contínua: Outras formas de trabalho\",\"descricao\":\"\",\"data_divulgacao\":\"16/12/2026 13:00:00\",\"tipo_id\":5,\"tipo\":\"Estudos e Pesquisas Estruturais e Especiais\",\"produto_id\":17270,\"nome_produto\":\"Divulgação anual#pnadc3\",\"alias_produto\":\"pnad-continua\",\"descricao_produto\":\"\",\"ano_referencia_inicio\":2025,\"mes_referencia_inicio\":0,\"ano_ref",
-  "{\"id\":4589,\"titulo\":\"Pesquisa urbanística do entorno dos domicílios: Seleção dos Setores Censitários\",\"descricao\":\"\",\"data_divulgacao\":\"16/12/2026 13:00:00\",\"tipo_id\":6,\"tipo\":\"Produtos da Geociências\",\"produto_id\":0,\"nome_produto\":\"\",\"alias_produto\":\"\",\"descricao_produto\":\"\",\"ano_referencia_inicio\":0,\"mes_referencia_inicio\":0,\"ano_referencia_fim\":0,\"mes_referencia_fim\":0,\"link\":\"https://www.ibge.",
-  "{\"id\":4590,\"titulo\":\"Características Urbanísticas do Entorno dos Domicílios 2022: Resultados Experimentais e dados derivados\",\"descricao\":\"\",\"data_divulgacao\":\"16/12/2026 13:00:00\",\"tipo_id\":6,\"tipo\":\"Produtos da Geociências\",\"produto_id\":0,\"nome_produto\":\"\",\"alias_produto\":\"\",\"descricao_produto\":\"\",\"ano_referencia_inicio\":0,\"mes_referencia_inicio\":0,\"ano_referencia_fim\":0,\"mes_referencia_fim\":0,\"",
-  "{\"id\":4596,\"titulo\":\"Base Cartográfica Contínua do Estado do Rio de Janeiro, escala 1:25.000, BC25_RJ, versão 2026\",\"descricao\":\"\",\"data_divulgacao\":\"16/12/2026 13:00:00\",\"tipo_id\":6,\"tipo\":\"Produtos da Geociências\",\"produto_id\":15807,\"nome_produto\":\"Bases cartográficas contínuas - Estados\",\"alias_produto\":\"estados\",\"descricao_produto\":\"\",\"ano_referencia_inicio\":0,\"mes_referencia_inicio\":0,\"ano_re"
- ],
- "ibge_datas": [
-  "16/12/2026 13:00:00",
-  "16/12/2026 13:00:00"
- ],
+ "global": "ok (6 de alto impacto)",
+ "ibge_recebidos": 0,
+ "ibge_chaves": [],
+ "ibge_amostra": [],
+ "ibge_datas": [],
  "ibge": "ok (0 de interesse)",
  "regras": "ok (0)",
  "manual": "ok (0)",
- "eventos": 2,
+ "traducao_ia": "falhou: Unexpected end of JSON input",
+ "eventos": 4,
  "por_fonte": {
-  "global": 2
+  "global": 4
  }
 }
