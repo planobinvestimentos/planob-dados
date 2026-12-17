@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-17T13:45:15.184Z",
- "hora": 10,
+ "gerado": "2026-12-17T14:00:22.188Z",
+ "hora": 11,
  "fnet": {
   "linhas": 1958,
   "avisos": 137,
-  "relatorios": 89
+  "relatorios": 86
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
@@ -27,6 +27,10 @@
   "FII RBRDESIV #1414354"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 8,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
