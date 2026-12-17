@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-17T16:00:23.542Z",
+ "gerado": "2026-12-17T16:15:18.316Z",
  "hora": 13,
  "fnet": {
   "linhas": 1956,
@@ -27,10 +27,6 @@
   "FII RBRDESIV #1414354"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 8,
-  "acoes": "não consultadas"
- },
  "novos": [],
  "pdfs": 0
 }
