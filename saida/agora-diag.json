@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-17T22:45:15.623Z",
- "hora": 19,
+ "gerado": "2026-12-17T23:00:37.092Z",
+ "hora": 20,
  "fnet": {
   "linhas": 1957,
   "avisos": 157,
@@ -37,7 +37,11 @@
   "FII V2 RECE #1414365",
   "FII CAMPUSFL #1414364"
  ],
- "acoes_nesta_rodada": false,
+ "acoes_nesta_rodada": true,
+ "varredura": {
+  "fii": 8,
+  "acoes": 0
+ },
  "pendentes": [
   "MCCI11",
   "EXES11"
