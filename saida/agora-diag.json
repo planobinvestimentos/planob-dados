@@ -1,19 +1,18 @@
 {
- "gerado": "2026-12-17T20:15:28.799Z",
+ "gerado": "2026-12-17T20:30:22.993Z",
  "hora": 17,
  "fnet": {
   "linhas": 1955,
-  "avisos": 154,
+  "avisos": 155,
   "relatorios": 85
  },
  "avisos_novos": [
-  "MCRE11:1415051",
-  "BTRU11:1415050",
   "MCCI11:1415032",
   "EXES11:1415031",
   "TJKB11:1414957"
  ],
  "avisos_sem_ticker": [
+  "FII ICNE #1415158",
   "FII APXU #1415061",
   "FII APXR #1415060",
   "HSI CRÉDITO ESTRUTURADO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1415057",
@@ -37,20 +36,14 @@
   "FII V2 RECE #1414365",
   "FII CAMPUSFL #1414364",
   "FUNDO DE INVESTIMENTO IMOBILIÁRIO MULTIESTRATÉGIA SANTA CATARINA - FII RESPONSABILIDADE LIMITADA #1414361",
-  "FII DEV ONE #1414359",
-  "FII RBR III #1414358"
+  "FII DEV ONE #1414359"
  ],
  "acoes_nesta_rodada": false,
- "lido_do_aviso": [
-  "BTRU11"
- ],
  "pendentes": [
   "MCCI11",
   "EXES11",
   "TJKB11"
  ],
- "novos": [
-  "BTRU11 Rendimento"
- ],
+ "novos": [],
  "pdfs": 0
 }
