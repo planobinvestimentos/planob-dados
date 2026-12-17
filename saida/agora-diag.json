@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-17T15:00:18.388Z",
+ "gerado": "2026-12-17T15:15:21.446Z",
  "hora": 12,
  "fnet": {
   "linhas": 1957,
@@ -26,16 +26,7 @@
   "FII SPXL #1414355",
   "FII RBRDESIV #1414354"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 14,
-  "acoes": 2
- },
- "novos": [
-  "COIN11 Rendimento (corrigido)",
-  "ETHY11 Rendimento (corrigido)",
-  "GEPA3 JCP",
-  "GEPA4 JCP"
- ],
+ "acoes_nesta_rodada": false,
+ "novos": [],
  "pdfs": 0
 }
