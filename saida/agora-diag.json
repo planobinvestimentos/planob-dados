@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-18T00:15:22.327Z",
+ "gerado": "2026-12-18T00:56:21.277Z",
  "hora": 21,
  "fnet": {
   "linhas": 1957,
@@ -35,6 +35,10 @@
   "FII CAMPUSFL #1414364"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 8,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
