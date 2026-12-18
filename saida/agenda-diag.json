@@ -1,19 +1,38 @@
 {
- "gerado": "2026-12-17T09:30:29.487Z",
+ "gerado": "2026-12-18T09:30:20.507Z",
  "modo": "hoje",
- "hoje": "2026-12-17",
- "global_recebidos": 132,
- "global": "ok (6 de alto impacto)",
- "ibge_recebidos": 0,
- "ibge_chaves": [],
- "ibge_amostra": [],
- "ibge_datas": [],
+ "hoje": "2026-12-18",
+ "global_recebidos": 131,
+ "global": "ok (1 de alto impacto)",
+ "ibge_recebidos": 1,
+ "ibge_chaves": [
+  "id",
+  "titulo",
+  "descricao",
+  "data_divulgacao",
+  "tipo_id",
+  "tipo",
+  "produto_id",
+  "nome_produto",
+  "alias_produto",
+  "descricao_produto",
+  "ano_referencia_inicio",
+  "mes_referencia_inicio",
+  "ano_referencia_fim",
+  "mes_referencia_fim",
+  "link"
+ ],
+ "ibge_amostra": [
+  "{\"id\":4585,\"titulo\":\"Pesquisa Nacional de Demografia e Saúde: Características gerais, acesso e utilização ao serviço de saúde e violência contra a mulher\",\"descricao\":\"\",\"data_divulgacao\":\"18/12/2026 13:00:00\",\"tipo_id\":5,\"tipo\":\"Estudos e Pesquisas Estruturais e Especiais\",\"produto_id\":0,\"nome_produto\":\"\",\"alias_produto\":\"\",\"descricao_produto\":\"\",\"ano_referencia_inicio\":2023,\"mes_referencia_inici"
+ ],
+ "ibge_datas": [
+  "18/12/2026 13:00:00"
+ ],
  "ibge": "ok (0 de interesse)",
  "regras": "ok (0)",
  "manual": "ok (0)",
- "traducao_ia": "falhou: Unexpected end of JSON input",
- "eventos": 4,
+ "eventos": 1,
  "por_fonte": {
-  "global": 4
+  "global": 1
  }
 }
