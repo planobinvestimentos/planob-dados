@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-18T18:00:18.318Z",
+ "gerado": "2026-12-18T18:15:21.375Z",
  "hora": 15,
  "fnet": {
   "linhas": 1954,
@@ -33,10 +33,6 @@
   "FII AVUR #1414829"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 4,
-  "acoes": "não consultadas"
- },
  "novos": [],
  "pdfs": 0
 }
