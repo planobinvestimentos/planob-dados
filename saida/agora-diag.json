@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-18T22:30:29.276Z",
+ "gerado": "2026-12-18T22:50:38.342Z",
  "hora": 19,
  "fnet": {
   "linhas": 1954,
-  "avisos": 156,
-  "relatorios": 104
+  "avisos": 155,
+  "relatorios": 103
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
@@ -36,5 +36,5 @@
  ],
  "acoes_nesta_rodada": false,
  "novos": [],
- "pdfs": 0
+ "pdfs": 1
 }
