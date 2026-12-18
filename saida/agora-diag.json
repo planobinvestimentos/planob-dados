@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-18T19:00:22.484Z",
+ "gerado": "2026-12-18T19:15:21.930Z",
  "hora": 16,
  "fnet": {
   "linhas": 1954,
@@ -32,11 +32,7 @@
   "SPX PORTFÓLIO ALFA FUNDO DE INVESTIMENTO IMOBILIÁRIO #1414836",
   "FII AVUR #1414829"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 4,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "novos": [],
  "pdfs": 0
 }
