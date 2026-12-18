@@ -1,13 +1,15 @@
 {
- "gerado": "2026-12-18T14:15:38.591Z",
+ "gerado": "2026-12-18T14:30:21.725Z",
  "hora": 11,
  "fnet": {
   "linhas": 1955,
-  "avisos": 156,
+  "avisos": 158,
   "relatorios": 95
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "BRASOL RENDA IMOBILIÁRIA SOLAR II FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA #1415747",
+  "FII NE LOG #1415746",
   "FII TVMO #1415202",
   "TISHMAN SPEYER JARDINS FII ORIZ XP FEEDER FUNDO DE INVESTIMENTO IMOBILIÁRIO #1415168",
   "FII ICNE #1415158",
