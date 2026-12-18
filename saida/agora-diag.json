@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-18T00:00:38.193Z",
+ "gerado": "2026-12-18T00:15:22.327Z",
  "hora": 21,
  "fnet": {
   "linhas": 1957,
@@ -34,11 +34,7 @@
   "FII V2 RECE #1414365",
   "FII CAMPUSFL #1414364"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 8,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "novos": [],
  "pdfs": 0
 }
