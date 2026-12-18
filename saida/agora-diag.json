@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-18T21:00:23.088Z",
+ "gerado": "2026-12-18T21:15:20.295Z",
  "hora": 18,
  "fnet": {
   "linhas": 1952,
-  "avisos": 169,
-  "relatorios": 95
+  "avisos": 160,
+  "relatorios": 103
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
@@ -35,10 +35,6 @@
   "FII VIML VIN #1415056"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 4,
-  "acoes": "não consultadas"
- },
  "novos": [],
- "pdfs": 0
+ "pdfs": 2
 }
