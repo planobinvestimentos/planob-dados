@@ -1,31 +1,30 @@
 {
- "gerado": "2026-12-18T01:04:12.906Z",
+ "gerado": "2026-12-18T01:56:43.729Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
   "modelo": "claude-haiku-5-5",
   "parada": "end_turn",
   "blocos": [
-   "thinking",
    "text"
   ],
   "usado": {
-   "input_tokens": 7935,
+   "input_tokens": 17,
    "cache_creation_input_tokens": 0,
    "cache_read_input_tokens": 0,
    "cache_creation": {
     "ephemeral_5m_input_tokens": 0,
     "ephemeral_1h_input_tokens": 0
    },
-   "output_tokens": 2433,
+   "output_tokens": 4,
    "output_tokens_details": {
-    "thinking_tokens": 1612
+    "thinking_tokens": 0
    },
    "service_tier": "standard",
    "inference_geo": "global",
    "speed": "standard"
   },
-  "texto": "{\"titulo\":\"Companhia Brasileira de Distribuição altera oferta de debêntures e abre período de desistência\",\"resumo\":\"Oferta de debêntures da Quarta Série teve alteração; quem já aderiu pode desistir entre 18 de dezembro de 2026 e 28 de dezembro de 2026.\",\"paragrafos\":[\"A Companhia Brasileira de Dist"
+  "texto": "ok"
  },
  "ia_teste": "ok: ok",
  "ipe": {
@@ -77,10 +76,10 @@
   "novos": 0
  },
  "enet": {
-  "linhas": 2056,
+  "linhas": 2066,
   "na_janela_e_categorias": 138,
   "sem_cnpj": 102,
-  "entrega_mais_recente": "20261217 17/12/2026 21:56",
+  "entrega_mais_recente": "20261217 17/12/2026 22:55",
   "tentativa": 1
  },
  "fontes": {
@@ -89,22 +88,151 @@
   "apos_juntar": 138
  },
  "itens": {
-  "novos": 3,
-  "enviados_agora": 3,
+  "novos": 0,
+  "enviados_agora": 0,
   "com_ia": 0,
   "ia_falhas": 0,
   "fora_do_filtro": 0,
-  "rotina_escondida": 0,
-  "materias": 3
+  "rotina_escondida": 0
  },
  "filtro": "sem filtro de lucro (todas as empresas)",
  "gasto_ia": {
   "mes": "2026-12",
   "usd": 0.36,
-  "chamadas": 384,
+  "chamadas": 385,
   "teto_usd": 5
  },
  "recentes": [
+  {
+   "h": "22:55",
+   "emp": "MP MATERIALS CORP",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "3",
+   "d": "2026-12-17",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05853-0",
+   "c5": "20261217 17/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "22:55",
+   "emp": "GUIDEWIRE SOFTWARE INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Documento Diversos",
+   "d": "2026-12-17",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05836-0",
+   "c5": "20261217 17/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "22:55",
+   "emp": "CROWDSTRIKE HOLDINGS INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-17",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05819-0",
+   "c5": "20261217 17/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "22:55",
+   "emp": "AXON ENTERPRISE INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-17",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05806-8",
+   "c5": "20261217 17/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "22:55",
+   "emp": "RH",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-17",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05761-4",
+   "c5": "20261217 17/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "22:55",
+   "emp": "PALANTIR TECHNOLOGIES INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-17",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05756-8",
+   "c5": "20261217 17/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "22:55",
+   "emp": "SNOWFLAKE INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-17",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05731-2",
+   "c5": "20261217 17/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "22:55",
+   "emp": "LAS VEGAS SANDS CORPORATION",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Documento Diversos",
+   "d": "2026-12-17",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05617-0",
+   "c5": "20261217 17/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "22:55",
+   "emp": "GOPRO, INC.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-17",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05132-2",
+   "c5": "20261217 17/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "22:23",
+   "emp": "MOTIVA INFRAESTRUTURA DE MOBILIDADE S.A.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Esclarecimentos sobre questionamentos da CVM/B3",
+   "ass": "Atendimento ao Ofício nº 294/2026/CVM/SEP/GEA-2",
+   "d": "2026-12-17",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "01882-1",
+   "c5": "20261217 17/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
   {
    "h": "21:56",
    "emp": "AFLAC INC",
@@ -294,7 +422,7 @@
    "tipo": "Aquisição/Alienação de Participação Acionária Relevante",
    "ass": "Declaração de Aquisição de Participação Acionária Relevante",
    "d": "2026-12-17",
-   "st": "NOVO",
+   "st": "ja_enviado_antes",
    "c0": "00787-0",
    "c5": "20261217 17/12/2026",
    "c8": "1",
@@ -359,7 +487,7 @@
    "tipo": "-",
    "ass": "Reapresentação de Fato Relevante sobre a Conclusão da Aquisição de Parcela Complementar do",
    "d": "2026-12-17",
-   "st": "NOVO",
+   "st": "ja_enviado_antes",
    "c0": "02529-1",
    "c5": "20261217 17/12/2026",
    "c8": "1",
@@ -385,7 +513,7 @@
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
    "ass": "Modificação de Oferta e Abertura de período de desistência",
    "d": "2026-12-17",
-   "st": "NOVO",
+   "st": "ja_enviado_antes",
    "c0": "01482-6",
    "c5": "20261217 17/12/2026",
    "c8": "1",
@@ -1532,136 +1660,6 @@
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "02748-0",
    "c5": "20261211 11/12/2026 10:00",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "19:27",
-   "emp": "CEA MODAS S.A.",
-   "cat": "Aviso aos Acionistas",
-   "tipo": "Outros avisos",
-   "ass": "Dividendos/Juros sobre Capital Próprio",
-   "d": "2026-12-17",
-   "st": "ja_enviado_antes",
-   "c0": "02484-8",
-   "c5": "20261217 17/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "19:24",
-   "emp": "PROFARMA DISTRIB PROD FARMACEUTICOS S.A.",
-   "cat": "Fato Relevante",
-   "tipo": "-",
-   "ass": "Política de Destinação de Resultados e Distribuição de Proventos; Alterações na Diretoria ",
-   "d": "2026-12-17",
-   "st": "ja_enviado_antes",
-   "c0": "02034-6",
-   "c5": "20261217 17/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "19:24",
-   "emp": "PROFARMA DISTRIB PROD FARMACEUTICOS S.A.",
-   "cat": "Reunião da Administração",
-   "tipo": "Conselho de Administração",
-   "ass": "Eleição de Diretor(es); Aprovação das políticas de destinação dos resultados e de gerencia",
-   "d": "2026-12-17",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "02034-6",
-   "c5": "20261217 17/12/2026 09:30",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "19:23",
-   "emp": "PROFARMA DISTRIB PROD FARMACEUTICOS S.A.",
-   "cat": "Política de Gerenciamento de Riscos",
-   "tipo": "-",
-   "ass": "",
-   "d": "2026-12-17",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "02034-6",
-   "c5": "20261217 17/12/2026 09:30",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "19:23",
-   "emp": "CEA MODAS S.A.",
-   "cat": "Reunião da Administração",
-   "tipo": "Conselho de Administração",
-   "ass": "Distribuição de Dividendos/Juros sobre Capital Próprio",
-   "d": "2026-12-17",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "02484-8",
-   "c5": "20261217 17/12/2026 08:00",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "19:22",
-   "emp": "AGUAS DO PARA D SPE S.A",
-   "cat": "Regimento Interno do Comitê de Auditoria Estatutário",
-   "tipo": "-",
-   "ass": "",
-   "d": "2026-12-17",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "02798-7",
-   "c5": "20261217 17/12/2026 17:00",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "19:22",
-   "emp": "PROFARMA DISTRIB PROD FARMACEUTICOS S.A.",
-   "cat": "Política de Destinação de Resultados",
-   "tipo": "-",
-   "ass": "",
-   "d": "2026-12-17",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "02034-6",
-   "c5": "20261217 17/12/2026 09:30",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "19:20",
-   "emp": "AGUAS DO PARA B SPE S.A.",
-   "cat": "Regimento Interno do Comitê de Auditoria Estatutário",
-   "tipo": "-",
-   "ass": "",
-   "d": "2026-12-17",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "02796-0",
-   "c5": "20261217 17/12/2026 17:30",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "19:19",
-   "emp": "BRB BCO DE BRASILIA S.A.",
-   "cat": "Contratos de Indenidade",
-   "tipo": "Contratos de indenidade e aditivos",
-   "ass": "Contrato de Indenidade (Paulo Cesar Pagi Chaves- CONSAD)",
-   "d": "2026-12-17",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "01420-6",
-   "c5": "20261105 05/11/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "19:18",
-   "emp": "AGUAS DO PARA A SPE S.A.",
-   "cat": "Regimento Interno do Comitê de Auditoria Estatutário",
-   "tipo": "-",
-   "ass": "",
-   "d": "2026-12-17",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "02797-9",
-   "c5": "20261217 17/12/2026 17:00",
    "c8": "1",
    "c9": "AP"
   }
