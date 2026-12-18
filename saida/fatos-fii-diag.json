@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-18T02:58:40.052Z",
+ "gerado": "2026-12-18T12:01:36.613Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 130,
  "top": {
@@ -59,19 +59,19 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 1464,
+  "linhas_vistas": 849,
   "categorias": {
-   "Informes Periódicos": 1008,
-   "Relatórios": 79,
-   "Assembleia": 77,
-   "Aviso aos Cotistas - Estruturado": 70,
-   "Oferta Pública de Distribuição de Cotas": 42,
-   "Atos de Deliberação do Administrador": 39,
-   "Regulamento": 38,
-   "Aviso aos Cotistas": 36
+   "Informes Periódicos": 564,
+   "Assembleia": 45,
+   "Relatórios": 43,
+   "Aviso aos Cotistas - Estruturado": 43,
+   "Oferta Pública de Distribuição de Cotas": 33,
+   "Atos de Deliberação do Administrador": 28,
+   "Regulamento": 26,
+   "Fato Relevante": 21
   },
-  "fatos_relevantes": 26,
-  "de_fiis_liquidos": 15
+  "fatos_relevantes": 21,
+  "de_fiis_liquidos": 12
  },
  "fatos_sem_ticker": [
   "SPX PORTFÓLIO ALFA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
@@ -81,9 +81,7 @@
   "FII VENUS",
   "FII V2 RECE",
   "VÊNUS FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII",
-  "FII V2EDCORP",
-  "FII BLUE LOG",
-  "FII AFHF"
+  "FII V2EDCORP"
  ],
  "analisados": 0,
  "sem_texto": 0,
