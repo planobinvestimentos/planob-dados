@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-17T16:48:47.842Z",
- "consultados": 973,
- "com_dados": 387,
- "sem_dados": 351,
+ "gerado": "2026-12-18T16:27:47.410Z",
+ "consultados": 974,
+ "com_dados": 385,
+ "sem_dados": 354,
  "erros": 0,
  "exemplos_erro": [],
  "exemplos_sem_dados": [
@@ -31,16 +31,16 @@
   "AZEV4",
   "AZTE3",
   "AZUL3",
-  "AZUL97",
   "AZUL98",
+  "AZUL97",
   "AZUL99",
   "BBOI11",
   "BBOV11"
  ],
  "via_b3": 0,
  "b3": {
-  "consultadas": 327,
-  "ok": 327,
+  "consultadas": 330,
+  "ok": 330,
   "falhas": 0,
   "recuperados": 0,
   "erro": null,
@@ -49,9 +49,9 @@
  "etfs_destaque": {
   "ETHY11": null,
   "COIN11": {
-   "dpa12": 12.3763,
-   "pagamentos": 12,
-   "ultimo": "2026-11-18",
+   "dpa12": 12.937,
+   "pagamentos": 13,
+   "ultimo": "2026-12-16",
    "fonte": "Yahoo"
   },
   "IVVB11": null,
