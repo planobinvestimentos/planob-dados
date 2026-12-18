@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-18T23:00:19.819Z",
+ "gerado": "2026-12-18T23:15:20.342Z",
  "hora": 20,
  "fnet": {
   "linhas": 1954,
   "avisos": 155,
-  "relatorios": 103
+  "relatorios": 105
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
@@ -34,11 +34,7 @@
   "HSI CRÉDITO ESTRUTURADO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1415057",
   "FII VIML VIN #1415056"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 4,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "novos": [],
  "pdfs": 0
 }
