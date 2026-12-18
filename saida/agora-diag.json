@@ -1,14 +1,12 @@
 {
- "gerado": "2026-12-18T20:30:20.669Z",
+ "gerado": "2026-12-18T20:45:20.223Z",
  "hora": 17,
  "fnet": {
   "linhas": 1952,
   "avisos": 169,
   "relatorios": 95
  },
- "avisos_novos": [
-  "SMRE11:1416249"
- ],
+ "avisos_novos": [],
  "avisos_sem_ticker": [
   "FARIA LIMA PLAZA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1416256",
   "LOTUS TOWER II FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1416250",
@@ -37,11 +35,6 @@
   "FII VIML VIN #1415056"
  ],
  "acoes_nesta_rodada": false,
- "lido_do_aviso": [
-  "SMRE11"
- ],
- "novos": [
-  "SMRE11 Rendimento"
- ],
- "pdfs": 1
+ "novos": [],
+ "pdfs": 0
 }
