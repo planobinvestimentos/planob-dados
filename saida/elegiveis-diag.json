@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-18T15:30:29.947Z",
+ "gerado": "2026-12-19T05:50:55.728Z",
  "anos": [
   2021,
   2022,
@@ -35,12 +35,12 @@
  "setores_incluidos": {
   "Emp. Adm. Part. - Energia Elétrica": 30,
   "Saneamento, Serv. Água e Gás": 33,
-  "Energia Elétrica": 90,
+  "Energia Elétrica": 89,
   "Bancos": 21,
   "Emp. Adm. Part. - Bancos": 1,
   "Emp. Adm. Part. - Saneamento, Serv. Água e Gás": 8
  },
- "empresas_por_setor": 163,
+ "empresas_por_setor": 162,
  "conferir": [
   {
    "nome": "ENGIE BRASIL ENERGIA S.A.",
