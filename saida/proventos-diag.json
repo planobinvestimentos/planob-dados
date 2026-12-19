@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-19T05:30:17.222Z",
+ "gerado": "2026-12-19T06:01:34.128Z",
  "de": "2026-12-17",
  "ate": "2026-12-19",
  "fii": {
@@ -15,11 +15,55 @@
  },
  "acoes": {
   "emissoras": 279,
-  "amostra": null,
-  "erro": "as primeiras consultas falharam (The operation was aborted due to timeout): endereço bloqueado ou mudou",
-  "ok": 0,
-  "falhas": 8,
-  "semDividendos": 0,
-  "itens": 0
+  "amostra": {
+   "emissora": "ALOS",
+   "campos": [
+    "assetIssued",
+    "paymentDate",
+    "rate",
+    "relatedTo",
+    "approvedOn",
+    "isinCode",
+    "label",
+    "lastDatePrior",
+    "remarks"
+   ],
+   "primeiro": {
+    "assetIssued": "BRALOSACNOR5",
+    "paymentDate": "02/12/2026",
+    "rate": "0,29191863800",
+    "relatedTo": "Mensal/2025",
+    "approvedOn": "15/09/2026",
+    "isinCode": "BRALOSACNOR5",
+    "label": "DIVIDENDO",
+    "lastDatePrior": "19/11/2026",
+    "remarks": ""
+   }
+  },
+  "amostraBonificacao": {
+   "emissora": "ALPA",
+   "campos": [
+    "assetIssued",
+    "factor",
+    "approvedOn",
+    "isinCode",
+    "label",
+    "lastDatePrior",
+    "remarks"
+   ],
+   "primeiro": {
+    "assetIssued": "BRALPAACNOR0",
+    "factor": "25,00000000000",
+    "approvedOn": "20/03/2019",
+    "isinCode": "BRALPAACNOR0",
+    "label": "BONIFICACAO",
+    "lastDatePrior": "20/03/2019",
+    "remarks": ""
+   }
+  },
+  "ok": 275,
+  "falhas": 4,
+  "semDividendos": 96,
+  "itens": 1
  }
 }
