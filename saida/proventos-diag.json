@@ -1,22 +1,12 @@
 {
- "gerado": "2026-12-19T06:01:34.128Z",
+ "gerado": "2026-12-19T06:42:15.950Z",
  "de": "2026-12-17",
  "ate": "2026-12-19",
  "fii": {
   "fonte": "B3 (fundos listados)",
   "fundos": 137,
-  "amostra": null,
-  "erro": "as primeiras consultas falharam (The operation was aborted due to timeout): endereço bloqueado ou mudou",
-  "ok": 0,
-  "falhas": 8,
-  "semRendimentos": 0,
-  "itens": 0,
-  "aviso_regra": "FIIs não divulgados nesta rodada (sem lista de liquidez ou falha na B3)"
- },
- "acoes": {
-  "emissoras": 279,
   "amostra": {
-   "emissora": "ALOS",
+   "fundo": "FII ADSH    ",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -29,19 +19,51 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRALOSACNOR5",
-    "paymentDate": "02/12/2026",
-    "rate": "0,29191863800",
-    "relatedTo": "Mensal/2025",
-    "approvedOn": "15/09/2026",
-    "isinCode": "BRALOSACNOR5",
-    "label": "DIVIDENDO",
-    "lastDatePrior": "19/11/2026",
+    "assetIssued": "BRADSHCTF009",
+    "paymentDate": "21/12/2026",
+    "rate": "0,03000000000",
+    "relatedTo": "NOVEMBRO/2026",
+    "approvedOn": "14/12/2026",
+    "isinCode": "BRADSHCTF009",
+    "label": "RENDIMENTO",
+    "lastDatePrior": "14/12/2026",
+    "remarks": ""
+   }
+  },
+  "ok": 137,
+  "falhas": 0,
+  "semRendimentos": 7,
+  "itens": 3
+ },
+ "acoes": {
+  "emissoras": 279,
+  "amostra": {
+   "emissora": "ABCB",
+   "campos": [
+    "assetIssued",
+    "paymentDate",
+    "rate",
+    "relatedTo",
+    "approvedOn",
+    "isinCode",
+    "label",
+    "lastDatePrior",
+    "remarks"
+   ],
+   "primeiro": {
+    "assetIssued": "BRABCBACNPR4",
+    "paymentDate": "12/08/2026",
+    "rate": "1,16800000000",
+    "relatedTo": "1º Semestre/2026",
+    "approvedOn": "24/06/2026",
+    "isinCode": "BRABCBACNPR4",
+    "label": "JRS CAP PROPRIO",
+    "lastDatePrior": "29/06/2026",
     "remarks": ""
    }
   },
   "amostraBonificacao": {
-   "emissora": "ALPA",
+   "emissora": "AGRO",
    "campos": [
     "assetIssued",
     "factor",
@@ -52,17 +74,17 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRALPAACNOR0",
-    "factor": "25,00000000000",
-    "approvedOn": "20/03/2019",
-    "isinCode": "BRALPAACNOR0",
-    "label": "BONIFICACAO",
-    "lastDatePrior": "20/03/2019",
+    "assetIssued": "BRAGROACNOR7",
+    "factor": "9.900,00000000000",
+    "approvedOn": "31/10/2007",
+    "isinCode": "BRAGROACNOR7",
+    "label": "DESDOBRAMENTO",
+    "lastDatePrior": "31/10/2007",
     "remarks": ""
    }
   },
-  "ok": 275,
-  "falhas": 4,
+  "ok": 279,
+  "falhas": 0,
   "semDividendos": 96,
   "itens": 1
  }
