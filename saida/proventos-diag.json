@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-20T23:00:23.615Z",
+ "gerado": "2026-12-20T23:30:19.621Z",
  "de": "2026-12-18",
  "ate": "2026-12-20",
  "fii": {
   "fonte": "B3 (fundos listados)",
   "fundos": 137,
   "amostra": {
-   "fundo": "FII AFHI CRI",
+   "fundo": "FII AJ MALLS",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -19,12 +19,12 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRAFHICTF005",
+    "assetIssued": "BRAJFICTF001",
     "paymentDate": "21/12/2026",
-    "rate": "0,97000000000",
-    "relatedTo": "Novembro-2026/2026",
+    "rate": "0,05700000000",
+    "relatedTo": "11/2026/2026",
     "approvedOn": "14/12/2026",
-    "isinCode": "BRAFHICTF005",
+    "isinCode": "BRAJFICTF001",
     "label": "RENDIMENTO",
     "lastDatePrior": "14/12/2026",
     "remarks": ""
