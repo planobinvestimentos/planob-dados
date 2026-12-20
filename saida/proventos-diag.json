@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-20T08:40:20.916Z",
+ "gerado": "2026-12-20T23:00:23.615Z",
  "de": "2026-12-18",
  "ate": "2026-12-20",
  "fii": {
@@ -38,7 +38,7 @@
  "acoes": {
   "emissoras": 279,
   "amostra": {
-   "emissora": "AFLT",
+   "emissora": "ABEV",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -51,14 +51,14 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRAFLTACNOR1",
-    "paymentDate": "22/12/2026",
-    "rate": "0,15851704140",
-    "relatedTo": "Complementar/2026",
-    "approvedOn": "21/07/2026",
-    "isinCode": "BRAFLTACNOR1",
+    "assetIssued": "BRABEVACNOR1",
+    "paymentDate": "30/12/2026",
+    "rate": "0,18810000000",
+    "relatedTo": "Anual/2026",
+    "approvedOn": "10/12/2026",
+    "isinCode": "BRABEVACNOR1",
     "label": "DIVIDENDO",
-    "lastDatePrior": "24/07/2026",
+    "lastDatePrior": "17/12/2026",
     "remarks": ""
    }
   },
