@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-18T21:31:21.588Z",
+ "gerado": "2026-12-21T12:02:39.319Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 130,
  "top": {
@@ -59,41 +59,39 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 938,
+  "linhas_vistas": 152,
   "categorias": {
-   "Informes Periódicos": 568,
-   "Relatórios": 66,
-   "Aviso aos Cotistas - Estruturado": 54,
-   "Assembleia": 52,
-   "Oferta Pública de Distribuição de Cotas": 41,
-   "Atos de Deliberação do Administrador": 35,
-   "Regulamento": 33,
-   "Fato Relevante": 26
+   "Relatórios": 45,
+   "Assembleia": 27,
+   "Oferta Pública de Distribuição de Cotas": 15,
+   "Fato Relevante": 11,
+   "Comunicado ao Mercado": 11,
+   "Aviso aos Cotistas - Estruturado": 11,
+   "Regulamento": 10,
+   "Atos de Deliberação do Administrador": 9
   },
-  "fatos_relevantes": 26,
-  "de_fiis_liquidos": 14
+  "fatos_relevantes": 11,
+  "de_fiis_liquidos": 2
  },
  "fatos_sem_ticker": [
+  "RIZA FORTIX PRÉ-FIXADO MASTER FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+  "FII SPGM",
+  "FII HLMB",
+  "FII AFHF",
+  "FUNDO DE INVESTIMENTO IMOBILIARIO BIG BOX",
+  "FII BOAT",
   "XP CDI FOF IV FUNDO DE INVESTIMENTO IMOBILIÁRIO",
   "VALE DO CERRADO FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
-  "FII BLUE",
-  "SPX PORTFÓLIO ALFA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-  "FII HOFFICEI",
-  "MAG OPORTUNIDADES IMOBILIÁRIAS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-  "FII SEQUOIA",
-  "FII VENUS",
-  "FII V2 RECE",
-  "VÊNUS FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII",
-  "FII V2EDCORP"
+  "FII BLUE"
  ],
- "analisados": 2,
+ "analisados": 0,
  "sem_texto": 0,
  "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
  "reprovadas": [],
- "materias_novas": 2,
+ "materias_novas": 0,
  "telegram": {
-  "enviados": 2,
+  "enviados": 0,
   "erros": []
  }
 }
