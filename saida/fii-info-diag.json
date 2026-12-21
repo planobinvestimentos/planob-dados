@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-15T06:12:32.075Z",
+ "gerado": "2026-12-21T18:39:21.024Z",
  "anos": {
   "2025": {
-   "linhas_geral": 13685,
-   "linhas_complemento": 13685,
+   "linhas_geral": 13692,
+   "linhas_complemento": 13692,
    "colunas_geral": [
     "TIPO_FUNDO_CLASSE",
     "CNPJ_FUNDO_CLASSE",
@@ -77,8 +77,8 @@
    ]
   },
   "2026": {
-   "linhas_geral": 13595,
-   "linhas_complemento": 13595,
+   "linhas_geral": 14562,
+   "linhas_complemento": 14562,
    "colunas_geral": [
     "TIPO_FUNDO_CLASSE",
     "CNPJ_FUNDO_CLASSE",
@@ -152,72 +152,70 @@
    ]
   }
  },
- "isins_no_cadastro": 667,
- "fundos_no_informe": 1574,
- "tickers_ligados": 362,
- "sem_isin_no_cadastro": 1199,
- "sem_valor_patrimonial": 3,
+ "isins_no_cadastro": 673,
+ "fundos_no_informe": 1594,
+ "tickers_ligados": 366,
+ "sem_isin_no_cadastro": 1214,
+ "sem_valor_patrimonial": 5,
  "exemplo": [
   [
    "FVPQ11",
    {
     "seg": "Shoppings",
-    "vp": 91.9928,
-    "ref": "2026-10",
-    "cotistas": 3241,
-    "pl": 257593668
+    "vp": 92.3462,
+    "ref": "2026-11",
+    "cotistas": 3208,
+    "pl": 258583100
    }
   ],
   [
    "PABY11",
    {
     "seg": "Multicategoria",
-    "cotistas": 584
+    "cotistas": 598
    }
   ],
   [
    "CTXT11",
    {
     "seg": "Escritórios",
-    "vp": 14.7241,
-    "ref": "2026-10",
-    "cotistas": 2200,
-    "pl": 95925933
+    "vp": 14.6335,
+    "ref": "2026-11",
+    "cotistas": 2208,
+    "pl": 95335474
    }
   ],
   [
    "ABCP11",
    {
     "seg": "Shoppings",
-    "vp": 110.7965,
-    "ref": "2026-10",
-    "cotistas": 12797,
-    "pl": 521749630
+    "vp": 110.9288,
+    "ref": "2026-11",
+    "cotistas": 12669,
+    "pl": 522373014
    }
   ],
   [
    "FTCE11",
    {
     "seg": "Multicategoria",
-    "vp": 2984.4018,
-    "ref": "2026-10",
+    "vp": 3008.0472,
+    "ref": "2026-11",
     "cotistas": 124,
-    "pl": 4041291905
+    "pl": 4073311052
    }
   ]
  ],
- "liquidos": 130,
- "liquidos_com_vp": 121,
+ "liquidos": 123,
+ "liquidos_com_vp": 116,
  "liquidos_sem_vp": [
-  "PMLL11",
-  "BTCI11",
   "TVRI11",
   "PSEC11",
-  "FATN11",
   "RZLC11",
-  "SMRE11",
+  "PMLL11",
+  "BTCI11",
   "PCIP11",
-  "FIIP11"
+  "FATN11"
  ],
  "resultado": "ok"
 }
