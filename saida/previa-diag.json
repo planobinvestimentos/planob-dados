@@ -1,22 +1,22 @@
 {
- "gerado": "2026-12-21T15:00:38.741Z",
+ "gerado": "2026-12-21T17:00:23.501Z",
  "hoje": "2026-12-21",
- "hora": 12,
+ "hora": 14,
  "acoes_no_cadastro": 358,
- "tradingview": 1033,
+ "tradingview": 1041,
  "fonte": "TradingView",
- "cotacoes": 1033,
+ "cotacoes": 1041,
  "comparacao_d1": {
-  "n": 883,
-  "iguais": 157,
+  "n": 897,
+  "iguais": 106,
   "parado": false
  },
  "universo": {
-  "acoes": 151,
+  "acoes": 149,
   "fiisTijolo": 25,
   "fiisPapel": 23,
-  "etfs": 24
+  "etfs": 23
  },
- "mensagem_chars": 1347,
- "resultado": "edição das 12h enviada (fonte: TradingView)"
+ "mensagem_chars": 1290,
+ "resultado": "edição das 14h enviada (fonte: TradingView)"
 }
