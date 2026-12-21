@@ -1,19 +1,26 @@
 {
- "gerado": "2026-12-21T19:30:26.219Z",
+ "gerado": "2026-12-21T19:45:20.950Z",
  "hora": 16,
  "fnet": {
-  "linhas": 1606,
-  "avisos": 121,
+  "linhas": 1610,
+  "avisos": 124,
   "relatorios": 114
  },
- "avisos_novos": [],
+ "avisos_novos": [
+  "CNES11:1417777"
+ ],
  "avisos_sem_ticker": [
+  "FII GAZIT #1417774",
+  "FII NMKS #1417773",
   "FII IDUA #1417540",
   "FII SIA CORP #1417272",
   "JHSF CAPITAL DESENVOLVIMENTO IMOBILIÁRIO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1417253",
   "SC JGP RENDA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO #1417118"
  ],
  "acoes_nesta_rodada": false,
+ "pendentes": [
+  "CNES11"
+ ],
  "novos": [],
  "pdfs": 0
 }
