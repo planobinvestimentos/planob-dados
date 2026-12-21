@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-19T05:50:55.728Z",
+ "gerado": "2026-12-21T18:27:06.564Z",
  "anos": [
   2021,
   2022,
@@ -8,9 +8,9 @@
   2025
  ],
  "ano_2025": {
-  "empresas_com_lucro_lido": 674,
+  "empresas_com_lucro_lido": 675,
   "empresas_com_dividendo_pago": 402,
-  "linhas_dre": 75755
+  "linhas_dre": 75857
  },
  "ano_2021": {
   "empresas_com_lucro_lido": 765,
@@ -151,13 +151,18 @@
    "nome": "BANRISUL SOLUÇÕES EM PAGAMENTOS S.A. - INSTITUIÇÃO DE PAGAME",
    "aprovada": false,
    "anos": "2021:lucro/pagou | 2022:sem dado/nao pagou | 2023:sem dado/nao pagou | 2024:sem dado/nao pagou | 2025:sem dado/nao pagou"
+  },
+  {
+   "nome": "BANCO SANTANDER S.A.",
+   "aprovada": false,
+   "anos": "2021:sem dado/nao pagou | 2022:sem dado/nao pagou | 2023:sem dado/nao pagou | 2024:sem dado/nao pagou | 2025:lucro/nao pagou"
   }
  ],
  "aprovadas": 219,
  "reprovadas": {
   "prejuizo": 287,
   "sem_dividendo": 82,
-  "historico_incompleto": 270
+  "historico_incompleto": 271
  },
- "total_analisadas": 858
+ "total_analisadas": 859
 }
