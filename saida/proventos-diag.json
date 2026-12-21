@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-21T01:30:26.522Z",
+ "gerado": "2026-12-21T01:38:34.490Z",
  "de": "2026-12-18",
  "ate": "2026-12-20",
  "fii": {
@@ -38,7 +38,7 @@
  "acoes": {
   "emissoras": 279,
   "amostra": {
-   "emissora": "ABCB",
+   "emissora": "ABEV",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -51,14 +51,14 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRABCBACNPR4",
-    "paymentDate": "12/08/2026",
-    "rate": "1,16800000000",
-    "relatedTo": "1º Semestre/2026",
-    "approvedOn": "24/06/2026",
-    "isinCode": "BRABCBACNPR4",
-    "label": "JRS CAP PROPRIO",
-    "lastDatePrior": "29/06/2026",
+    "assetIssued": "BRABEVACNOR1",
+    "paymentDate": "30/12/2026",
+    "rate": "0,18810000000",
+    "relatedTo": "Anual/2026",
+    "approvedOn": "10/12/2026",
+    "isinCode": "BRABEVACNOR1",
+    "label": "DIVIDENDO",
+    "lastDatePrior": "17/12/2026",
     "remarks": ""
    }
   },
