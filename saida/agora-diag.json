@@ -1,15 +1,16 @@
 {
- "gerado": "2026-12-21T20:15:21.415Z",
+ "gerado": "2026-12-21T20:30:20.696Z",
  "hora": 17,
  "fnet": {
-  "linhas": 1616,
-  "avisos": 126,
+  "linhas": 1619,
+  "avisos": 127,
   "relatorios": 116
  },
  "avisos_novos": [
   "CNES11:1417777"
  ],
  "avisos_sem_ticker": [
+  "FII PHBS PAX #1417837",
   "BTG PACTUAL LOGCP FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1417816",
   "FII GALERIA #1417798",
   "FII GAZIT #1417774",
