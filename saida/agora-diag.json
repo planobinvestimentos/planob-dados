@@ -1,15 +1,17 @@
 {
- "gerado": "2026-12-21T20:00:24.359Z",
+ "gerado": "2026-12-21T20:15:21.415Z",
  "hora": 17,
  "fnet": {
-  "linhas": 1610,
-  "avisos": 124,
-  "relatorios": 114
+  "linhas": 1616,
+  "avisos": 126,
+  "relatorios": 116
  },
  "avisos_novos": [
   "CNES11:1417777"
  ],
  "avisos_sem_ticker": [
+  "BTG PACTUAL LOGCP FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1417816",
+  "FII GALERIA #1417798",
   "FII GAZIT #1417774",
   "FII NMKS #1417773",
   "FII IDUA #1417540",
@@ -18,10 +20,6 @@
   "SC JGP RENDA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO #1417118"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 0,
-  "acoes": "não consultadas"
- },
  "pendentes": [
   "CNES11"
  ],
