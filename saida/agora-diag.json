@@ -1,13 +1,14 @@
 {
- "gerado": "2026-12-21T17:15:20.362Z",
+ "gerado": "2026-12-21T17:30:26.702Z",
  "hora": 14,
  "fnet": {
-  "linhas": 1597,
-  "avisos": 120,
+  "linhas": 1598,
+  "avisos": 121,
   "relatorios": 114
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FII IDUA #1417540",
   "FII SIA CORP #1417272",
   "JHSF CAPITAL DESENVOLVIMENTO IMOBILIÁRIO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1417253",
   "SC JGP RENDA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO #1417118"
