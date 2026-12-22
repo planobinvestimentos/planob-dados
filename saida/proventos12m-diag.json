@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-19T15:34:37.008Z",
- "consultados": 977,
- "com_dados": 384,
- "sem_dados": 360,
+ "gerado": "2026-12-22T17:42:59.163Z",
+ "consultados": 974,
+ "com_dados": 381,
+ "sem_dados": 362,
  "erros": 0,
  "exemplos_erro": [],
  "exemplos_sem_dados": [
@@ -18,8 +18,8 @@
   "AMER3",
   "AMOB3",
   "APXR11",
-  "APXU11",
   "ARGE11",
+  "APXU11",
   "ATED3",
   "AURE3",
   "AUVP11",
@@ -33,15 +33,15 @@
   "AZUL97",
   "AZUL98",
   "AZUL99",
+  "AZZA3",
   "BBOI11",
-  "BBOV11",
-  "BBSD11"
+  "BBOV11"
  ],
  "via_b3": 0,
  "b3": {
-  "consultadas": 333,
-  "ok": 333,
-  "falhas": 0,
+  "consultadas": 336,
+  "ok": 330,
+  "falhas": 6,
   "recuperados": 0,
   "erro": null,
   "amostra": null
