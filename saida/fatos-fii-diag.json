@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-22T04:41:14.068Z",
+ "gerado": "2026-12-22T12:00:50.772Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 123,
  "top": {
@@ -59,10 +59,10 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 107,
+  "linhas_vistas": 110,
   "categorias": {
-   "Relatórios": 30,
-   "Fato Relevante": 14,
+   "Relatórios": 32,
+   "Fato Relevante": 15,
    "Assembleia": 14,
    "Oferta Pública de Distribuição de Cotas": 9,
    "Informes Periódicos": 9,
@@ -70,8 +70,8 @@
    "Aviso aos Cotistas - Estruturado": 7,
    "Aviso aos Cotistas": 5
   },
-  "fatos_relevantes": 14,
-  "de_fiis_liquidos": 8
+  "fatos_relevantes": 15,
+  "de_fiis_liquidos": 9
  },
  "fatos_sem_ticker": [
   "VALE DO CERRADO FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
@@ -81,7 +81,7 @@
   "Sicoob Agências Fundo de Investimento Imobiliário",
   "FII PATRI IV"
  ],
- "analisados": 0,
+ "analisados": 1,
  "sem_texto": 0,
  "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
@@ -91,9 +91,9 @@
    "erro": "resposta da IA sem JSON"
   }
  ],
- "materias_novas": 0,
+ "materias_novas": 1,
  "telegram": {
-  "enviados": 0,
+  "enviados": 1,
   "erros": []
  }
 }
