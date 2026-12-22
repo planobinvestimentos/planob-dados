@@ -1,42 +1,16 @@
 {
- "gerado": "2026-12-21T10:00:27.431Z",
- "modo": "semana",
- "hoje": "2026-12-21",
- "global_recebidos": 49,
- "global": "ok (3 de alto impacto)",
- "ibge_recebidos": 2,
- "ibge_chaves": [
-  "id",
-  "titulo",
-  "descricao",
-  "data_divulgacao",
-  "tipo_id",
-  "tipo",
-  "produto_id",
-  "nome_produto",
-  "alias_produto",
-  "descricao_produto",
-  "ano_referencia_inicio",
-  "mes_referencia_inicio",
-  "ano_referencia_fim",
-  "mes_referencia_fim",
-  "link"
- ],
- "ibge_amostra": [
-  "{\"id\":4343,\"titulo\":\"Índice Nacional de Preços ao Consumidor Amplo 15\",\"descricao\":\"\",\"data_divulgacao\":\"23/12/2026 12:00:00\",\"tipo_id\":1,\"tipo\":\"Divulgação de Indicadores\",\"produto_id\":9260,\"nome_produto\":\"Índice Nacional de Preços ao Consumidor Amplo 15\",\"alias_produto\":\"indice-nacional-de-precos-ao-consumidor-amplo-15\",\"descricao_produto\":\"<p>Texto na categoria</p>\",\"ano_referencia_inicio\":2026",
-  "{\"id\":4344,\"titulo\":\"Índice Nacional de Preços ao Consumidor Amplo Especial\",\"descricao\":\"\",\"data_divulgacao\":\"23/12/2026 12:00:00\",\"tipo_id\":1,\"tipo\":\"Divulgação de Indicadores\",\"produto_id\":9262,\"nome_produto\":\"Índice Nacional de Preços ao Consumidor Amplo Especial\",\"alias_produto\":\"indice-nacional-de-precos-ao-consumidor-amplo-especial\",\"descricao_produto\":\"<p>O Sistema Nacional de Índices de P"
- ],
- "ibge_datas": [
-  "23/12/2026 12:00:00",
-  "23/12/2026 12:00:00"
- ],
- "ibge": "ok (2 de interesse)",
- "regras": "ok (1)",
+ "gerado": "2026-12-22T09:30:39.838Z",
+ "modo": "hoje",
+ "hoje": "2026-12-22",
+ "global_recebidos": 50,
+ "global": "ok (0 de alto impacto)",
+ "ibge_recebidos": 0,
+ "ibge_chaves": [],
+ "ibge_amostra": [],
+ "ibge_datas": [],
+ "ibge": "ok (0 de interesse)",
+ "regras": "ok (0)",
  "manual": "ok (0)",
- "eventos": 6,
- "por_fonte": {
-  "regra": 1,
-  "ibge": 2,
-  "global": 3
- }
+ "eventos": 0,
+ "por_fonte": {}
 }
