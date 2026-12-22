@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-22T21:00:23.050Z",
+ "gerado": "2026-12-22T21:15:19.771Z",
  "hora": 18,
  "fnet": {
-  "linhas": 1713,
+  "linhas": 1722,
   "avisos": 131,
-  "relatorios": 142
+  "relatorios": 148
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
@@ -23,10 +23,6 @@
   "SC JGP RENDA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO #1417118"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 0,
-  "acoes": "não consultadas"
- },
  "novos": [],
  "pdfs": 0
 }
