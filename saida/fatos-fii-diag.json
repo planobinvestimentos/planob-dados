@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-22T02:29:40.886Z",
+ "gerado": "2026-12-22T02:56:28.411Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 123,
  "top": {
@@ -89,7 +89,7 @@
   "XP CDI FOF IV FUNDO DE INVESTIMENTO IMOBILIÁRIO",
   "FII BLUE"
  ],
- "analisados": 1,
+ "analisados": 0,
  "sem_texto": 0,
  "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
@@ -99,9 +99,9 @@
    "erro": "resposta da IA sem JSON"
   }
  ],
- "materias_novas": 1,
+ "materias_novas": 0,
  "telegram": {
-  "enviados": 1,
+  "enviados": 0,
   "erros": []
  }
 }
