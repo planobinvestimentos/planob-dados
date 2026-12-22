@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-21T22:26:38.399Z",
+ "gerado": "2026-12-21T23:58:30.032Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 123,
  "top": {
@@ -59,21 +59,24 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 249,
+  "linhas_vistas": 253,
   "categorias": {
    "Relatórios": 75,
    "Assembleia": 38,
+   "Fato Relevante": 25,
    "Oferta Pública de Distribuição de Cotas": 23,
-   "Fato Relevante": 22,
    "Aviso aos Cotistas - Estruturado": 18,
    "Comunicado ao Mercado": 17,
    "Aviso aos Cotistas": 14,
    "Informes Periódicos": 13
   },
-  "fatos_relevantes": 22,
+  "fatos_relevantes": 25,
   "de_fiis_liquidos": 10
  },
  "fatos_sem_ticker": [
+  "VALE DO CERRADO FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
+  "FII HREALTY",
+  "FUNDO DE INVESTIMENTO IMOBILIÁRIO TG RENDA URBANA MASTER - RESPONSABILIDADE LIMITADA",
   "FII JCDB 02",
   "Sicoob Agências Fundo de Investimento Imobiliário",
   "FII PATRI IV",
@@ -84,33 +87,25 @@
   "FUNDO DE INVESTIMENTO IMOBILIARIO BIG BOX",
   "FII BOAT",
   "XP CDI FOF IV FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-  "VALE DO CERRADO FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
   "FII BLUE"
  ],
- "analisados": 5,
+ "analisados": 0,
  "sem_texto": 0,
  "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
  "reprovadas": [
   {
-   "id": 1418090,
-   "fundo": "CPUR11",
-   "numeros_fora_do_documento": [
-    "11"
-   ]
-  },
-  {
    "id": 1417997,
-   "erro": "resposta da IA sem JSON"
+   "erro": "The operation was aborted due to timeout"
   },
   {
    "id": 1417978,
    "erro": "The operation was aborted due to timeout"
   }
  ],
- "materias_novas": 4,
+ "materias_novas": 0,
  "telegram": {
-  "enviados": 4,
+  "enviados": 0,
   "erros": []
  }
 }
