@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-22T15:01:59.882Z",
+ "gerado": "2026-12-22T18:01:07.607Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 123,
  "top": {
@@ -59,16 +59,16 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 125,
+  "linhas_vistas": 131,
   "categorias": {
-   "Relatórios": 33,
-   "Assembleia": 18,
+   "Relatórios": 34,
+   "Assembleia": 20,
    "Fato Relevante": 17,
-   "Oferta Pública de Distribuição de Cotas": 14,
+   "Oferta Pública de Distribuição de Cotas": 15,
    "Informes Periódicos": 9,
    "Comunicado ao Mercado": 8,
    "Aviso aos Cotistas - Estruturado": 7,
-   "Regulamento": 5
+   "Regulamento": 6
   },
   "fatos_relevantes": 17,
   "de_fiis_liquidos": 11
@@ -81,25 +81,11 @@
   "Sicoob Agências Fundo de Investimento Imobiliário",
   "FII PATRI IV"
  ],
- "analisados": 2,
+ "analisados": 0,
  "sem_texto": 0,
  "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
  "reprovadas": [
-  {
-   "id": 1418414,
-   "fundo": "AIEC11",
-   "numeros_fora_do_documento": [
-    "11"
-   ]
-  },
-  {
-   "id": 1418410,
-   "fundo": "AIEC11",
-   "numeros_fora_do_documento": [
-    "11"
-   ]
-  },
   {
    "id": 1417997,
    "erro": "resposta da IA sem JSON"
