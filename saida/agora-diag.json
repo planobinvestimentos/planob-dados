@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-22T21:30:21.195Z",
+ "gerado": "2026-12-22T21:45:23.042Z",
  "hora": 18,
  "fnet": {
-  "linhas": 1729,
+  "linhas": 1739,
   "avisos": 131,
-  "relatorios": 152
+  "relatorios": 155
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
