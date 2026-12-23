@@ -1,14 +1,13 @@
 {
- "gerado": "2026-12-23T21:45:20.297Z",
- "hora": 18,
+ "gerado": "2026-12-23T22:00:23.686Z",
+ "hora": 19,
  "fnet": {
-  "linhas": 1225,
-  "avisos": 95,
+  "linhas": 1228,
+  "avisos": 94,
   "relatorios": 167
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
-  "FII IBBP #1420372",
   "LABINAFII #1419965",
   "FUNDO DE INVESTIMENTO IMOBILIÁRIO RIZA MALLS MASTER RESPONSABILIDADE  LIMITADA #1419620",
   "HCO SÃO PAULO I FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA #1418910",
@@ -17,6 +16,10 @@
   "BTG LOG AAA CAJAMAR FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1418766"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 0,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
