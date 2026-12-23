@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-23T12:00:46.994Z",
+ "gerado": "2026-12-23T15:01:51.632Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 123,
  "top": {
@@ -59,21 +59,26 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 196,
+  "linhas_vistas": 220,
   "categorias": {
-   "Relatórios": 64,
-   "Assembleia": 34,
-   "Fato Relevante": 24,
-   "Oferta Pública de Distribuição de Cotas": 19,
+   "Relatórios": 72,
+   "Assembleia": 35,
+   "Fato Relevante": 29,
+   "Oferta Pública de Distribuição de Cotas": 21,
+   "Informes Periódicos": 15,
    "Aviso aos Cotistas - Estruturado": 10,
-   "Comunicado ao Mercado": 9,
-   "Informes Periódicos": 9,
-   "Regulamento": 8
+   "Atos de Deliberação do Administrador": 9,
+   "Regulamento": 9
   },
-  "fatos_relevantes": 24,
+  "fatos_relevantes": 29,
   "de_fiis_liquidos": 13
  },
  "fatos_sem_ticker": [
+  "PINHEIROS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+  "GREY EAGLE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+  "BLACK BRIDGE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+  "AZURITA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
+  "TRANCOSO - FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII - RESPONSABILIDADE LIMITADA",
   "FII AVM",
   "FII BANRISUL",
   "MATRIZ FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
