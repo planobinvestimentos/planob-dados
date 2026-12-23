@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-23T17:45:29.690Z",
- "hora": 14,
+ "gerado": "2026-12-23T18:00:24.816Z",
+ "hora": 15,
  "fnet": {
   "linhas": 1175,
   "avisos": 92,
@@ -14,6 +14,10 @@
   "BTG LOG AAA CAJAMAR FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1418766"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 0,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
