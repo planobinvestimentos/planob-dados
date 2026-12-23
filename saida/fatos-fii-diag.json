@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-22T22:42:31.644Z",
+ "gerado": "2026-12-23T00:53:22.029Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 123,
  "top": {
@@ -59,21 +59,22 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 194,
+  "linhas_vistas": 196,
   "categorias": {
-   "Relatórios": 63,
+   "Relatórios": 64,
    "Assembleia": 34,
-   "Fato Relevante": 23,
+   "Fato Relevante": 24,
    "Oferta Pública de Distribuição de Cotas": 19,
    "Aviso aos Cotistas - Estruturado": 10,
    "Comunicado ao Mercado": 9,
    "Informes Periódicos": 9,
    "Regulamento": 8
   },
-  "fatos_relevantes": 23,
+  "fatos_relevantes": 24,
   "de_fiis_liquidos": 13
  },
  "fatos_sem_ticker": [
+  "FII AVM",
   "FII BANRISUL",
   "MATRIZ FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
   "FII HEDGELOG",
@@ -84,7 +85,7 @@
   "FII JCDB 02",
   "Sicoob Agências Fundo de Investimento Imobiliário"
  ],
- "analisados": 2,
+ "analisados": 0,
  "sem_texto": 0,
  "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
@@ -94,9 +95,9 @@
    "erro": "resposta da IA sem JSON"
   }
  ],
- "materias_novas": 2,
+ "materias_novas": 0,
  "telegram": {
-  "enviados": 2,
+  "enviados": 0,
   "erros": []
  }
 }
