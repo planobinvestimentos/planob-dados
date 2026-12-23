@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-23T18:00:32.925Z",
+ "gerado": "2026-12-23T18:48:29.685Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
@@ -90,10 +90,10 @@
   "novos": 0
  },
  "enet": {
-  "linhas": 1905,
+  "linhas": 1908,
   "na_janela_e_categorias": 111,
   "sem_cnpj": 213,
-  "entrega_mais_recente": "20261223 23/12/2026 14:57",
+  "entrega_mais_recente": "20261223 23/12/2026 15:47",
   "tentativa": 1
  },
  "fontes": {
@@ -113,19 +113,58 @@
  "gasto_ia": {
   "mes": "2026-12",
   "usd": 0.4912,
-  "chamadas": 511,
+  "chamadas": 512,
   "teto_usd": 5
  },
  "recentes": [
   {
-   "h": "14:57",
-   "emp": "CHURCHILL DOWNS INC",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "8-K",
+   "h": "15:47",
+   "emp": "CEARA SERVICOS DE ATENDIMENTO AO CIDADAO S/A",
+   "cat": "Dados Econômico-Financeiros",
+   "tipo": "Demonstrações Financeiras Anuais Completas",
+   "ass": "",
    "d": "2026-12-23",
    "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05723-1",
+   "c0": "91813-3",
+   "c5": "20241231 31/12/2024",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "15:28",
+   "emp": "COMPANHIA BRASILEIRA DE ALUMÍNIO",
+   "cat": "Reunião da Administração",
+   "tipo": "Conselho de Administração",
+   "ass": "Conselho de Administração - Ata",
+   "d": "2026-12-23",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02598-4",
+   "c5": "20261217 17/12/2026 10:00",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "15:12",
+   "emp": "MASSA FALIDA DA BRASIL PHARMA S.A.",
+   "cat": "Informações Companhias em Falência",
+   "tipo": "Contas demonstrativas da administração",
+   "ass": "",
+   "d": "2026-12-23",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02250-0",
+   "c5": "20261130 30/11/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "14:57",
+   "emp": "BLACKROCK, INC.",
+   "cat": "Aviso aos Acionistas",
+   "tipo": "Outros avisos",
+   "ass": "Dividendo",
+   "d": "2026-12-23",
+   "st": "sem_cnpj",
+   "c0": "05108-0",
    "c5": "20261223 23/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -171,6 +210,19 @@
   },
   {
    "h": "14:57",
+   "emp": "CHURCHILL DOWNS INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "8-K",
+   "d": "2026-12-23",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05723-1",
+   "c5": "20261223 23/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "14:57",
    "emp": "GOLDMAN SACHS GROUP INC.",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -183,14 +235,14 @@
    "c9": "AP"
   },
   {
-   "h": "14:57",
-   "emp": "BLACKROCK, INC.",
+   "h": "14:56",
+   "emp": "META PLATFORMS, INC.",
    "cat": "Aviso aos Acionistas",
    "tipo": "Outros avisos",
    "ass": "Dividendo",
    "d": "2026-12-23",
    "st": "sem_cnpj",
-   "c0": "05108-0",
+   "c0": "05073-3",
    "c5": "20261223 23/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -217,19 +269,6 @@
    "d": "2026-12-23",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05057-1",
-   "c5": "20261223 23/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "14:56",
-   "emp": "META PLATFORMS, INC.",
-   "cat": "Aviso aos Acionistas",
-   "tipo": "Outros avisos",
-   "ass": "Dividendo",
-   "d": "2026-12-23",
-   "st": "sem_cnpj",
-   "c0": "05073-3",
    "c5": "20261223 23/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -314,6 +353,19 @@
   },
   {
    "h": "13:55",
+   "emp": "WELLS FARGO & COMPANY",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "424B2",
+   "d": "2026-12-23",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05013-0",
+   "c5": "20261223 23/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "13:55",
    "emp": "CITIGROUP INC.",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -321,6 +373,19 @@
    "d": "2026-12-23",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05010-5",
+   "c5": "20261223 23/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "13:55",
+   "emp": "BANK OF AMERICA CORPORATION",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "424B2",
+   "d": "2026-12-23",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05005-9",
    "c5": "20261223 23/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -340,13 +405,13 @@
   },
   {
    "h": "13:55",
-   "emp": "WELLS FARGO & COMPANY",
+   "emp": "DEUTSCHE BANK AKTIENGESELLSCHAFT",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
    "ass": "424B2",
    "d": "2026-12-23",
    "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05013-0",
+   "c0": "05175-6",
    "c5": "20261223 23/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -360,19 +425,6 @@
    "d": "2026-12-23",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05009-1",
-   "c5": "20261223 23/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "13:55",
-   "emp": "BANK OF AMERICA CORPORATION",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "424B2",
-   "d": "2026-12-23",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05005-9",
    "c5": "20261223 23/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -405,19 +457,6 @@
   },
   {
    "h": "13:55",
-   "emp": "DEUTSCHE BANK AKTIENGESELLSCHAFT",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "424B2",
-   "d": "2026-12-23",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05175-6",
-   "c5": "20261223 23/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "13:55",
    "emp": "GSK PLC.",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -440,6 +479,45 @@
    "c0": "02074-5",
    "c5": "20261218 12/2026",
    "c8": "2",
+   "c9": "AP"
+  },
+  {
+   "h": "12:56",
+   "emp": "GOLDMAN SACHS GROUP INC.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Documento Diversos",
+   "d": "2026-12-23",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05009-1",
+   "c5": "20261223 23/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:56",
+   "emp": "EOG RESOURCES INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-23",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05298-1",
+   "c5": "20261223 23/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:56",
+   "emp": "BANCO SANTANDER SA",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "SC TO-T",
+   "d": "2026-12-23",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05246-9",
+   "c5": "20261223 23/12/2026",
+   "c8": "1",
    "c9": "AP"
   },
   {
@@ -482,40 +560,14 @@
    "c9": "AP"
   },
   {
-   "h": "12:56",
-   "emp": "EOG RESOURCES INC",
+   "h": "12:55",
+   "emp": "JPMORGAN CHASE & CO.",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "4",
+   "ass": "424B2",
    "d": "2026-12-23",
    "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05298-1",
-   "c5": "20261223 23/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "12:56",
-   "emp": "BANCO SANTANDER SA",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "SC TO-T",
-   "d": "2026-12-23",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05246-9",
-   "c5": "20261223 23/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "12:56",
-   "emp": "GOLDMAN SACHS GROUP INC.",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "Documento Diversos",
-   "d": "2026-12-23",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05009-1",
+   "c0": "05057-1",
    "c5": "20261223 23/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -529,19 +581,6 @@
    "d": "2026-12-23",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05010-5",
-   "c5": "20261223 23/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "12:55",
-   "emp": "JPMORGAN CHASE & CO.",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "424B2",
-   "d": "2026-12-23",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05057-1",
    "c5": "20261223 23/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -600,19 +639,6 @@
   },
   {
    "h": "11:58",
-   "emp": "UMH PROPERTIES INC",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "8-K",
-   "d": "2026-12-23",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05941-9",
-   "c5": "20261223 23/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "11:58",
    "emp": "ZIFF DAVIS INC",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -651,27 +677,14 @@
    "c9": "AP"
   },
   {
-   "h": "11:57",
-   "emp": "JPMORGAN BETABUILDERS US EQUITY ETF",
+   "h": "11:58",
+   "emp": "UMH PROPERTIES INC",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "NPORT-P",
+   "ass": "8-K",
    "d": "2026-12-23",
    "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05073-4",
-   "c5": "20261223 23/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "11:57",
-   "emp": "JPMORGAN US VALUE FACTOR ETF",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "NPORT-P",
-   "d": "2026-12-23",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05077-7",
+   "c0": "05941-9",
    "c5": "20261223 23/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -717,6 +730,19 @@
   },
   {
    "h": "11:57",
+   "emp": "JPMORGAN BETABUILDERS US EQUITY ETF",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "NPORT-P",
+   "d": "2026-12-23",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05073-4",
+   "c5": "20261223 23/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "11:57",
    "emp": "JPMORGAN DIVERSIFIED RETURN US SMALLCAP EQUITY ETF",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -750,6 +776,19 @@
    "d": "2026-12-23",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05078-5",
+   "c5": "20261223 23/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "11:57",
+   "emp": "JPMORGAN US VALUE FACTOR ETF",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "NPORT-P",
+   "d": "2026-12-23",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05077-7",
    "c5": "20261223 23/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -795,6 +834,19 @@
   },
   {
    "h": "11:57",
+   "emp": "GOLDMAN SACHS GROUP INC.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "424B2",
+   "d": "2026-12-23",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05009-1",
+   "c5": "20261223 23/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "11:57",
    "emp": "JPMORGAN CHASE & CO.",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -815,32 +867,6 @@
    "d": "2026-12-23",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05010-5",
-   "c5": "20261223 23/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "11:57",
-   "emp": "BANCO SANTANDER SA",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "Documento Diversos",
-   "d": "2026-12-23",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05246-9",
-   "c5": "20261223 23/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "11:57",
-   "emp": "GOLDMAN SACHS GROUP INC.",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "424B2",
-   "d": "2026-12-23",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05009-1",
    "c5": "20261223 23/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -872,14 +898,14 @@
    "c9": "AP"
   },
   {
-   "h": "11:56",
-   "emp": "JPMORGAN BETABUILDERS DEV ASIA PACIFIC-EX JPN ETF",
+   "h": "11:57",
+   "emp": "BANCO SANTANDER SA",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "NPORT-P",
+   "ass": "Documento Diversos",
    "d": "2026-12-23",
    "st": "categoria_ou_assunto_nao_passou",
-   "c0": "07980-8",
+   "c0": "05246-9",
    "c5": "20261223 23/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -958,6 +984,19 @@
    "d": "2026-12-23",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05069-6",
+   "c5": "20261223 23/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "11:56",
+   "emp": "JPMORGAN BETABUILDERS DEV ASIA PACIFIC-EX JPN ETF",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "NPORT-P",
+   "d": "2026-12-23",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "07980-8",
    "c5": "20261223 23/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -1159,19 +1198,6 @@
   },
   {
    "h": "10:55",
-   "emp": "ROCKWELL AUTOMATION INC",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "Documento Diversos",
-   "d": "2026-12-23",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05577-8",
-   "c5": "20261223 23/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "10:55",
    "emp": "LABCORP HOLDINGS INC.",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -1205,6 +1231,19 @@
    "d": "2026-12-23",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05010-5",
+   "c5": "20261223 23/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:55",
+   "emp": "ROCKWELL AUTOMATION INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Documento Diversos",
+   "d": "2026-12-23",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05577-8",
    "c5": "20261223 23/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -1289,19 +1328,6 @@
   },
   {
    "h": "10:00",
-   "emp": "CSN MINERAÇÃO S.A.",
-   "cat": "Dados Econômico-Financeiros",
-   "tipo": "Relatório de Agência de Rating",
-   "ass": "Rating S&P",
-   "d": "2026-12-23",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "02558-5",
-   "c5": "20261222 22/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "10:00",
    "emp": "CIA SIDERURGICA NACIONAL",
    "cat": "Dados Econômico-Financeiros",
    "tipo": "Relatório de Agência de Rating",
@@ -1309,6 +1335,19 @@
    "d": "2026-12-23",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "00403-0",
+   "c5": "20261222 22/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:00",
+   "emp": "CSN MINERAÇÃO S.A.",
+   "cat": "Dados Econômico-Financeiros",
+   "tipo": "Relatório de Agência de Rating",
+   "ass": "Rating S&P",
+   "d": "2026-12-23",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02558-5",
    "c5": "20261222 22/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -1627,19 +1666,6 @@
   },
   {
    "h": "08:56",
-   "emp": "MRS LOGISTICA S.A.",
-   "cat": "Reunião da Administração",
-   "tipo": "Conselho de Administração",
-   "ass": "Aprovação Política de Sustentabilidade e Alteração da Política Contratação de Serviços Ext",
-   "d": "2026-12-23",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "01794-9",
-   "c5": "20261216 16/12/2026 19:00",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "08:56",
    "emp": "MARVELL TECHNOLOGY INC",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -1647,32 +1673,6 @@
    "d": "2026-12-23",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05847-5",
-   "c5": "20261223 23/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "08:55",
-   "emp": "CITIGROUP INC.",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "Documento Diversos",
-   "d": "2026-12-23",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05010-5",
-   "c5": "20261223 23/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "08:55",
-   "emp": "GOLDMAN SACHS GROUP INC.",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "424B2",
-   "d": "2026-12-23",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05009-1",
    "c5": "20261223 23/12/2026",
    "c8": "1",
    "c9": "AP"
