@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-23T00:00:23.897Z",
+ "gerado": "2026-12-23T00:15:19.527Z",
  "hora": 21,
  "fnet": {
   "linhas": 1754,
@@ -23,11 +23,7 @@
   "JHSF CAPITAL DESENVOLVIMENTO IMOBILIÁRIO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1417253",
   "SC JGP RENDA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO #1417118"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 0,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "novos": [],
  "pdfs": 0
 }
