@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-23T00:53:22.029Z",
+ "gerado": "2026-12-23T01:51:50.786Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 123,
  "top": {
@@ -85,19 +85,14 @@
   "FII JCDB 02",
   "Sicoob Agências Fundo de Investimento Imobiliário"
  ],
- "analisados": 0,
+ "analisados": 1,
  "sem_texto": 0,
  "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
- "reprovadas": [
-  {
-   "id": 1417997,
-   "erro": "resposta da IA sem JSON"
-  }
- ],
- "materias_novas": 0,
+ "reprovadas": [],
+ "materias_novas": 1,
  "telegram": {
-  "enviados": 0,
+  "enviados": 1,
   "erros": []
  }
 }
