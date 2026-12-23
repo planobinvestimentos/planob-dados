@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-23T15:00:25.183Z",
+ "gerado": "2026-12-23T15:15:21.042Z",
  "hora": 12,
  "fnet": {
   "linhas": 1175,
@@ -13,11 +13,7 @@
   "BTG PACTUAL PRIME LOGÍSTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1418773",
   "BTG LOG AAA CAJAMAR FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1418766"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 0,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "novos": [],
  "pdfs": 0
 }
