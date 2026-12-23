@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-23T20:28:10.331Z",
+ "gerado": "2026-12-23T22:30:12.761Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 123,
  "top": {
@@ -59,21 +59,24 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 237,
+  "linhas_vistas": 281,
   "categorias": {
-   "Relatórios": 82,
-   "Assembleia": 37,
-   "Fato Relevante": 29,
-   "Oferta Pública de Distribuição de Cotas": 21,
-   "Informes Periódicos": 15,
-   "Atos de Deliberação do Administrador": 13,
-   "Aviso aos Cotistas - Estruturado": 11,
-   "Regulamento": 9
+   "Relatórios": 94,
+   "Assembleia": 41,
+   "Fato Relevante": 33,
+   "Oferta Pública de Distribuição de Cotas": 27,
+   "Atos de Deliberação do Administrador": 18,
+   "Informes Periódicos": 17,
+   "Comunicado ao Mercado": 13,
+   "Regulamento": 12
   },
-  "fatos_relevantes": 29,
-  "de_fiis_liquidos": 13
+  "fatos_relevantes": 33,
+  "de_fiis_liquidos": 14
  },
  "fatos_sem_ticker": [
+  "FII HOFFICEI",
+  "FII IBBP",
+  "FII HEDGEAAA",
   "PINHEIROS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
   "GREY EAGLE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
   "BLACK BRIDGE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
@@ -90,14 +93,14 @@
   "FII JCDB 02",
   "Sicoob Agências Fundo de Investimento Imobiliário"
  ],
- "analisados": 0,
+ "analisados": 1,
  "sem_texto": 0,
  "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
  "reprovadas": [],
- "materias_novas": 0,
+ "materias_novas": 1,
  "telegram": {
-  "enviados": 0,
+  "enviados": 1,
   "erros": []
  }
 }
