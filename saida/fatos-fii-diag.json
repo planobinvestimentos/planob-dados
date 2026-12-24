@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-23T22:30:12.761Z",
+ "gerado": "2026-12-24T01:01:04.354Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 123,
  "top": {
@@ -59,21 +59,26 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 281,
+  "linhas_vistas": 296,
   "categorias": {
-   "Relatórios": 94,
-   "Assembleia": 41,
-   "Fato Relevante": 33,
-   "Oferta Pública de Distribuição de Cotas": 27,
-   "Atos de Deliberação do Administrador": 18,
+   "Relatórios": 95,
+   "Assembleia": 42,
+   "Fato Relevante": 41,
+   "Oferta Pública de Distribuição de Cotas": 29,
+   "Atos de Deliberação do Administrador": 19,
    "Informes Periódicos": 17,
-   "Comunicado ao Mercado": 13,
-   "Regulamento": 12
+   "Regulamento": 13,
+   "Comunicado ao Mercado": 13
   },
-  "fatos_relevantes": 33,
-  "de_fiis_liquidos": 14
+  "fatos_relevantes": 41,
+  "de_fiis_liquidos": 17
  },
  "fatos_sem_ticker": [
+  "FII GEN SHOP",
+  "FII FLORIPA",
+  "FII V PARQUE",
+  "LABINAFII",
+  "FII HATRIUM",
   "FII HOFFICEI",
   "FII IBBP",
   "FII HEDGEAAA",
@@ -93,14 +98,14 @@
   "FII JCDB 02",
   "Sicoob Agências Fundo de Investimento Imobiliário"
  ],
- "analisados": 1,
+ "analisados": 3,
  "sem_texto": 0,
  "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
  "reprovadas": [],
- "materias_novas": 1,
+ "materias_novas": 3,
  "telegram": {
-  "enviados": 1,
+  "enviados": 3,
   "erros": []
  }
 }
