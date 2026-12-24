@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-24T15:45:32.783Z",
- "hora": 12,
+ "gerado": "2026-12-24T16:00:31.949Z",
+ "hora": 13,
  "fnet": {
   "linhas": 666,
   "avisos": 79,
@@ -12,6 +12,10 @@
   "FUNDO DE INVESTIMENTO IMOBILIÁRIO RIZA MALLS MASTER RESPONSABILIDADE  LIMITADA #1419620"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 0,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
