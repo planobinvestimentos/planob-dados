@@ -1,30 +1,31 @@
 {
- "gerado": "2026-12-24T03:57:07.848Z",
+ "gerado": "2026-12-24T12:00:53.630Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
   "modelo": "claude-haiku-5-5",
   "parada": "end_turn",
   "blocos": [
+   "thinking",
    "text"
   ],
   "usado": {
-   "input_tokens": 17,
+   "input_tokens": 1364,
    "cache_creation_input_tokens": 0,
    "cache_read_input_tokens": 0,
    "cache_creation": {
     "ephemeral_5m_input_tokens": 0,
     "ephemeral_1h_input_tokens": 0
    },
-   "output_tokens": 4,
+   "output_tokens": 2202,
    "output_tokens_details": {
-    "thinking_tokens": 0
+    "thinking_tokens": 1497
    },
    "service_tier": "standard",
    "inference_geo": "global",
    "speed": "standard"
   },
-  "texto": "ok"
+  "texto": "{\"titulo\":\"Coelce informa reconhecimento de benefício fiscal da Sudene pela Receita Federal\",\"resumo\":\"A Receita Federal reconheceu à Coelce (COCE3, COCE5, COCE6) o direito a benefício fiscal da Sudene de 1º de janeiro de 2026 a 31 de dezembro de 2035.\",\"paragrafos\":[\"A Companhia Energética do Ceará"
  },
  "ia_teste": "ok: ok",
  "ipe": {
@@ -90,33 +91,59 @@
   "novos": 0
  },
  "enet": {
-  "linhas": 1705,
-  "na_janela_e_categorias": 98,
+  "linhas": 1706,
+  "na_janela_e_categorias": 99,
   "sem_cnpj": 182,
-  "entrega_mais_recente": "20261223 23/12/2026 22:42",
+  "entrega_mais_recente": "20261224 24/12/2026 08:18",
   "tentativa": 1
  },
  "fontes": {
-  "enet": 98,
+  "enet": 99,
   "ipe": 0,
-  "apos_juntar": 98
+  "apos_juntar": 99
  },
  "itens": {
-  "novos": 0,
-  "enviados_agora": 0,
+  "novos": 1,
+  "enviados_agora": 1,
   "com_ia": 0,
   "ia_falhas": 0,
   "fora_do_filtro": 0,
-  "rotina_escondida": 0
+  "rotina_escondida": 0,
+  "materias": 0
  },
  "filtro": "sem filtro de lucro (todas as empresas)",
+ "materias_reprovadas": [
+  {
+   "prot": "1604606",
+   "empresa": "CIA ENERGETICA DO CEARA - COELCE",
+   "numeros_fora_do_documento": [
+    "3",
+    "5",
+    "6",
+    "12"
+   ]
+  }
+ ],
  "gasto_ia": {
   "mes": "2026-12",
-  "usd": 0.5105,
-  "chamadas": 532,
+  "usd": 0.5118,
+  "chamadas": 534,
   "teto_usd": 5
  },
  "recentes": [
+  {
+   "h": "08:18",
+   "emp": "CIA ENERGETICA DO CEARA - COELCE",
+   "cat": "Fato Relevante",
+   "tipo": "-",
+   "ass": "Reconhecimento do direito ao beneficio fiscal Sudene pela Receita Federal",
+   "d": "2026-12-24",
+   "st": "NOVO",
+   "c0": "01486-9",
+   "c5": "20261224 24/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
   {
    "h": "18:32",
    "emp": "VALE S.A.",
