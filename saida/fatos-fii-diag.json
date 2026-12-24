@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-24T12:01:08.311Z",
+ "gerado": "2026-12-24T15:01:06.070Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 123,
  "top": {
@@ -59,21 +59,32 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 293,
+  "linhas_vistas": 318,
   "categorias": {
-   "Relatórios": 95,
-   "Fato Relevante": 41,
-   "Assembleia": 39,
-   "Oferta Pública de Distribuição de Cotas": 29,
-   "Atos de Deliberação do Administrador": 19,
+   "Relatórios": 98,
+   "Fato Relevante": 53,
+   "Assembleia": 43,
+   "Oferta Pública de Distribuição de Cotas": 31,
+   "Atos de Deliberação do Administrador": 20,
    "Informes Periódicos": 18,
-   "Comunicado ao Mercado": 13,
-   "Regulamento": 12
+   "Regulamento": 14,
+   "Comunicado ao Mercado": 14
   },
-  "fatos_relevantes": 41,
-  "de_fiis_liquidos": 17
+  "fatos_relevantes": 53,
+  "de_fiis_liquidos": 18
  },
  "fatos_sem_ticker": [
+  "FUNDO DE INVESTIMENTO IMOBILIÁRIO VANCOUVER RESPONSABILIDADE LIMITADA",
+  "FUNDO DE INVESTIMENTO IMOBILIÁRIO TORONTO RESPONSABILIDADE LIMITADA",
+  "THEMISO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+  "PEDHRA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+  "OLSEN FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+  "MVM FUNDO DE INVESTIMENTO IMOBILIÁRIO",
+  "MINESOTTA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+  "FUNDO DE INVESTIMENTO IMOBILIÁRIO JAGUAR RESPONSABILIDADE LIMITADA",
+  "FUNDO DE INVESTIMENTO IMOBILIÁRIO ENSEADA RESPONSABILIDADE LIMITADA",
+  "CANITAR INVEST FUNDO DE INVESTIMENTO IMOBILIARIO",
+  "BUCAREST FUNDO DE INVESTIMENTO IMOBILIÁRIO",
   "FII GEN SHOP",
   "FII FLORIPA",
   "FII V PARQUE",
@@ -92,20 +103,16 @@
   "MATRIZ FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
   "FII HEDGELOG",
   "FII PATRI IV",
-  "VALE DO CERRADO FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
-  "FII HREALTY",
-  "FUNDO DE INVESTIMENTO IMOBILIÁRIO TG RENDA URBANA MASTER - RESPONSABILIDADE LIMITADA",
-  "FII JCDB 02",
-  "Sicoob Agências Fundo de Investimento Imobiliário"
+  "VALE DO CERRADO FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
  ],
- "analisados": 0,
+ "analisados": 1,
  "sem_texto": 0,
  "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
  "reprovadas": [],
- "materias_novas": 0,
+ "materias_novas": 1,
  "telegram": {
-  "enviados": 0,
+  "enviados": 1,
   "erros": []
  }
 }

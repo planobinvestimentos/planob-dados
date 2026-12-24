@@ -1,31 +1,30 @@
 {
- "gerado": "2026-12-24T12:00:53.630Z",
+ "gerado": "2026-12-24T15:01:00.489Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
   "modelo": "claude-haiku-5-5",
   "parada": "end_turn",
   "blocos": [
-   "thinking",
    "text"
   ],
   "usado": {
-   "input_tokens": 1364,
+   "input_tokens": 17,
    "cache_creation_input_tokens": 0,
    "cache_read_input_tokens": 0,
    "cache_creation": {
     "ephemeral_5m_input_tokens": 0,
     "ephemeral_1h_input_tokens": 0
    },
-   "output_tokens": 2202,
+   "output_tokens": 4,
    "output_tokens_details": {
-    "thinking_tokens": 1497
+    "thinking_tokens": 0
    },
    "service_tier": "standard",
    "inference_geo": "global",
    "speed": "standard"
   },
-  "texto": "{\"titulo\":\"Coelce informa reconhecimento de benefício fiscal da Sudene pela Receita Federal\",\"resumo\":\"A Receita Federal reconheceu à Coelce (COCE3, COCE5, COCE6) o direito a benefício fiscal da Sudene de 1º de janeiro de 2026 a 31 de dezembro de 2035.\",\"paragrafos\":[\"A Companhia Energética do Ceará"
+  "texto": "ok"
  },
  "ia_teste": "ok: ok",
  "ipe": {
@@ -91,46 +90,254 @@
   "novos": 0
  },
  "enet": {
-  "linhas": 1706,
-  "na_janela_e_categorias": 99,
-  "sem_cnpj": 182,
-  "entrega_mais_recente": "20261224 24/12/2026 08:18",
+  "linhas": 1723,
+  "na_janela_e_categorias": 100,
+  "sem_cnpj": 185,
+  "entrega_mais_recente": "20261224 24/12/2026 11:40",
   "tentativa": 1
  },
  "fontes": {
-  "enet": 99,
+  "enet": 100,
   "ipe": 0,
-  "apos_juntar": 99
+  "apos_juntar": 100
  },
  "itens": {
-  "novos": 1,
-  "enviados_agora": 1,
+  "novos": 0,
+  "enviados_agora": 0,
   "com_ia": 0,
   "ia_falhas": 0,
   "fora_do_filtro": 0,
-  "rotina_escondida": 0,
-  "materias": 0
+  "rotina_escondida": 0
  },
  "filtro": "sem filtro de lucro (todas as empresas)",
- "materias_reprovadas": [
-  {
-   "prot": "1604606",
-   "empresa": "CIA ENERGETICA DO CEARA - COELCE",
-   "numeros_fora_do_documento": [
-    "3",
-    "5",
-    "6",
-    "12"
-   ]
-  }
- ],
  "gasto_ia": {
   "mes": "2026-12",
   "usd": 0.5118,
-  "chamadas": 534,
+  "chamadas": 535,
   "teto_usd": 5
  },
  "recentes": [
+  {
+   "h": "11:40",
+   "emp": "VOKE S.A.",
+   "cat": "Fato Relevante",
+   "tipo": "-",
+   "ass": "Conclusão do alongamento de dívidas financeiras",
+   "d": "2026-12-24",
+   "st": "sem_ticker_para_o_cnpj",
+   "c0": "02732-4",
+   "c5": "20261224 24/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:53",
+   "emp": "ELETROPAULO METROP. ELET. SAO PAULO S.A.",
+   "cat": "Reunião da Administração",
+   "tipo": "Conselho de Administração",
+   "ass": "(i) Alteração na composição da Diretoria Executiva;; (ii) Contratos com valor superior a €",
+   "d": "2026-12-24",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "01417-6",
+   "c5": "20261217 17/12/2026 14:30",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:50",
+   "emp": "CABLE ONE INC",
+   "cat": "Aviso aos Acionistas",
+   "tipo": "Outros avisos",
+   "ass": "ENCERRAMENTO DO PROGRAMA DE BDR NÃO PATROCINADO",
+   "d": "2026-12-24",
+   "st": "sem_cnpj",
+   "c0": "05602-2",
+   "c5": "20261224 24/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:47",
+   "emp": "CIA ENERGETICA DO CEARA - COELCE",
+   "cat": "Reunião da Administração",
+   "tipo": "Conselho de Administração",
+   "ass": "(i) Eleição do Presidente do Conselho de Administração;; (ii) Contratos com valor superior",
+   "d": "2026-12-24",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "01486-9",
+   "c5": "20261216 16/12/2026 14:30",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:41",
+   "emp": "AMPLA ENERGIA E SERVICOS S.A.",
+   "cat": "Reunião da Administração",
+   "tipo": "Conselho de Administração",
+   "ass": "(i) Contratos com valor superior a € 12.000.000,00 decorrentes da licitação para aquisição",
+   "d": "2026-12-24",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "00305-0",
+   "c5": "20261215 15/12/2026 14:30",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:30",
+   "emp": "SEA LTD",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-24",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05729-0",
+   "c5": "20261224 24/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:30",
+   "emp": "JEFFERIES FINANCIAL GROUP INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-24",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05560-3",
+   "c5": "20261224 24/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:30",
+   "emp": "EBAY INC.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-24",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05054-7",
+   "c5": "20261224 24/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:30",
+   "emp": "SPACE EXPLORATION TECHNOLOGIES CORP",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-24",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05944-8",
+   "c5": "20261224 24/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:30",
+   "emp": "VARONIS SYSTEMS INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-24",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05889-0",
+   "c5": "20261224 24/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:30",
+   "emp": "MP MATERIALS CORP",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-24",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05853-0",
+   "c5": "20261224 24/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:28",
+   "emp": "MOURA DUBEUX ENGENHARIA S/A",
+   "cat": "Reunião da Administração",
+   "tipo": "Conselho de Administração",
+   "ass": "Eleição de Diretor(es)",
+   "d": "2026-12-24",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02106-7",
+   "c5": "20261215 15/12/2026 09:00",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:17",
+   "emp": "KLABIN S.A.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Emissão de Pré-Pagamento de Exportação",
+   "d": "2026-12-24",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "01265-3",
+   "c5": "20261224 24/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:15",
+   "emp": "BANCO VOTORANTIM S.A.",
+   "cat": "Reunião da Administração",
+   "tipo": "Conselho de Administração",
+   "ass": "Distribuição de Dividendos/Juros sobre Capital Próprio",
+   "d": "2026-12-24",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02812-6",
+   "c5": "20261224 24/12/2026 09:00",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:01",
+   "emp": "VARONIS SYSTEMS INC",
+   "cat": "Aviso aos Acionistas",
+   "tipo": "Outros avisos",
+   "ass": "FUSÃO E ENCERRAMENTO DO PROGRAMA DE BDR – TRATAMENTO DAS POSIÇÕES DE BDR",
+   "d": "2026-12-24",
+   "st": "sem_cnpj",
+   "c0": "05889-0",
+   "c5": "20261224 24/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "09:58",
+   "emp": "BCO PINE S.A.",
+   "cat": "Reunião da Administração",
+   "tipo": "Conselho de Administração",
+   "ass": "Operação IFC",
+   "d": "2026-12-24",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02056-7",
+   "c5": "20261215 15/12/2026 10:00",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "09:09",
+   "emp": "POSCO HOLDINGS INC.",
+   "cat": "Aviso aos Acionistas",
+   "tipo": "Outros avisos",
+   "ass": "Dividendo",
+   "d": "2026-12-24",
+   "st": "sem_cnpj",
+   "c0": "05695-2",
+   "c5": "20261224 24/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
   {
    "h": "08:18",
    "emp": "CIA ENERGETICA DO CEARA - COELCE",
@@ -138,7 +345,7 @@
    "tipo": "-",
    "ass": "Reconhecimento do direito ao beneficio fiscal Sudene pela Receita Federal",
    "d": "2026-12-24",
-   "st": "NOVO",
+   "st": "ja_enviado_antes",
    "c0": "01486-9",
    "c5": "20261224 24/12/2026",
    "c8": "1",
