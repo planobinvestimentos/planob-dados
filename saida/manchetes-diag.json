@@ -1,10 +1,11 @@
 {
- "gerado": "2026-12-23T09:50:17.245Z",
- "politica": {
-  "itens": 10
- },
+ "gerado": "2026-12-24T09:50:24.462Z",
  "economia": {
   "itens": 10
  },
- "enviadas": 7
+ "politica": {
+  "itens": 10
+ },
+ "enviadas": 7,
+ "erro": "fetch failed"
 }
