@@ -1,22 +1,12 @@
 {
- "gerado": "2026-12-24T23:00:26.987Z",
+ "gerado": "2026-12-24T23:30:24.937Z",
  "de": "2026-12-22",
  "ate": "2026-12-24",
  "fii": {
   "fonte": "B3 (fundos listados)",
   "fundos": 130,
-  "amostra": null,
-  "erro": "as primeiras consultas falharam (The operation was aborted due to timeout): endereço bloqueado ou mudou",
-  "ok": 0,
-  "falhas": 8,
-  "semRendimentos": 0,
-  "itens": 0,
-  "aviso_regra": "FIIs não divulgados nesta rodada (sem lista de liquidez ou falha na B3)"
- },
- "acoes": {
-  "emissoras": 278,
   "amostra": {
-   "emissora": "AGRO",
+   "fundo": "FII AZPL    ",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -29,14 +19,46 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRAGROACNOR7",
-    "paymentDate": "16/11/2026",
-    "rate": "0,30115808232",
-    "relatedTo": "Anual/2026",
-    "approvedOn": "21/10/2026",
-    "isinCode": "BRAGROACNOR7",
-    "label": "DIVIDENDO",
-    "lastDatePrior": "21/10/2026",
+    "assetIssued": "BRAZPLCTF000",
+    "paymentDate": "14/12/2026",
+    "rate": "0,07500000000",
+    "relatedTo": "NOVEMBRO/2026",
+    "approvedOn": "30/11/2026",
+    "isinCode": "BRAZPLCTF000",
+    "label": "RENDIMENTO",
+    "lastDatePrior": "30/11/2026",
+    "remarks": ""
+   }
+  },
+  "ok": 126,
+  "falhas": 4,
+  "semRendimentos": 7,
+  "itens": 0
+ },
+ "acoes": {
+  "emissoras": 278,
+  "amostra": {
+   "emissora": "ABCB",
+   "campos": [
+    "assetIssued",
+    "paymentDate",
+    "rate",
+    "relatedTo",
+    "approvedOn",
+    "isinCode",
+    "label",
+    "lastDatePrior",
+    "remarks"
+   ],
+   "primeiro": {
+    "assetIssued": "BRABCBACNPR4",
+    "paymentDate": "12/08/2026",
+    "rate": "1,16800000000",
+    "relatedTo": "1º Semestre/2026",
+    "approvedOn": "24/06/2026",
+    "isinCode": "BRABCBACNPR4",
+    "label": "JRS CAP PROPRIO",
+    "lastDatePrior": "29/06/2026",
     "remarks": ""
    }
   },
@@ -61,9 +83,9 @@
     "remarks": ""
    }
   },
-  "ok": 272,
-  "falhas": 6,
-  "semDividendos": 99,
+  "ok": 277,
+  "falhas": 1,
+  "semDividendos": 101,
   "itens": 1
  }
 }
