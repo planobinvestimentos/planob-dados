@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-24T18:00:26.928Z",
+ "gerado": "2026-12-24T18:27:18.127Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
@@ -107,13 +107,13 @@
   "com_ia": 0,
   "ia_falhas": 0,
   "fora_do_filtro": 0,
-  "rotina_escondida": 1
+  "rotina_escondida": 0
  },
  "filtro": "sem filtro de lucro (todas as empresas)",
  "gasto_ia": {
   "mes": "2026-12",
   "usd": 0.5128,
-  "chamadas": 537,
+  "chamadas": 538,
   "teto_usd": 5
  },
  "recentes": [
@@ -137,34 +137,8 @@
    "tipo": "-",
    "ass": "Reunúncia de Membro do Conselho de Administração",
    "d": "2026-12-24",
-   "st": "rotina_escondida",
+   "st": "ja_enviado_antes",
    "c0": "00759-5",
-   "c5": "20261224 24/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "12:31",
-   "emp": "GLOBAL X US PREFERRED ETF",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "Constituintes",
-   "d": "2026-12-24",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05081-6",
-   "c5": "20261224 24/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "12:31",
-   "emp": "ISHARES 0-5 YEAR TIPS BOND ETF",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "Constituintes",
-   "d": "2026-12-24",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05001-8",
    "c5": "20261224 24/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -210,13 +184,13 @@
   },
   {
    "h": "12:31",
-   "emp": "ISHARES 10 YEAR INVESTM GRADE CORPORATE BOND ETF",
+   "emp": "GLOBAL X US PREFERRED ETF",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
    "ass": "Constituintes",
    "d": "2026-12-24",
    "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05005-3",
+   "c0": "05081-6",
    "c5": "20261224 24/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -262,26 +236,13 @@
   },
   {
    "h": "12:31",
-   "emp": "21SHARES CARDANO ETP",
+   "emp": "ISHARES 0-5 YEAR TIPS BOND ETF",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "Official Notice",
+   "ass": "Constituintes",
    "d": "2026-12-24",
    "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05010-4",
-   "c5": "20261224 24/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "12:31",
-   "emp": "21SHARES SOLANA STAKING ETP",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "Official Notice",
-   "d": "2026-12-24",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05010-3",
+   "c0": "05001-8",
    "c5": "20261224 24/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -308,6 +269,19 @@
    "d": "2026-12-24",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05006-2",
+   "c5": "20261224 24/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:31",
+   "emp": "ISHARES 10 YEAR INVESTM GRADE CORPORATE BOND ETF",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Constituintes",
+   "d": "2026-12-24",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05005-3",
    "c5": "20261224 24/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -366,6 +340,32 @@
   },
   {
    "h": "12:31",
+   "emp": "21SHARES CARDANO ETP",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Official Notice",
+   "d": "2026-12-24",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05010-4",
+   "c5": "20261224 24/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:31",
+   "emp": "21SHARES SOLANA STAKING ETP",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Official Notice",
+   "d": "2026-12-24",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05010-3",
+   "c5": "20261224 24/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:31",
    "emp": "ISHARES MSCI PERU AND GLOBAL EXPOSURE ETF",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -405,19 +405,6 @@
   },
   {
    "h": "12:30",
-   "emp": "ISHARES US TREASURY BOND ETF",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "Constituintes",
-   "d": "2026-12-24",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05026-2",
-   "c5": "20261224 24/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "12:30",
    "emp": "ISHARES CHINA LARGE-CAP ETF",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -425,19 +412,6 @@
    "d": "2026-12-24",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "07960-0",
-   "c5": "20261224 24/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "12:30",
-   "emp": "ISHARES 1-3 YEAR TREASURY BOND ETF",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "Constituintes",
-   "d": "2026-12-24",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05030-1",
    "c5": "20261224 24/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -483,13 +457,13 @@
   },
   {
    "h": "12:30",
-   "emp": "PIMCO 0-5 YEAR HIGH YIELD CORP BOND EXCH-TF",
+   "emp": "ISHARES US TREASURY BOND ETF",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
    "ass": "Constituintes",
    "d": "2026-12-24",
    "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05034-7",
+   "c0": "05026-2",
    "c5": "20261224 24/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -535,6 +509,19 @@
   },
   {
    "h": "12:30",
+   "emp": "ISHARES 1-3 YEAR TREASURY BOND ETF",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Constituintes",
+   "d": "2026-12-24",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05030-1",
+   "c5": "20261224 24/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:30",
    "emp": "PIMCO 15 YEAR U.S. TIPS INDEX EXCHANGE-TF",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -568,6 +555,19 @@
    "d": "2026-12-24",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05034-8",
+   "c5": "20261224 24/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:30",
+   "emp": "PIMCO 0-5 YEAR HIGH YIELD CORP BOND EXCH-TF",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Constituintes",
+   "d": "2026-12-24",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05034-7",
    "c5": "20261224 24/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -652,32 +652,6 @@
   },
   {
    "h": "10:30",
-   "emp": "EBAY INC.",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "4",
-   "d": "2026-12-24",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05054-7",
-   "c5": "20261224 24/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "10:30",
-   "emp": "VARONIS SYSTEMS INC",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "4",
-   "d": "2026-12-24",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05889-0",
-   "c5": "20261224 24/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "10:30",
    "emp": "MP MATERIALS CORP",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -717,6 +691,19 @@
   },
   {
    "h": "10:30",
+   "emp": "EBAY INC.",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-24",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05054-7",
+   "c5": "20261224 24/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:30",
    "emp": "SPACE EXPLORATION TECHNOLOGIES CORP",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -724,6 +711,19 @@
    "d": "2026-12-24",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05944-8",
+   "c5": "20261224 24/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:30",
+   "emp": "VARONIS SYSTEMS INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-24",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05889-0",
    "c5": "20261224 24/12/2026",
    "c8": "1",
    "c9": "AP"
