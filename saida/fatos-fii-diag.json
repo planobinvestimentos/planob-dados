@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-24T18:27:22.665Z",
+ "gerado": "2026-12-24T20:29:32.727Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 123,
  "top": {
@@ -59,9 +59,9 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 320,
+  "linhas_vistas": 322,
   "categorias": {
-   "Relatórios": 100,
+   "Relatórios": 102,
    "Fato Relevante": 53,
    "Assembleia": 43,
    "Oferta Pública de Distribuição de Cotas": 31,

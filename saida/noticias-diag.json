@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-24T18:27:18.127Z",
+ "gerado": "2026-12-24T20:29:29.149Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
@@ -113,7 +113,7 @@
  "gasto_ia": {
   "mes": "2026-12",
   "usd": 0.5128,
-  "chamadas": 538,
+  "chamadas": 539,
   "teto_usd": 5
  },
  "recentes": [
@@ -139,19 +139,6 @@
    "d": "2026-12-24",
    "st": "ja_enviado_antes",
    "c0": "00759-5",
-   "c5": "20261224 24/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "12:31",
-   "emp": "ISHARES 0-3 MONTH TREASURY BOND ETF",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "Constituintes",
-   "d": "2026-12-24",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05082-1",
    "c5": "20261224 24/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -197,19 +184,6 @@
   },
   {
    "h": "12:31",
-   "emp": "ISHARES 25 YEAR TREASURY STRIPS BOND ETF",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "Constituintes",
-   "d": "2026-12-24",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05004-9",
-   "c5": "20261224 24/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "12:31",
    "emp": "ISHARES 10-20 YEAR TREASURY BOND ETF",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -243,6 +217,19 @@
    "d": "2026-12-24",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05001-8",
+   "c5": "20261224 24/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:31",
+   "emp": "ISHARES 0-3 MONTH TREASURY BOND ETF",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Constituintes",
+   "d": "2026-12-24",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05082-1",
    "c5": "20261224 24/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -288,27 +275,14 @@
   },
   {
    "h": "12:31",
-   "emp": "ISHARES MSCI SOUTH KOREA ETF",
+   "emp": "ISHARES 25 YEAR TREASURY STRIPS BOND ETF",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "Tracking Error",
+   "ass": "Constituintes",
    "d": "2026-12-24",
    "st": "categoria_ou_assunto_nao_passou",
-   "c0": "07934-0",
+   "c0": "05004-9",
    "c5": "20261224 24/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "12:31",
-   "emp": "MOURA DUBEUX ENGENHARIA S/A",
-   "cat": "Relatório de Sustentabilidade",
-   "tipo": "-",
-   "ass": "",
-   "d": "2026-12-24",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "02106-7",
-   "c5": "20251231 31/12/2025",
    "c8": "1",
    "c9": "AP"
   },
@@ -366,6 +340,32 @@
   },
   {
    "h": "12:31",
+   "emp": "ISHARES MSCI SOUTH KOREA ETF",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Tracking Error",
+   "d": "2026-12-24",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "07934-0",
+   "c5": "20261224 24/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:31",
+   "emp": "MOURA DUBEUX ENGENHARIA S/A",
+   "cat": "Relatório de Sustentabilidade",
+   "tipo": "-",
+   "ass": "",
+   "d": "2026-12-24",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "02106-7",
+   "c5": "20251231 31/12/2025",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:31",
    "emp": "ISHARES MSCI PERU AND GLOBAL EXPOSURE ETF",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -399,32 +399,6 @@
    "d": "2026-12-24",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "07936-7",
-   "c5": "20261224 24/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "12:30",
-   "emp": "ISHARES CHINA LARGE-CAP ETF",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "Constituintes",
-   "d": "2026-12-24",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "07960-0",
-   "c5": "20261224 24/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "12:30",
-   "emp": "ISHARES 0-1 YEAR TREASURY BOND ETF",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "Constituintes",
-   "d": "2026-12-24",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05029-7",
    "c5": "20261224 24/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -470,13 +444,13 @@
   },
   {
    "h": "12:30",
-   "emp": "PIMCO INVESTMENT GRADE CORP BOND EXCH-TF",
+   "emp": "ISHARES CHINA LARGE-CAP ETF",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
    "ass": "Constituintes",
    "d": "2026-12-24",
    "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05034-6",
+   "c0": "07960-0",
    "c5": "20261224 24/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -522,13 +496,13 @@
   },
   {
    "h": "12:30",
-   "emp": "PIMCO 15 YEAR U.S. TIPS INDEX EXCHANGE-TF",
+   "emp": "ISHARES 0-1 YEAR TREASURY BOND ETF",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
    "ass": "Constituintes",
    "d": "2026-12-24",
    "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05034-5",
+   "c0": "05029-7",
    "c5": "20261224 24/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -568,6 +542,32 @@
    "d": "2026-12-24",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05034-7",
+   "c5": "20261224 24/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:30",
+   "emp": "PIMCO INVESTMENT GRADE CORP BOND EXCH-TF",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Constituintes",
+   "d": "2026-12-24",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05034-6",
+   "c5": "20261224 24/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "12:30",
+   "emp": "PIMCO 15 YEAR U.S. TIPS INDEX EXCHANGE-TF",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "Constituintes",
+   "d": "2026-12-24",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05034-5",
    "c5": "20261224 24/12/2026",
    "c8": "1",
    "c9": "AP"
@@ -652,19 +652,6 @@
   },
   {
    "h": "10:30",
-   "emp": "MP MATERIALS CORP",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "4",
-   "d": "2026-12-24",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "05853-0",
-   "c5": "20261224 24/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "10:30",
    "emp": "SEA LTD",
    "cat": "Comunicado ao Mercado",
    "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
@@ -724,6 +711,19 @@
    "d": "2026-12-24",
    "st": "categoria_ou_assunto_nao_passou",
    "c0": "05889-0",
+   "c5": "20261224 24/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "10:30",
+   "emp": "MP MATERIALS CORP",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-24",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05853-0",
    "c5": "20261224 24/12/2026",
    "c8": "1",
    "c9": "AP"
