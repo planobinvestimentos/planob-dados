@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-25T02:53:54.517Z",
+ "gerado": "2026-12-25T03:42:43.047Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 123,
  "top": {
@@ -59,19 +59,19 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 322,
+  "linhas_vistas": 219,
   "categorias": {
-   "Relatórios": 102,
-   "Fato Relevante": 53,
-   "Assembleia": 43,
-   "Oferta Pública de Distribuição de Cotas": 31,
-   "Atos de Deliberação do Administrador": 20,
-   "Informes Periódicos": 18,
-   "Regulamento": 14,
-   "Comunicado ao Mercado": 14
+   "Relatórios": 72,
+   "Fato Relevante": 39,
+   "Assembleia": 32,
+   "Oferta Pública de Distribuição de Cotas": 22,
+   "Atos de Deliberação do Administrador": 17,
+   "Regulamento": 11,
+   "Informes Periódicos": 9,
+   "Comunicado ao Mercado": 7
   },
-  "fatos_relevantes": 53,
-  "de_fiis_liquidos": 18
+  "fatos_relevantes": 39,
+  "de_fiis_liquidos": 10
  },
  "fatos_sem_ticker": [
   "FUNDO DE INVESTIMENTO IMOBILIÁRIO VANCOUVER RESPONSABILIDADE LIMITADA",
@@ -102,8 +102,7 @@
   "FII BANRISUL",
   "MATRIZ FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
   "FII HEDGELOG",
-  "FII PATRI IV",
-  "VALE DO CERRADO FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
+  "FII PATRI IV"
  ],
  "analisados": 0,
  "sem_texto": 0,
