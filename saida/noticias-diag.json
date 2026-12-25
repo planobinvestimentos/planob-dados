@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-25T15:01:12.023Z",
+ "gerado": "2026-12-25T18:00:39.110Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
@@ -113,7 +113,7 @@
  "gasto_ia": {
   "mes": "2026-12",
   "usd": 0.5129,
-  "chamadas": 546,
+  "chamadas": 547,
   "teto_usd": 5
  },
  "recentes": [
