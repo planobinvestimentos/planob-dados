@@ -1,17 +1,17 @@
 {
- "gerado": "2026-12-25T00:15:22.103Z",
- "hora": 21,
+ "gerado": "2026-12-25T12:00:23.261Z",
+ "hora": 9,
  "fnet": {
-  "linhas": 670,
-  "avisos": 79,
-  "relatorios": 166
+  "linhas": 554,
+  "avisos": 58,
+  "relatorios": 154
  },
  "avisos_novos": [],
- "avisos_sem_ticker": [
-  "LABINAFII #1419965",
-  "FUNDO DE INVESTIMENTO IMOBILIÁRIO RIZA MALLS MASTER RESPONSABILIDADE  LIMITADA #1419620"
- ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 0,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
