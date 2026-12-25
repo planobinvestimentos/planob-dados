@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-25T03:42:25.991Z",
+ "gerado": "2026-12-25T12:00:30.707Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
@@ -91,15 +91,15 @@
  },
  "enet": {
   "linhas": 1760,
-  "na_janela_e_categorias": 101,
+  "na_janela_e_categorias": 100,
   "sem_cnpj": 185,
   "entrega_mais_recente": "20261224 24/12/2026 19:12",
   "tentativa": 1
  },
  "fontes": {
-  "enet": 101,
+  "enet": 100,
   "ipe": 0,
-  "apos_juntar": 101
+  "apos_juntar": 100
  },
  "itens": {
   "novos": 0,
@@ -112,8 +112,8 @@
  "filtro": "sem filtro de lucro (todas as empresas)",
  "gasto_ia": {
   "mes": "2026-12",
-  "usd": 0.5128,
-  "chamadas": 544,
+  "usd": 0.5129,
+  "chamadas": 545,
   "teto_usd": 5
  },
  "recentes": [
