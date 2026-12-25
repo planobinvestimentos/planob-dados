@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-25T00:00:22.324Z",
+ "gerado": "2026-12-25T00:30:21.551Z",
  "de": "2026-12-22",
  "ate": "2026-12-24",
  "fii": {
@@ -30,9 +30,9 @@
     "remarks": ""
    }
   },
-  "ok": 120,
-  "falhas": 10,
-  "semRendimentos": 6,
+  "ok": 129,
+  "falhas": 1,
+  "semRendimentos": 7,
   "itens": 0
  },
  "acoes": {
