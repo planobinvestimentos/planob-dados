@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-26T08:57:23.452Z",
+ "gerado": "2026-12-26T23:00:38.030Z",
  "de": "2026-12-24",
  "ate": "2026-12-26",
  "fii": {
   "fonte": "B3 (fundos listados)",
   "fundos": 130,
   "amostra": {
-   "fundo": "FII AFHI CRI",
+   "fundo": "FII AZPL    ",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -19,19 +19,19 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRAFHICTF005",
-    "paymentDate": "21/12/2026",
-    "rate": "0,97000000000",
-    "relatedTo": "Novembro-2026/2026",
-    "approvedOn": "14/12/2026",
-    "isinCode": "BRAFHICTF005",
+    "assetIssued": "BRAZPLCTF000",
+    "paymentDate": "14/12/2026",
+    "rate": "0,07500000000",
+    "relatedTo": "NOVEMBRO/2026",
+    "approvedOn": "30/11/2026",
+    "isinCode": "BRAZPLCTF000",
     "label": "RENDIMENTO",
-    "lastDatePrior": "14/12/2026",
+    "lastDatePrior": "30/11/2026",
     "remarks": ""
    }
   },
-  "ok": 130,
-  "falhas": 0,
+  "ok": 126,
+  "falhas": 4,
   "semRendimentos": 7,
   "itens": 0
  },
