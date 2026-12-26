@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-26T23:00:38.030Z",
+ "gerado": "2026-12-26T23:30:22.934Z",
  "de": "2026-12-24",
  "ate": "2026-12-26",
  "fii": {
   "fonte": "B3 (fundos listados)",
   "fundos": 130,
   "amostra": {
-   "fundo": "FII AZPL    ",
+   "fundo": "FII ADSH    ",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -19,26 +19,26 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRAZPLCTF000",
-    "paymentDate": "14/12/2026",
-    "rate": "0,07500000000",
+    "assetIssued": "BRADSHCTF009",
+    "paymentDate": "21/12/2026",
+    "rate": "0,03000000000",
     "relatedTo": "NOVEMBRO/2026",
-    "approvedOn": "30/11/2026",
-    "isinCode": "BRAZPLCTF000",
+    "approvedOn": "14/12/2026",
+    "isinCode": "BRADSHCTF009",
     "label": "RENDIMENTO",
-    "lastDatePrior": "30/11/2026",
+    "lastDatePrior": "14/12/2026",
     "remarks": ""
    }
   },
-  "ok": 126,
-  "falhas": 4,
+  "ok": 128,
+  "falhas": 2,
   "semRendimentos": 7,
   "itens": 0
  },
  "acoes": {
   "emissoras": 278,
   "amostra": {
-   "emissora": "AFLT",
+   "emissora": "ABEV",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -51,14 +51,14 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRAFLTACNOR1",
-    "paymentDate": "22/12/2026",
-    "rate": "0,15851704140",
-    "relatedTo": "Complementar/2026",
-    "approvedOn": "21/07/2026",
-    "isinCode": "BRAFLTACNOR1",
+    "assetIssued": "BRABEVACNOR1",
+    "paymentDate": "30/12/2026",
+    "rate": "0,18810000000",
+    "relatedTo": "Anual/2026",
+    "approvedOn": "10/12/2026",
+    "isinCode": "BRABEVACNOR1",
     "label": "DIVIDENDO",
-    "lastDatePrior": "24/07/2026",
+    "lastDatePrior": "17/12/2026",
     "remarks": ""
    }
   },
