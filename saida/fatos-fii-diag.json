@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-26T02:45:47.761Z",
+ "gerado": "2026-12-26T03:39:59.987Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 123,
  "top": {
@@ -59,19 +59,19 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 219,
+  "linhas_vistas": 130,
   "categorias": {
-   "Relatórios": 72,
-   "Fato Relevante": 39,
-   "Assembleia": 32,
-   "Oferta Pública de Distribuição de Cotas": 22,
-   "Atos de Deliberação do Administrador": 17,
-   "Regulamento": 11,
+   "Relatórios": 38,
+   "Fato Relevante": 29,
+   "Atos de Deliberação do Administrador": 12,
+   "Oferta Pública de Distribuição de Cotas": 12,
+   "Assembleia": 12,
    "Informes Periódicos": 9,
-   "Comunicado ao Mercado": 7
+   "Regulamento": 7,
+   "Comunicado ao Mercado": 5
   },
-  "fatos_relevantes": 39,
-  "de_fiis_liquidos": 10
+  "fatos_relevantes": 29,
+  "de_fiis_liquidos": 5
  },
  "fatos_sem_ticker": [
   "FUNDO DE INVESTIMENTO IMOBILIÁRIO VANCOUVER RESPONSABILIDADE LIMITADA",
@@ -97,12 +97,7 @@
   "GREY EAGLE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
   "BLACK BRIDGE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
   "AZURITA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-  "TRANCOSO - FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII - RESPONSABILIDADE LIMITADA",
-  "FII AVM",
-  "FII BANRISUL",
-  "MATRIZ FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
-  "FII HEDGELOG",
-  "FII PATRI IV"
+  "TRANCOSO - FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII - RESPONSABILIDADE LIMITADA"
  ],
  "analisados": 0,
  "sem_texto": 0,
