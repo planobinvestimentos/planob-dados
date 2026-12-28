@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-28T12:01:13.064Z",
+ "gerado": "2026-12-28T15:01:35.511Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 123,
  "top": {
@@ -59,16 +59,27 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 0,
-  "categorias": {},
-  "fatos_relevantes": 0,
-  "de_fiis_liquidos": 0
+  "linhas_vistas": 6,
+  "categorias": {
+   "Assembleia": 5,
+   "Fato Relevante": 1
+  },
+  "fatos_relevantes": 1,
+  "de_fiis_liquidos": 1
  },
- "analisados": 0,
+ "analisados": 1,
  "sem_texto": 0,
  "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
- "reprovadas": [],
+ "reprovadas": [
+  {
+   "id": 1421114,
+   "fundo": "AIEC11",
+   "numeros_fora_do_documento": [
+    "11"
+   ]
+  }
+ ],
  "materias_novas": 0,
  "telegram": {
   "enviados": 0,
