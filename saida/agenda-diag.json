@@ -1,12 +1,40 @@
 {
- "gerado": "2026-12-25T17:21:07.206Z",
- "modo": "hoje",
- "hoje": "2026-12-25",
- "ibge": "falhou: HTTP 403",
- "global_recebidos": 51,
- "global": "ok (0 de alto impacto)",
- "regras": "ok (0)",
+ "gerado": "2026-12-28T10:00:21.838Z",
+ "modo": "semana",
+ "hoje": "2026-12-28",
+ "global_recebidos": 37,
+ "global": "ok (1 de alto impacto)",
+ "ibge_recebidos": 1,
+ "ibge_chaves": [
+  "id",
+  "titulo",
+  "descricao",
+  "data_divulgacao",
+  "tipo_id",
+  "tipo",
+  "produto_id",
+  "nome_produto",
+  "alias_produto",
+  "descricao_produto",
+  "ano_referencia_inicio",
+  "mes_referencia_inicio",
+  "ano_referencia_fim",
+  "mes_referencia_fim",
+  "link"
+ ],
+ "ibge_amostra": [
+  "{\"id\":4345,\"titulo\":\"Pesquisa Nacional por Amostra de Domicílios Contínua Mensal\",\"descricao\":\"\",\"data_divulgacao\":\"29/12/2026 12:00:00\",\"tipo_id\":1,\"tipo\":\"Divulgação de Indicadores\",\"produto_id\":9171,\"nome_produto\":\"Divulgação mensal#pnadc1\",\"alias_produto\":\"pesquisa-nacional-por-amostra-de-domicilios-continua-mensal\",\"descricao_produto\":\"<p align=\\\"justify\\\">Destina-se a produzir informações co"
+ ],
+ "ibge_datas": [
+  "29/12/2026 12:00:00"
+ ],
+ "ibge": "ok (0 de interesse)",
+ "regras": "ok (1)",
+ "regras_aviso": "as datas oficiais do arquivo valem só até 2026-12-31: atualizar agenda-regras.json",
  "manual": "ok (0)",
- "eventos": 0,
- "por_fonte": {}
+ "eventos": 2,
+ "por_fonte": {
+  "regra": 1,
+  "global": 1
+ }
 }
