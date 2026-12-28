@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-21T18:39:21.024Z",
+ "gerado": "2026-12-28T19:46:53.365Z",
  "anos": {
   "2025": {
    "linhas_geral": 13692,
@@ -152,10 +152,10 @@
    ]
   }
  },
- "isins_no_cadastro": 673,
+ "isins_no_cadastro": 677,
  "fundos_no_informe": 1594,
- "tickers_ligados": 366,
- "sem_isin_no_cadastro": 1214,
+ "tickers_ligados": 368,
+ "sem_isin_no_cadastro": 1212,
  "sem_valor_patrimonial": 5,
  "exemplo": [
   [
@@ -206,16 +206,16 @@
    }
   ]
  ],
- "liquidos": 123,
- "liquidos_com_vp": 116,
+ "liquidos": 124,
+ "liquidos_com_vp": 117,
  "liquidos_sem_vp": [
-  "TVRI11",
   "PSEC11",
-  "RZLC11",
   "PMLL11",
   "BTCI11",
   "PCIP11",
-  "FATN11"
+  "FATN11",
+  "RZLC11",
+  "TVRI11"
  ],
  "resultado": "ok"
 }
