@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-28T23:00:28.354Z",
+ "gerado": "2026-12-28T23:30:21.540Z",
  "de": "2026-12-26",
  "ate": "2026-12-28",
  "fii": {
   "fonte": "B3 (fundos listados)",
   "fundos": 131,
   "amostra": {
-   "fundo": "FII AJ MALLS",
+   "fundo": "FII AFHI CRI",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -19,73 +19,29 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRAJFICTF001",
+    "assetIssued": "BRAFHICTF005",
     "paymentDate": "21/12/2026",
-    "rate": "0,05700000000",
-    "relatedTo": "11/2026/2026",
+    "rate": "0,97000000000",
+    "relatedTo": "Novembro-2026/2026",
     "approvedOn": "14/12/2026",
-    "isinCode": "BRAJFICTF001",
+    "isinCode": "BRAFHICTF005",
     "label": "RENDIMENTO",
     "lastDatePrior": "14/12/2026",
     "remarks": ""
    }
   },
-  "ok": 119,
-  "falhas": 12,
-  "semRendimentos": 6,
+  "ok": 130,
+  "falhas": 1,
+  "semRendimentos": 7,
   "itens": 0
  },
  "acoes": {
   "emissoras": 278,
-  "amostra": {
-   "emissora": "ABCB",
-   "campos": [
-    "assetIssued",
-    "paymentDate",
-    "rate",
-    "relatedTo",
-    "approvedOn",
-    "isinCode",
-    "label",
-    "lastDatePrior",
-    "remarks"
-   ],
-   "primeiro": {
-    "assetIssued": "BRABCBACNPR4",
-    "paymentDate": "12/08/2026",
-    "rate": "1,16800000000",
-    "relatedTo": "1º Semestre/2026",
-    "approvedOn": "24/06/2026",
-    "isinCode": "BRABCBACNPR4",
-    "label": "JRS CAP PROPRIO",
-    "lastDatePrior": "29/06/2026",
-    "remarks": ""
-   }
-  },
-  "amostraBonificacao": {
-   "emissora": "AGRO",
-   "campos": [
-    "assetIssued",
-    "factor",
-    "approvedOn",
-    "isinCode",
-    "label",
-    "lastDatePrior",
-    "remarks"
-   ],
-   "primeiro": {
-    "assetIssued": "BRAGROACNOR7",
-    "factor": "9.900,00000000000",
-    "approvedOn": "31/10/2007",
-    "isinCode": "BRAGROACNOR7",
-    "label": "DESDOBRAMENTO",
-    "lastDatePrior": "31/10/2007",
-    "remarks": ""
-   }
-  },
-  "ok": 266,
-  "falhas": 12,
-  "semDividendos": 94,
+  "amostra": null,
+  "erro": "as primeiras consultas falharam (The operation was aborted due to timeout): endereço bloqueado ou mudou",
+  "ok": 0,
+  "falhas": 8,
+  "semDividendos": 0,
   "itens": 0
  }
 }
