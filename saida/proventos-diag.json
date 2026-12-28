@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-28T07:55:07.429Z",
+ "gerado": "2026-12-28T08:34:09.000Z",
  "de": "2026-12-26",
  "ate": "2026-12-28",
  "fii": {
@@ -38,7 +38,7 @@
  "acoes": {
   "emissoras": 278,
   "amostra": {
-   "emissora": "AFLT",
+   "emissora": "ABCB",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -51,14 +51,14 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRAFLTACNOR1",
-    "paymentDate": "31/12/2027",
-    "rate": "0,15016319330",
-    "relatedTo": "2º Semestre/2026",
-    "approvedOn": "18/12/2026",
-    "isinCode": "BRAFLTACNOR1",
+    "assetIssued": "BRABCBACNPR4",
+    "paymentDate": "12/08/2026",
+    "rate": "1,16800000000",
+    "relatedTo": "1º Semestre/2026",
+    "approvedOn": "24/06/2026",
+    "isinCode": "BRABCBACNPR4",
     "label": "JRS CAP PROPRIO",
-    "lastDatePrior": "23/12/2026",
+    "lastDatePrior": "29/06/2026",
     "remarks": ""
    }
   },
