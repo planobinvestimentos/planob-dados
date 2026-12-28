@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-28T22:30:20.077Z",
+ "gerado": "2026-12-28T22:45:19.956Z",
  "hora": 19,
  "fnet": {
-  "linhas": 400,
+  "linhas": 404,
   "avisos": 19,
-  "relatorios": 129
+  "relatorios": 130
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
@@ -12,6 +12,10 @@
   "FII EVEN II #1421254"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 0,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
