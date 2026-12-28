@@ -1,11 +1,83 @@
 {
- "gerado": "2026-12-25T19:58:16.141Z",
- "hoje": "2026-12-25",
- "hora": "16:58",
+ "gerado": "2026-12-28T14:30:38.202Z",
+ "hoje": "2026-12-28",
+ "hora": "11:30",
  "modo": "lote",
  "pregao": {
-  "comparaveis": 78,
-  "iguais": 75
+  "comparaveis": 77,
+  "iguais": 4
  },
- "resultado": "provável feriado ou sem pregão hoje (cotações iguais ao fechamento de ontem); nada enviado"
+ "setores": {
+  "achados": {
+   "ICON": {
+    "v": -1.2203954245438005,
+    "s": "BMFBOVESPA:ICON",
+    "origem": "simbolo"
+   },
+   "IEEX": {
+    "v": -1.2260812944179866,
+    "s": "BMFBOVESPA:IEEX",
+    "origem": "simbolo"
+   },
+   "INDX": {
+    "v": -0.5535687471053788,
+    "s": "BMFBOVESPA:INDX",
+    "origem": "simbolo"
+   },
+   "IMOB": {
+    "v": -1.0569119789137673,
+    "s": "BMFBOVESPA:IMOB",
+    "origem": "simbolo"
+   },
+   "IFNC": {
+    "v": -0.66232873342827,
+    "s": "BMFBOVESPA:IFNC",
+    "origem": "simbolo"
+   },
+   "IMAT": {
+    "v": -0.4703062406423571,
+    "s": "BMFBOVESPA:IMAT",
+    "origem": "simbolo"
+   }
+  },
+  "faltando": []
+ },
+ "commodities": {
+  "cnbc": "ok: 8 itens",
+  "yahoo": "0 ok",
+  "stooq": "0 ok",
+  "minerio": "sina",
+  "CCM": "CCMF27",
+  "BGI": "BGIZ26",
+  "itens_ok": [
+   "wti:cnbc",
+   "brent:cnbc",
+   "gas:cnbc",
+   "ouro:cnbc",
+   "prata:cnbc",
+   "minerio:sina",
+   "cobre:cnbc",
+   "milho:b3 CCMF27",
+   "boi:b3 BGIZ26",
+   "soja:cnbc",
+   "trigo:cnbc"
+  ],
+  "itens_faltando": []
+ },
+ "dolar": {
+  "cnbc": "ok: 24 itens",
+  "yahoo": "0 ok",
+  "stooq": "0 ok",
+  "moedas_ok": 23,
+  "moedas_faltando": [],
+  "dxy": "cnbc"
+ },
+ "itens": [
+  "setores",
+  "cripto",
+  "commodities",
+  "dolar"
+ ],
+ "falhas": [],
+ "resultado": "painel das 11h30 enviado (setores, cripto, commodities, dolar)"
 }
