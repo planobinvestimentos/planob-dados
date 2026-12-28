@@ -1,16 +1,16 @@
 {
- "gerado": "2026-12-28T15:00:22.226Z",
- "hora": 12,
+ "gerado": "2026-12-28T16:00:35.232Z",
+ "hora": 13,
  "fnet": {
-  "linhas": 321,
+  "linhas": 328,
   "avisos": 17,
-  "relatorios": 100
+  "relatorios": 101
  },
  "avisos_novos": [],
- "acoes_nesta_rodada": true,
+ "acoes_nesta_rodada": false,
  "varredura": {
   "fii": 0,
-  "acoes": 0
+  "acoes": "não consultadas"
  },
  "novos": [],
  "pdfs": 0
