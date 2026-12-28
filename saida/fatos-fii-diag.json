@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-28T18:00:41.144Z",
+ "gerado": "2026-12-28T22:09:19.450Z",
  "valor_min": 3000000,
- "fundos_liquidos_com_nome": 123,
+ "fundos_liquidos_com_nome": 124,
  "top": {
   "criterio": "patrimonio_liquido",
   "tamanho": 50,
@@ -59,22 +59,31 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 19,
+  "linhas_vistas": 85,
   "categorias": {
-   "Assembleia": 8,
-   "Informes Periódicos": 4,
-   "Relatórios": 3,
-   "Aviso aos Cotistas": 1,
-   "Comunicado ao Mercado": 1,
-   "Outras Demonstrações Financeiras ": 1,
-   "Fato Relevante": 1
+   "Relatórios": 31,
+   "Assembleia": 18,
+   "Oferta Pública de Distribuição de Cotas": 9,
+   "Informes Periódicos": 8,
+   "Fato Relevante": 8,
+   "Comunicado ao Mercado": 5,
+   "Atos de Deliberação do Administrador": 2,
+   "Regulamento": 1
   },
-  "fatos_relevantes": 1,
-  "de_fiis_liquidos": 1
+  "fatos_relevantes": 8,
+  "de_fiis_liquidos": 2
  },
- "analisados": 0,
+ "fatos_sem_ticker": [
+  "FII STAY",
+  "JS MASTER IMOBILIÁRIO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+  "FII APXR",
+  "FII APXU",
+  "FII P VARGAS",
+  "TRANCOSO - FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII - RESPONSABILIDADE LIMITADA"
+ ],
+ "analisados": 1,
  "sem_texto": 0,
- "fora_do_escopo": 0,
+ "fora_do_escopo": 1,
  "abaixo_do_minimo": 0,
  "reprovadas": [],
  "materias_novas": 0,
