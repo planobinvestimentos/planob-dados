@@ -1,12 +1,14 @@
 {
- "gerado": "2026-12-29T19:31:59.963Z",
+ "gerado": "2026-12-29T19:45:31.889Z",
  "hora": 16,
  "fnet": {
   "linhas": 439,
   "avisos": 21,
   "relatorios": 136
  },
- "avisos_novos": [],
+ "avisos_novos": [
+  "GSFI11:1422738"
+ ],
  "avisos_sem_ticker": [
   "FII GAZIT #1422669",
   "FII OCTO #1422415",
@@ -14,6 +16,9 @@
   "FII EVEN II #1421254"
  ],
  "acoes_nesta_rodada": false,
+ "lido_do_aviso": [
+  "GSFI11"
+ ],
  "novos": [],
  "pdfs": 0
 }
