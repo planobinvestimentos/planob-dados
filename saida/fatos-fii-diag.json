@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-29T05:08:15.579Z",
+ "gerado": "2026-12-29T12:01:22.245Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 124,
  "top": {
@@ -59,21 +59,22 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 104,
+  "linhas_vistas": 105,
   "categorias": {
    "Relatórios": 33,
    "Assembleia": 20,
    "Informes Periódicos": 15,
    "Oferta Pública de Distribuição de Cotas": 12,
-   "Fato Relevante": 10,
+   "Fato Relevante": 11,
    "Comunicado ao Mercado": 8,
    "Atos de Deliberação do Administrador": 2,
    "Regulamento": 1
   },
-  "fatos_relevantes": 10,
+  "fatos_relevantes": 11,
   "de_fiis_liquidos": 3
  },
  "fatos_sem_ticker": [
+  "FII BB CORP",
   "FII VEREDA",
   "FII STAY",
   "JS MASTER IMOBILIÁRIO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
