@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-28T10:00:21.838Z",
- "modo": "semana",
- "hoje": "2026-12-28",
- "global_recebidos": 37,
- "global": "ok (1 de alto impacto)",
+ "gerado": "2026-12-29T09:30:20.664Z",
+ "modo": "hoje",
+ "hoje": "2026-12-29",
+ "global_recebidos": 38,
+ "global": "ok (0 de alto impacto)",
  "ibge_recebidos": 1,
  "ibge_chaves": [
   "id",
@@ -29,12 +29,8 @@
   "29/12/2026 12:00:00"
  ],
  "ibge": "ok (0 de interesse)",
- "regras": "ok (1)",
- "regras_aviso": "as datas oficiais do arquivo valem só até 2026-12-31: atualizar agenda-regras.json",
+ "regras": "ok (0)",
  "manual": "ok (0)",
- "eventos": 2,
- "por_fonte": {
-  "regra": 1,
-  "global": 1
- }
+ "eventos": 0,
+ "por_fonte": {}
 }
