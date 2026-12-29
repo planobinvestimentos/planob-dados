@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-29T00:06:42.737Z",
+ "gerado": "2026-12-29T01:25:31.102Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 124,
  "top": {
@@ -59,12 +59,12 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 99,
+  "linhas_vistas": 103,
   "categorias": {
    "Relatórios": 33,
    "Assembleia": 20,
+   "Informes Periódicos": 15,
    "Oferta Pública de Distribuição de Cotas": 12,
-   "Informes Periódicos": 11,
    "Fato Relevante": 10,
    "Comunicado ao Mercado": 7,
    "Atos de Deliberação do Administrador": 2,
@@ -82,14 +82,14 @@
   "FII P VARGAS",
   "TRANCOSO - FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII - RESPONSABILIDADE LIMITADA"
  ],
- "analisados": 1,
+ "analisados": 0,
  "sem_texto": 0,
  "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
  "reprovadas": [],
- "materias_novas": 1,
+ "materias_novas": 0,
  "telegram": {
-  "enviados": 1,
+  "enviados": 0,
   "erros": []
  }
 }
