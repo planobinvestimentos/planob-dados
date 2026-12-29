@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-29T14:45:20.330Z",
- "hora": 11,
+ "gerado": "2026-12-29T15:00:24.669Z",
+ "hora": 12,
  "fnet": {
-  "linhas": 417,
+  "linhas": 418,
   "avisos": 19,
   "relatorios": 132
  },
@@ -11,7 +11,11 @@
   "FII GRUB #1421660",
   "FII EVEN II #1421254"
  ],
- "acoes_nesta_rodada": false,
+ "acoes_nesta_rodada": true,
+ "varredura": {
+  "fii": 0,
+  "acoes": 0
+ },
  "novos": [],
  "pdfs": 0
 }
