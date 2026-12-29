@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-28T12:40:25.529Z",
+ "gerado": "2026-12-29T12:10:20.306Z",
  "modo": "futuros",
+ "b3_win": "erro: sem cotação para WING27",
+ "b3_wdo": "erro: sem cotação para WDOF27",
  "brasil": [
-  "win",
-  "wdo",
   "ibov"
  ]
 }
