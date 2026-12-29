@@ -1,18 +1,25 @@
 {
- "gerado": "2026-12-29T18:30:20.118Z",
+ "gerado": "2026-12-29T18:45:19.375Z",
  "hora": 15,
  "fnet": {
-  "linhas": 431,
-  "avisos": 20,
+  "linhas": 432,
+  "avisos": 21,
   "relatorios": 135
  },
- "avisos_novos": [],
+ "avisos_novos": [
+  "GSFI11:1422581"
+ ],
  "avisos_sem_ticker": [
   "FII OCTO #1422415",
   "FII GRUB #1421660",
   "FII EVEN II #1421254"
  ],
  "acoes_nesta_rodada": false,
- "novos": [],
- "pdfs": 0
+ "lido_do_aviso": [
+  "GSFI11"
+ ],
+ "novos": [
+  "GSFI11 Rendimento"
+ ],
+ "pdfs": 1
 }
