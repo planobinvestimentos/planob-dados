@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-28T22:09:19.450Z",
+ "gerado": "2026-12-29T00:06:42.737Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 124,
  "top": {
@@ -59,21 +59,22 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 85,
+  "linhas_vistas": 99,
   "categorias": {
-   "Relatórios": 31,
-   "Assembleia": 18,
-   "Oferta Pública de Distribuição de Cotas": 9,
-   "Informes Periódicos": 8,
-   "Fato Relevante": 8,
-   "Comunicado ao Mercado": 5,
+   "Relatórios": 33,
+   "Assembleia": 20,
+   "Oferta Pública de Distribuição de Cotas": 12,
+   "Informes Periódicos": 11,
+   "Fato Relevante": 10,
+   "Comunicado ao Mercado": 7,
    "Atos de Deliberação do Administrador": 2,
    "Regulamento": 1
   },
-  "fatos_relevantes": 8,
-  "de_fiis_liquidos": 2
+  "fatos_relevantes": 10,
+  "de_fiis_liquidos": 3
  },
  "fatos_sem_ticker": [
+  "FII VEREDA",
   "FII STAY",
   "JS MASTER IMOBILIÁRIO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
   "FII APXR",
@@ -83,12 +84,12 @@
  ],
  "analisados": 1,
  "sem_texto": 0,
- "fora_do_escopo": 1,
+ "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
  "reprovadas": [],
- "materias_novas": 0,
+ "materias_novas": 1,
  "telegram": {
-  "enviados": 0,
+  "enviados": 1,
   "erros": []
  }
 }
