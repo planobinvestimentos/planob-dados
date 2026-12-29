@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-29T12:01:22.245Z",
+ "gerado": "2026-12-29T15:00:49.734Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 124,
  "top": {
@@ -59,21 +59,22 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 105,
+  "linhas_vistas": 117,
   "categorias": {
-   "Relatórios": 33,
-   "Assembleia": 20,
-   "Informes Periódicos": 15,
-   "Oferta Pública de Distribuição de Cotas": 12,
-   "Fato Relevante": 11,
-   "Comunicado ao Mercado": 8,
-   "Atos de Deliberação do Administrador": 2,
-   "Regulamento": 1
+   "Relatórios": 34,
+   "Assembleia": 21,
+   "Informes Periódicos": 17,
+   "Oferta Pública de Distribuição de Cotas": 14,
+   "Fato Relevante": 12,
+   "Comunicado ao Mercado": 9,
+   "Atos de Deliberação do Administrador": 3,
+   "Laudo de Avaliação (Conclusão de Negócio)": 3
   },
-  "fatos_relevantes": 11,
+  "fatos_relevantes": 12,
   "de_fiis_liquidos": 3
  },
  "fatos_sem_ticker": [
+  "Sicoob Agências Fundo de Investimento Imobiliário",
   "FII BB CORP",
   "FII VEREDA",
   "FII STAY",
