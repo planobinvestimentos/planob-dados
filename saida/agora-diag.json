@@ -1,23 +1,20 @@
 {
- "gerado": "2026-12-29T20:00:23.214Z",
+ "gerado": "2026-12-29T20:15:20.536Z",
  "hora": 17,
  "fnet": {
-  "linhas": 441,
-  "avisos": 21,
+  "linhas": 443,
+  "avisos": 22,
   "relatorios": 136
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "J SAFRA RENDA LOGÍSTICA - FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1422771",
   "FII GAZIT #1422669",
   "FII OCTO #1422415",
   "FII GRUB #1421660",
   "FII EVEN II #1421254"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 0,
-  "acoes": "não consultadas"
- },
  "novos": [],
  "pdfs": 0
 }
