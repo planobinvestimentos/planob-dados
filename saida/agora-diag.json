@@ -1,13 +1,15 @@
 {
- "gerado": "2026-12-29T23:00:21.675Z",
+ "gerado": "2026-12-29T23:15:29.411Z",
  "hora": 20,
  "fnet": {
-  "linhas": 510,
-  "avisos": 23,
+  "linhas": 512,
+  "avisos": 24,
   "relatorios": 145
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "HEDGE OPPORTUNITIES FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA #1423242",
+  "JHSF CAPITAL DESENVOLVIMENTO IMOBILIÁRIO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1423238",
   "FII SPG2 #1422873",
   "J SAFRA RENDA LOGÍSTICA - FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1422771",
   "FII GAZIT #1422669",
@@ -15,11 +17,7 @@
   "FII GRUB #1421660",
   "FII EVEN II #1421254"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 0,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "novos": [],
  "pdfs": 0
 }
