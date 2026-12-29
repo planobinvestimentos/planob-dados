@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-28T13:00:30.160Z",
+ "gerado": "2026-12-29T20:37:46.521Z",
  "baixados": 2,
  "falhas": {
   "2026-12-25": "HTTP 500",
@@ -7,6 +7,6 @@
  },
  "lidos": 1,
  "trecho": "",
- "dias_calculados": 66,
- "ultimo": "2026-12-23"
+ "dias_calculados": 67,
+ "ultimo": "2026-12-24"
 }
