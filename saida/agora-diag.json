@@ -1,13 +1,14 @@
 {
- "gerado": "2026-12-29T20:30:33.642Z",
+ "gerado": "2026-12-29T20:45:16.666Z",
  "hora": 17,
  "fnet": {
-  "linhas": 445,
-  "avisos": 22,
+  "linhas": 453,
+  "avisos": 23,
   "relatorios": 136
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FII SPG2 #1422873",
   "J SAFRA RENDA LOGÍSTICA - FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1422771",
   "FII GAZIT #1422669",
   "FII OCTO #1422415",
