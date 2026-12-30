@@ -1,14 +1,16 @@
 {
- "gerado": "2026-12-30T14:00:21.025Z",
+ "gerado": "2026-12-30T14:15:19.920Z",
  "hora": 11,
  "fnet": {
-  "linhas": 447,
-  "avisos": 26,
+  "linhas": 449,
+  "avisos": 28,
   "relatorios": 115
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
-  "FII RECD #1423396",
+  "FII BANRISUL #1423594",
+  "FII RECD #1423592",
+  "FII RECD #1423589",
   "FII HAZ #1423393",
   "FII LSOI #1423378",
   "GRAVSHOP FII #1423372",
@@ -27,10 +29,6 @@
   "FII OCTO #1422415"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 0,
-  "acoes": "não consultadas"
- },
  "novos": [],
  "pdfs": 0
 }
