@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-30T23:00:23.111Z",
+ "gerado": "2026-12-30T23:15:15.829Z",
  "hora": 20,
  "fnet": {
-  "linhas": 847,
+  "linhas": 848,
   "avisos": 320,
   "relatorios": 129
  },
@@ -43,11 +43,7 @@
   "FII YEES #1424885",
   "FII P VARGAS #1424878"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 0,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "pendentes": [
   "KNRI11",
   "OUJP11",
