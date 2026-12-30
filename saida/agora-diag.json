@@ -1,13 +1,15 @@
 {
- "gerado": "2026-12-30T12:30:20.453Z",
+ "gerado": "2026-12-30T12:45:21.200Z",
  "hora": 9,
  "fnet": {
-  "linhas": 435,
-  "avisos": 24,
+  "linhas": 443,
+  "avisos": 26,
   "relatorios": 115
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FII RECD #1423396",
+  "FII HAZ #1423393",
   "FII LSOI #1423378",
   "GRAVSHOP FII #1423372",
   "OLSEN FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1423338",
