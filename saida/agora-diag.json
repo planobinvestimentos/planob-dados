@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-30T17:00:25.921Z",
+ "gerado": "2026-12-30T17:15:20.390Z",
  "hora": 14,
  "fnet": {
   "linhas": 471,
@@ -37,10 +37,6 @@
   "BLACK BRIDGE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1423333"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 0,
-  "acoes": "não consultadas"
- },
  "pendentes": [
   "TVRI11"
  ],
