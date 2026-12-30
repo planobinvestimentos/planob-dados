@@ -1,12 +1,13 @@
 {
- "gerado": "2026-12-30T16:30:21.039Z",
+ "gerado": "2026-12-30T16:45:19.713Z",
  "hora": 13,
  "fnet": {
-  "linhas": 469,
-  "avisos": 46,
+  "linhas": 471,
+  "avisos": 47,
   "relatorios": 117
  },
  "avisos_novos": [
+  "GTWR11:1423962",
   "TVRI11:1423889"
  ],
  "avisos_sem_ticker": [
@@ -37,9 +38,14 @@
   "BLACK BRIDGE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1423333"
  ],
  "acoes_nesta_rodada": false,
+ "lido_do_aviso": [
+  "GTWR11"
+ ],
  "pendentes": [
   "TVRI11"
  ],
- "novos": [],
+ "novos": [
+  "GTWR11 Rendimento"
+ ],
  "pdfs": 0
 }
