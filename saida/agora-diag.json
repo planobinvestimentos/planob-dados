@@ -1,20 +1,22 @@
 {
- "gerado": "2026-12-30T20:30:32.845Z",
+ "gerado": "2026-12-30T20:45:20.357Z",
  "hora": 17,
  "fnet": {
-  "linhas": 655,
-  "avisos": 192,
+  "linhas": 661,
+  "avisos": 197,
   "relatorios": 117
  },
  "avisos_novos": [
-  "VRTM11:1424582",
-  "VRTA11:1424568",
-  "SAPI11:1424420",
+  "TGAR11:1424615",
   "VPPR11:1424371",
   "HGRU11:1424358",
   "HGRE11:1424356"
  ],
  "avisos_sem_ticker": [
+  "FRAM CAPITAL TESSEN FUNDO DE INVESTIMENTO IMOBILIÁRIO #1424638",
+  "FRAM CAPITAL PENHA FUNDO DE INVESTIMENTO IMOBILIÁRIO #1424634",
+  "MAR PRAIA BRAVA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1424632",
+  "FII HLMB #1424609",
   "FII RB CAP I #1424588",
   "FII FTRR #1424584",
   "FII RBRES IV #1424581",
@@ -35,17 +37,11 @@
   "FII NOVOHORI #1424395",
   "FII NEWRU #1424394",
   "JS CRÉDITO ESTRUTURADO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1424390",
-  "FII SPA #1424389",
-  "FII LSII #1424387",
-  "FII LRED #1424385",
-  "FII PATL VBI #1424382",
-  "FII SJ AU #1424377"
+  "FII SPA #1424389"
  ],
  "acoes_nesta_rodada": false,
  "lido_do_aviso": [
-  "VRTM11",
-  "VRTA11",
-  "SAPI11"
+  "TGAR11"
  ],
  "pendentes": [
   "VPPR11",
@@ -53,9 +49,7 @@
   "HGRE11"
  ],
  "novos": [
-  "VRTM11 Rendimento",
-  "VRTA11 Rendimento",
-  "SAPI11 Rendimento"
+  "TGAR11 Rendimento"
  ],
- "pdfs": 1
+ "pdfs": 0
 }
