@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-30T15:00:22.952Z",
+ "gerado": "2026-12-30T15:15:21.085Z",
  "hora": 12,
  "fnet": {
   "linhas": 462,
@@ -34,11 +34,7 @@
   "JHSF CAPITAL DESENVOLVIMENTO IMOBILIÁRIO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1423238",
   "FII SPG2 #1422873"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 0,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "novos": [],
  "pdfs": 0
 }
