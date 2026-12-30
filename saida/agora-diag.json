@@ -1,13 +1,25 @@
 {
- "gerado": "2026-12-30T14:30:21.643Z",
+ "gerado": "2026-12-30T14:45:21.118Z",
  "hora": 11,
  "fnet": {
-  "linhas": 450,
-  "avisos": 29,
+  "linhas": 461,
+  "avisos": 40,
   "relatorios": 115
  },
- "avisos_novos": [],
+ "avisos_novos": [
+  "HSAF11:1423651",
+  "KIVO11:1423646",
+  "HSLG11:1423645",
+  "BCRI11:1423643"
+ ],
  "avisos_sem_ticker": [
+  "FII CIXM #1423654",
+  "FII REME #1423652",
+  "FII POLO SHO #1423650",
+  "FII RRES #1423649",
+  "FII PNRC #1423648",
+  "FII PERFORMA #1423647",
+  "FII BRIO CRE #1423644",
   "FII ZAVIT C #1423618",
   "FII BANRISUL #1423594",
   "FII RECD #1423592",
@@ -25,11 +37,20 @@
   "HEDGE OPPORTUNITIES FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA #1423242",
   "JHSF CAPITAL DESENVOLVIMENTO IMOBILIÁRIO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1423238",
   "FII SPG2 #1422873",
-  "J SAFRA RENDA LOGÍSTICA - FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1422771",
-  "FII GAZIT #1422669",
-  "FII OCTO #1422415"
+  "J SAFRA RENDA LOGÍSTICA - FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1422771"
  ],
  "acoes_nesta_rodada": false,
- "novos": [],
- "pdfs": 0
+ "lido_do_aviso": [
+  "HSAF11",
+  "KIVO11",
+  "HSLG11",
+  "BCRI11"
+ ],
+ "novos": [
+  "HSAF11 Rendimento",
+  "KIVO11 Rendimento",
+  "HSLG11 Rendimento",
+  "BCRI11 Rendimento"
+ ],
+ "pdfs": 1
 }
