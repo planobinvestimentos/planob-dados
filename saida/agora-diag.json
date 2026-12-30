@@ -1,16 +1,16 @@
 {
- "gerado": "2026-12-30T16:00:25.517Z",
+ "gerado": "2026-12-30T16:15:18.113Z",
  "hora": 13,
  "fnet": {
-  "linhas": 467,
+  "linhas": 468,
   "avisos": 45,
-  "relatorios": 116
+  "relatorios": 117
  },
  "avisos_novos": [
   "TVRI11:1423889"
  ],
  "avisos_sem_ticker": [
-  "FII CX CEDAE #1423877",
+  "FII CX CEDAE #1423895",
   "FII JT PREV #1423812",
   "FII FLNR #1423734",
   "LABINAFII #1423672",
@@ -37,10 +37,6 @@
   "GREY EAGLE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1423332"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 0,
-  "acoes": "não consultadas"
- },
  "pendentes": [
   "TVRI11"
  ],
