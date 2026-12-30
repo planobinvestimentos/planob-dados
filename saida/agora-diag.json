@@ -1,16 +1,16 @@
 {
- "gerado": "2026-12-30T17:45:27.090Z",
- "hora": 14,
+ "gerado": "2026-12-30T18:00:21.909Z",
+ "hora": 15,
  "fnet": {
-  "linhas": 480,
-  "avisos": 49,
+  "linhas": 481,
+  "avisos": 50,
   "relatorios": 117
  },
  "avisos_novos": [
-  "BCIA11:1424005",
   "TVRI11:1423889"
  ],
  "avisos_sem_ticker": [
+  "FII RTEL #1424031",
   "FII BR MALLS #1423996",
   "FII MERITO I #1423924",
   "FII CX CEDAE #1423895",
@@ -34,18 +34,16 @@
   "OLSEN FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1423338",
   "FUNDO DE INVESTIMENTO IMOBILIÁRIO TORONTO RESPONSABILIDADE LIMITADA #1423337",
   "FUNDO DE INVESTIMENTO IMOBILIÁRIO VANCOUVER RESPONSABILIDADE LIMITADA #1423336",
-  "FUNDO DE INVESTIMENTO IMOBILIÁRIO ENSEADA RESPONSABILIDADE LIMITADA #1423335",
-  "MINESOTTA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1423334"
+  "FUNDO DE INVESTIMENTO IMOBILIÁRIO ENSEADA RESPONSABILIDADE LIMITADA #1423335"
  ],
  "acoes_nesta_rodada": false,
- "lido_do_aviso": [
-  "BCIA11"
- ],
+ "varredura": {
+  "fii": 0,
+  "acoes": "não consultadas"
+ },
  "pendentes": [
   "TVRI11"
  ],
- "novos": [
-  "BCIA11 Rendimento"
- ],
+ "novos": [],
  "pdfs": 0
 }
