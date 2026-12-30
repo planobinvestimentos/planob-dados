@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-30T18:00:59.020Z",
+ "gerado": "2026-12-30T19:11:25.440Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 124,
  "top": {
@@ -59,21 +59,22 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 285,
+  "linhas_vistas": 333,
   "categorias": {
+   "Aviso aos Cotistas - Estruturado": 49,
    "Relatórios": 49,
-   "Comunicado ao Mercado": 38,
-   "Assembleia": 38,
-   "Aviso aos Cotistas - Estruturado": 35,
+   "Comunicado ao Mercado": 40,
+   "Assembleia": 39,
    "Informes Periódicos": 32,
+   "Fato Relevante": 30,
    "Oferta Pública de Distribuição de Cotas": 29,
-   "Fato Relevante": 29,
-   "Aviso aos Cotistas": 13
+   "Aviso aos Cotistas": 28
   },
-  "fatos_relevantes": 29,
+  "fatos_relevantes": 30,
   "de_fiis_liquidos": 9
  },
  "fatos_sem_ticker": [
+  "PRAZO EDUCACIONAL - FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII - RESPONSABILIDADE LIMITADA",
   "MAUÁ CAPITAL PROPRIEDADES LOGÍSTICAS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
   "FII CANUMA",
   "FII W PLAZA",
