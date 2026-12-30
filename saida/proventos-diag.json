@@ -1,25 +1,91 @@
 {
- "gerado": "2026-12-30T23:00:23.889Z",
+ "gerado": "2026-12-30T23:30:27.124Z",
  "de": "2026-12-28",
  "ate": "2026-12-30",
  "fii": {
   "fonte": "B3 (fundos listados)",
   "fundos": 131,
-  "amostra": null,
-  "erro": "as primeiras consultas falharam (The operation was aborted due to timeout): endereço bloqueado ou mudou",
-  "ok": 0,
-  "falhas": 8,
-  "semRendimentos": 0,
-  "itens": 0,
-  "aviso_regra": "FIIs não divulgados nesta rodada (sem lista de liquidez ou falha na B3)"
+  "amostra": {
+   "fundo": "FII BBIG    ",
+   "campos": [
+    "assetIssued",
+    "paymentDate",
+    "rate",
+    "relatedTo",
+    "approvedOn",
+    "isinCode",
+    "label",
+    "lastDatePrior",
+    "remarks"
+   ],
+   "primeiro": {
+    "assetIssued": "BRBBIGCTF004",
+    "paymentDate": "15/12/2026",
+    "rate": "0,04000000000",
+    "relatedTo": "NOV/2026/2026",
+    "approvedOn": "30/11/2026",
+    "isinCode": "BRBBIGCTF004",
+    "label": "RENDIMENTO",
+    "lastDatePrior": "30/11/2026",
+    "remarks": ""
+   }
+  },
+  "ok": 126,
+  "falhas": 5,
+  "semRendimentos": 6,
+  "itens": 0
  },
  "acoes": {
   "emissoras": 277,
-  "amostra": null,
-  "erro": "as primeiras consultas falharam (The operation was aborted due to timeout): endereço bloqueado ou mudou",
-  "ok": 0,
-  "falhas": 8,
-  "semDividendos": 0,
+  "amostra": {
+   "emissora": "ABCB",
+   "campos": [
+    "assetIssued",
+    "paymentDate",
+    "rate",
+    "relatedTo",
+    "approvedOn",
+    "isinCode",
+    "label",
+    "lastDatePrior",
+    "remarks"
+   ],
+   "primeiro": {
+    "assetIssued": "BRABCBACNPR4",
+    "paymentDate": "16/02/2027",
+    "rate": "1,16900000000",
+    "relatedTo": "2º Semestre/2026",
+    "approvedOn": "22/12/2026",
+    "isinCode": "BRABCBACNPR4",
+    "label": "JRS CAP PROPRIO",
+    "lastDatePrior": "29/12/2026",
+    "remarks": ""
+   }
+  },
+  "amostraBonificacao": {
+   "emissora": "AGRO",
+   "campos": [
+    "assetIssued",
+    "factor",
+    "approvedOn",
+    "isinCode",
+    "label",
+    "lastDatePrior",
+    "remarks"
+   ],
+   "primeiro": {
+    "assetIssued": "BRAGROACNOR7",
+    "factor": "9.900,00000000000",
+    "approvedOn": "31/10/2007",
+    "isinCode": "BRAGROACNOR7",
+    "label": "DESDOBRAMENTO",
+    "lastDatePrior": "31/10/2007",
+    "remarks": ""
+   }
+  },
+  "ok": 263,
+  "falhas": 14,
+  "semDividendos": 92,
   "itens": 0
  }
 }
