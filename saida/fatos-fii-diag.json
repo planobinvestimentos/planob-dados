@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-30T03:15:05.197Z",
+ "gerado": "2026-12-30T03:58:02.309Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 124,
  "top": {
@@ -93,19 +93,11 @@
   "FII P VARGAS",
   "TRANCOSO - FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII - RESPONSABILIDADE LIMITADA"
  ],
- "analisados": 1,
+ "analisados": 0,
  "sem_texto": 0,
  "fora_do_escopo": 0,
  "abaixo_do_minimo": 0,
- "reprovadas": [
-  {
-   "id": 1423302,
-   "fundo": "HGLG11",
-   "numeros_fora_do_documento": [
-    "11"
-   ]
-  }
- ],
+ "reprovadas": [],
  "materias_novas": 0,
  "telegram": {
   "enviados": 0,
