@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-30T12:45:21.200Z",
- "hora": 9,
+ "gerado": "2026-12-30T13:00:35.814Z",
+ "hora": 10,
  "fnet": {
   "linhas": 443,
   "avisos": 26,
@@ -27,6 +27,10 @@
   "FII OCTO #1422415"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 0,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
