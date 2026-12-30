@@ -1,15 +1,16 @@
 {
- "gerado": "2026-12-30T18:30:24.018Z",
+ "gerado": "2026-12-30T18:45:20.467Z",
  "hora": 15,
  "fnet": {
-  "linhas": 502,
-  "avisos": 62,
+  "linhas": 511,
+  "avisos": 63,
   "relatorios": 117
  },
  "avisos_novos": [
   "TVRI11:1423889"
  ],
  "avisos_sem_ticker": [
+  "FII BGRB #1424120",
   "TRIPLO A RESIDENCIAL FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA #1424101",
   "XP OFFICE PRIME FUNDO DE INVESTIMENTO IMOBILIÁRIO #1424091",
   "XP LOGÍSTICO PRIME YIELD II FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII RESPONSABILIDADE LIMITADA #1424088",
@@ -33,8 +34,7 @@
   "FII REME #1423652",
   "FII POLO SHO #1423650",
   "FII RRES #1423649",
-  "FII PNRC #1423648",
-  "FII PERFORMA #1423647"
+  "FII PNRC #1423648"
  ],
  "acoes_nesta_rodada": false,
  "pendentes": [
