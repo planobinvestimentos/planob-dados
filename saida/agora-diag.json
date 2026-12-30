@@ -1,15 +1,28 @@
 {
- "gerado": "2026-12-30T18:45:20.467Z",
+ "gerado": "2026-12-30T18:57:41.291Z",
  "hora": 15,
  "fnet": {
-  "linhas": 511,
-  "avisos": 63,
+  "linhas": 526,
+  "avisos": 76,
   "relatorios": 117
  },
  "avisos_novos": [
+  "XPLG11:1424132",
+  "XPSF11:1424129",
+  "WHGR11:1424128",
+  "TRXF11:1424124",
+  "TRXB11:1424123",
+  "PMIS11:1424121",
   "TVRI11:1423889"
  ],
  "avisos_sem_ticker": [
+  "FII RBRESID2 #1424143",
+  "FII BB CORP #1424135",
+  "FII TISHMAN #1424131",
+  "FII WHG F SP #1424127",
+  "FII XLPR RI #1424126",
+  "FII TRXY #1424125",
+  "FII RBCRI IV #1424122",
   "FII BGRB #1424120",
   "TRIPLO A RESIDENCIAL FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA #1424101",
   "XP OFFICE PRIME FUNDO DE INVESTIMENTO IMOBILIÁRIO #1424091",
@@ -27,19 +40,31 @@
   "FII BR MALLS #1423996",
   "FII MERITO I #1423924",
   "FII CX CEDAE #1423895",
-  "FII JT PREV #1423812",
-  "FII FLNR #1423734",
-  "LABINAFII #1423672",
-  "FII CIXM #1423654",
-  "FII REME #1423652",
-  "FII POLO SHO #1423650",
-  "FII RRES #1423649",
-  "FII PNRC #1423648"
+  "FII JT PREV #1423812"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 0,
+  "acoes": "não consultadas"
+ },
+ "lido_do_aviso": [
+  "XPLG11",
+  "XPSF11",
+  "WHGR11",
+  "TRXF11",
+  "TRXB11",
+  "PMIS11"
+ ],
  "pendentes": [
   "TVRI11"
  ],
- "novos": [],
+ "novos": [
+  "XPLG11 Rendimento",
+  "XPSF11 Rendimento",
+  "WHGR11 Rendimento",
+  "TRXF11 Rendimento",
+  "TRXB11 Rendimento",
+  "PMIS11 Rendimento"
+ ],
  "pdfs": 0
 }
