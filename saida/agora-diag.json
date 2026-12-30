@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-30T21:30:20.343Z",
+ "gerado": "2026-12-30T21:45:20.685Z",
  "hora": 18,
  "fnet": {
-  "linhas": 814,
-  "avisos": 316,
-  "relatorios": 122
+  "linhas": 827,
+  "avisos": 317,
+  "relatorios": 128
  },
  "avisos_novos": [
-  "BBFO11:1424914",
+  "KNRI11:1424960",
   "OUJP11:1424899",
   "KNRI11:1424888",
   "KNUQ11:1424868",
@@ -43,12 +43,9 @@
   "FII ITAU TEM #1424871",
   "FII KPMR #1424870"
  ],
- "b3_fii_erro": "as primeiras consultas falharam (The operation was aborted due to timeout): endereço bloqueado ou mudou",
  "acoes_nesta_rodada": false,
- "lido_do_aviso": [
-  "BBFO11"
- ],
  "pendentes": [
+  "KNRI11",
   "OUJP11",
   "KNRI11",
   "KNUQ11",
@@ -57,8 +54,6 @@
   "HGRU11",
   "HGRE11"
  ],
- "novos": [
-  "BBFO11 Rendimento"
- ],
- "pdfs": 2
+ "novos": [],
+ "pdfs": 0
 }
