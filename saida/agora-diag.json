@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-30T22:00:20.710Z",
+ "gerado": "2026-12-30T22:15:20.514Z",
  "hora": 19,
  "fnet": {
-  "linhas": 830,
-  "avisos": 317,
+  "linhas": 836,
+  "avisos": 320,
   "relatorios": 129
  },
  "avisos_novos": [
@@ -17,6 +17,9 @@
   "HGRE11:1424356"
  ],
  "avisos_sem_ticker": [
+  "JPP FII - FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII - RESP LIMITADA #1425171",
+  "FII STAY #1425169",
+  "FII ALMIRANT #1425167",
   "FII KII REAL #1424942",
   "FII KBPR #1424940",
   "FII PATA #1424931",
@@ -38,16 +41,9 @@
   "FII KRES #1424892",
   "FII VGRD #1424889",
   "FII YEES #1424885",
-  "FII P VARGAS #1424878",
-  "FII ABC IMOB #1424876",
-  "FII ITAU TEM #1424871",
-  "FII KPMR #1424870"
+  "FII P VARGAS #1424878"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 0,
-  "acoes": "não consultadas"
- },
  "pendentes": [
   "KNRI11",
   "OUJP11",
