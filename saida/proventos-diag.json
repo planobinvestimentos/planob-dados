@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-30T02:30:25.500Z",
- "de": "2026-12-27",
- "ate": "2026-12-29",
+ "gerado": "2026-12-30T03:06:11.290Z",
+ "de": "2026-12-28",
+ "ate": "2026-12-30",
  "fii": {
   "fonte": "B3 (fundos listados)",
   "fundos": 131,
@@ -38,7 +38,7 @@
  "acoes": {
   "emissoras": 277,
   "amostra": {
-   "emissora": "AGRO",
+   "emissora": "AFLT",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -51,14 +51,14 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRAGROACNOR7",
-    "paymentDate": "16/11/2026",
-    "rate": "0,30115808232",
-    "relatedTo": "Anual/2026",
-    "approvedOn": "21/10/2026",
-    "isinCode": "BRAGROACNOR7",
-    "label": "DIVIDENDO",
-    "lastDatePrior": "21/10/2026",
+    "assetIssued": "BRAFLTACNOR1",
+    "paymentDate": "31/12/2027",
+    "rate": "0,15016319330",
+    "relatedTo": "2º Semestre/2026",
+    "approvedOn": "18/12/2026",
+    "isinCode": "BRAFLTACNOR1",
+    "label": "JRS CAP PROPRIO",
+    "lastDatePrior": "23/12/2026",
     "remarks": ""
    }
   },
