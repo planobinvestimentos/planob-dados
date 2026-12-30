@@ -1,13 +1,14 @@
 {
- "gerado": "2026-12-30T14:15:19.920Z",
+ "gerado": "2026-12-30T14:30:21.643Z",
  "hora": 11,
  "fnet": {
-  "linhas": 449,
-  "avisos": 28,
+  "linhas": 450,
+  "avisos": 29,
   "relatorios": 115
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FII ZAVIT C #1423618",
   "FII BANRISUL #1423594",
   "FII RECD #1423592",
   "FII RECD #1423589",
