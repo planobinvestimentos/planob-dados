@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-30T17:30:20.601Z",
+ "gerado": "2026-12-30T17:45:27.090Z",
  "hora": 14,
  "fnet": {
-  "linhas": 476,
-  "avisos": 48,
+  "linhas": 480,
+  "avisos": 49,
   "relatorios": 117
  },
  "avisos_novos": [
-  "HSLG11:1423986",
+  "BCIA11:1424005",
   "TVRI11:1423889"
  ],
  "avisos_sem_ticker": [
@@ -39,13 +39,13 @@
  ],
  "acoes_nesta_rodada": false,
  "lido_do_aviso": [
-  "HSLG11"
+  "BCIA11"
  ],
  "pendentes": [
   "TVRI11"
  ],
  "novos": [
-  "HSLG11 Rendimento (corrigido)"
+  "BCIA11 Rendimento"
  ],
  "pdfs": 0
 }
