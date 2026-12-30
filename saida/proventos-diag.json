@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-30T08:15:46.831Z",
+ "gerado": "2026-12-30T08:48:59.301Z",
  "de": "2026-12-28",
  "ate": "2026-12-30",
  "fii": {
   "fonte": "B3 (fundos listados)",
   "fundos": 131,
   "amostra": {
-   "fundo": "FII AJ MALLS",
+   "fundo": "FII ADSH    ",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -19,12 +19,12 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRAJFICTF001",
+    "assetIssued": "BRADSHCTF009",
     "paymentDate": "21/12/2026",
-    "rate": "0,05700000000",
-    "relatedTo": "11/2026/2026",
+    "rate": "0,03000000000",
+    "relatedTo": "NOVEMBRO/2026",
     "approvedOn": "14/12/2026",
-    "isinCode": "BRAJFICTF001",
+    "isinCode": "BRADSHCTF009",
     "label": "RENDIMENTO",
     "lastDatePrior": "14/12/2026",
     "remarks": ""
@@ -38,7 +38,7 @@
  "acoes": {
   "emissoras": 277,
   "amostra": {
-   "emissora": "AFLT",
+   "emissora": "ABEV",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -51,14 +51,14 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRAFLTACNOR1",
-    "paymentDate": "31/12/2027",
-    "rate": "0,15016319330",
-    "relatedTo": "2º Semestre/2026",
-    "approvedOn": "18/12/2026",
-    "isinCode": "BRAFLTACNOR1",
-    "label": "JRS CAP PROPRIO",
-    "lastDatePrior": "23/12/2026",
+    "assetIssued": "BRABEVACNOR1",
+    "paymentDate": "30/12/2026",
+    "rate": "0,18810000000",
+    "relatedTo": "Anual/2026",
+    "approvedOn": "10/12/2026",
+    "isinCode": "BRABEVACNOR1",
+    "label": "DIVIDENDO",
+    "lastDatePrior": "17/12/2026",
     "remarks": ""
    }
   },
