@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-30T08:48:59.301Z",
+ "gerado": "2026-12-30T09:46:22.163Z",
  "de": "2026-12-28",
  "ate": "2026-12-30",
  "fii": {
@@ -38,7 +38,7 @@
  "acoes": {
   "emissoras": 277,
   "amostra": {
-   "emissora": "ABEV",
+   "emissora": "AGRO",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -51,14 +51,14 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRABEVACNOR1",
-    "paymentDate": "30/12/2026",
-    "rate": "0,18810000000",
+    "assetIssued": "BRAGROACNOR7",
+    "paymentDate": "16/11/2026",
+    "rate": "0,30115808232",
     "relatedTo": "Anual/2026",
-    "approvedOn": "10/12/2026",
-    "isinCode": "BRABEVACNOR1",
+    "approvedOn": "21/10/2026",
+    "isinCode": "BRAGROACNOR7",
     "label": "DIVIDENDO",
-    "lastDatePrior": "17/12/2026",
+    "lastDatePrior": "21/10/2026",
     "remarks": ""
    }
   },
@@ -83,9 +83,9 @@
     "remarks": ""
    }
   },
-  "ok": 277,
-  "falhas": 0,
-  "semDividendos": 97,
+  "ok": 276,
+  "falhas": 1,
+  "semDividendos": 96,
   "itens": 0
  }
 }
