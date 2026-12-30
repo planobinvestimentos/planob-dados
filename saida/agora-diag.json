@@ -1,13 +1,26 @@
 {
- "gerado": "2026-12-30T19:45:20.328Z",
- "hora": 16,
+ "gerado": "2026-12-30T20:00:20.756Z",
+ "hora": 17,
  "fnet": {
-  "linhas": 558,
-  "avisos": 103,
+  "linhas": 572,
+  "avisos": 115,
   "relatorios": 117
  },
- "avisos_novos": [],
+ "avisos_novos": [
+  "MXRF11:1424284"
+ ],
  "avisos_sem_ticker": [
+  "FII CAIXA AG #1424313",
+  "FII ANCAR IC #1424302",
+  "FII OURINVES #1424299",
+  "FII SPTW PAX #1424298",
+  "FII SOLARIUM #1424295",
+  "FII TORRE NO #1424293",
+  "FII PANAMBY #1424291",
+  "FII KGUJ #1424290",
+  "FII TIOM #1424278",
+  "FII POLO I #1424277",
+  "FII HOTEL MX #1424276",
   "FII RB YIELD #1424271",
   "FII UNIMED C #1424258",
   "THEMISO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1424256",
@@ -21,20 +34,18 @@
   "FUNDO DE INVESTIMENTO IMOBILIÁRIO EXCLUSIVO INFRA PATRIMONIAL II RESPONSABILIDADE LIMITADA #1424241",
   "FII HUSI #1424237",
   "FII LOFT II #1424236",
-  "FII INFRA RE #1424232",
-  "FII KNGR #1424231",
-  "FII INDL BR #1424222",
-  "FII MMVE OP #1424208",
-  "FII V MASTER #1424205",
-  "FII JFDCAM #1424204",
-  "FII MULT OF1 #1424196",
-  "FII MULT OF2 #1424185",
-  "XP HABITAT FUNDO DE INVESTIMENTO IMOBILIÁRIO #1424174",
-  "FII CX TRX #1424159",
-  "MANATÍ RENDA CDI FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1424155",
-  "FII RBRESID2 #1424143"
+  "FII INFRA RE #1424232"
  ],
  "acoes_nesta_rodada": false,
- "novos": [],
+ "varredura": {
+  "fii": 0,
+  "acoes": "não consultadas"
+ },
+ "lido_do_aviso": [
+  "MXRF11"
+ ],
+ "novos": [
+  "MXRF11 Rendimento"
+ ],
  "pdfs": 0
 }
