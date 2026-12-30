@@ -1,18 +1,12 @@
 {
- "gerado": "2026-12-30T18:57:41.291Z",
- "hora": 15,
+ "gerado": "2026-12-30T19:00:23.270Z",
+ "hora": 16,
  "fnet": {
   "linhas": 526,
   "avisos": 76,
   "relatorios": 117
  },
  "avisos_novos": [
-  "XPLG11:1424132",
-  "XPSF11:1424129",
-  "WHGR11:1424128",
-  "TRXF11:1424124",
-  "TRXB11:1424123",
-  "PMIS11:1424121",
   "TVRI11:1423889"
  ],
  "avisos_sem_ticker": [
@@ -42,29 +36,14 @@
   "FII CX CEDAE #1423895",
   "FII JT PREV #1423812"
  ],
- "acoes_nesta_rodada": false,
+ "acoes_nesta_rodada": true,
  "varredura": {
   "fii": 0,
-  "acoes": "não consultadas"
+  "acoes": 0
  },
- "lido_do_aviso": [
-  "XPLG11",
-  "XPSF11",
-  "WHGR11",
-  "TRXF11",
-  "TRXB11",
-  "PMIS11"
- ],
  "pendentes": [
   "TVRI11"
  ],
- "novos": [
-  "XPLG11 Rendimento",
-  "XPSF11 Rendimento",
-  "WHGR11 Rendimento",
-  "TRXF11 Rendimento",
-  "TRXB11 Rendimento",
-  "PMIS11 Rendimento"
- ],
+ "novos": [],
  "pdfs": 0
 }
