@@ -1,20 +1,17 @@
 {
- "gerado": "2026-12-31T00:00:22.244Z",
+ "gerado": "2026-12-31T00:15:18.651Z",
  "hora": 21,
  "fnet": {
-  "linhas": 853,
+  "linhas": 864,
   "avisos": 320,
-  "relatorios": 131
+  "relatorios": 134
  },
  "avisos_novos": [
   "KNRI11:1424960",
   "OUJP11:1424899",
   "KNRI11:1424888",
   "KNUQ11:1424868",
-  "KNCR11:1424861",
-  "VPPR11:1424371",
-  "HGRU11:1424358",
-  "HGRE11:1424356"
+  "KNCR11:1424861"
  ],
  "avisos_sem_ticker": [
   "JPP FII - FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII - RESP LIMITADA #1425171",
@@ -43,22 +40,13 @@
   "FII YEES #1424885",
   "FII P VARGAS #1424878"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 0,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "pendentes": [
   "KNRI11",
   "OUJP11",
   "KNRI11",
   "KNUQ11",
   "KNCR11"
- ],
- "desistiu": [
-  "VPPR11",
-  "HGRU11",
-  "HGRE11"
  ],
  "novos": [],
  "pdfs": 0
