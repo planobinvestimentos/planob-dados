@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-31T15:00:24.524Z",
+ "gerado": "2026-12-31T15:15:19.827Z",
  "hora": 12,
  "fnet": {
   "linhas": 818,
@@ -34,11 +34,7 @@
   "FII VIC DES #1424923",
   "KINEA CRÉDITO RESIDENCIAL PULVERIZADO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1424912"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 0,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "novos": [],
  "pdfs": 0
 }
