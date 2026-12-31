@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-31T06:57:15.280Z",
+ "gerado": "2026-12-31T07:49:50.675Z",
  "de": "2026-12-29",
  "ate": "2026-12-31",
  "fii": {
   "fonte": "B3 (fundos listados)",
   "fundos": 131,
   "amostra": {
-   "fundo": "FII ADSH    ",
+   "fundo": "FII AFHI CRI",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -19,12 +19,12 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRADSHCTF009",
+    "assetIssued": "BRAFHICTF005",
     "paymentDate": "21/12/2026",
-    "rate": "0,03000000000",
-    "relatedTo": "NOVEMBRO/2026",
+    "rate": "0,97000000000",
+    "relatedTo": "Novembro-2026/2026",
     "approvedOn": "14/12/2026",
-    "isinCode": "BRADSHCTF009",
+    "isinCode": "BRAFHICTF005",
     "label": "RENDIMENTO",
     "lastDatePrior": "14/12/2026",
     "remarks": ""
@@ -38,7 +38,7 @@
  "acoes": {
   "emissoras": 278,
   "amostra": {
-   "emissora": "ABCB",
+   "emissora": "AFLT",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -51,14 +51,14 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRABCBACNPR4",
-    "paymentDate": "16/02/2027",
-    "rate": "1,16900000000",
+    "assetIssued": "BRAFLTACNOR1",
+    "paymentDate": "31/12/2027",
+    "rate": "0,15016319330",
     "relatedTo": "2º Semestre/2026",
-    "approvedOn": "22/12/2026",
-    "isinCode": "BRABCBACNPR4",
+    "approvedOn": "18/12/2026",
+    "isinCode": "BRAFLTACNOR1",
     "label": "JRS CAP PROPRIO",
-    "lastDatePrior": "29/12/2026",
+    "lastDatePrior": "23/12/2026",
     "remarks": ""
    }
   },
