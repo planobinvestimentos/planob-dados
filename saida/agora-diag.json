@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-30T23:45:17.900Z",
- "hora": 20,
+ "gerado": "2026-12-31T00:00:22.244Z",
+ "hora": 21,
  "fnet": {
-  "linhas": 849,
+  "linhas": 853,
   "avisos": 320,
-  "relatorios": 129
+  "relatorios": 131
  },
  "avisos_novos": [
   "KNRI11:1424960",
@@ -43,13 +43,19 @@
   "FII YEES #1424885",
   "FII P VARGAS #1424878"
  ],
- "acoes_nesta_rodada": false,
+ "acoes_nesta_rodada": true,
+ "varredura": {
+  "fii": 0,
+  "acoes": 0
+ },
  "pendentes": [
   "KNRI11",
   "OUJP11",
   "KNRI11",
   "KNUQ11",
-  "KNCR11",
+  "KNCR11"
+ ],
+ "desistiu": [
   "VPPR11",
   "HGRU11",
   "HGRE11"
