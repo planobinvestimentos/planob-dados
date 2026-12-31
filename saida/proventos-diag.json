@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-31T00:30:20.863Z",
+ "gerado": "2026-12-31T01:00:27.359Z",
  "de": "2026-12-28",
  "ate": "2026-12-30",
  "fii": {
@@ -30,15 +30,15 @@
     "remarks": ""
    }
   },
-  "ok": 116,
-  "falhas": 15,
-  "semRendimentos": 6,
+  "ok": 113,
+  "falhas": 18,
+  "semRendimentos": 5,
   "itens": 0
  },
  "acoes": {
   "emissoras": 278,
   "amostra": {
-   "emissora": "AFLT",
+   "emissora": "ALLD",
    "campos": [
     "assetIssued",
     "paymentDate",
@@ -51,19 +51,19 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRAFLTACNOR1",
-    "paymentDate": "31/12/2027",
-    "rate": "0,15016319330",
-    "relatedTo": "2º Semestre/2026",
-    "approvedOn": "18/12/2026",
-    "isinCode": "BRAFLTACNOR1",
+    "assetIssued": "BRALLDACNOR3",
+    "paymentDate": "12/11/2026",
+    "rate": "0,48124087968",
+    "relatedTo": "Complementar/2025",
+    "approvedOn": "29/09/2026",
+    "isinCode": "BRALLDACNOR3",
     "label": "JRS CAP PROPRIO",
-    "lastDatePrior": "23/12/2026",
+    "lastDatePrior": "05/10/2026",
     "remarks": ""
    }
   },
   "amostraBonificacao": {
-   "emissora": "AGRO",
+   "emissora": "ALPA",
    "campos": [
     "assetIssued",
     "factor",
@@ -74,18 +74,18 @@
     "remarks"
    ],
    "primeiro": {
-    "assetIssued": "BRAGROACNOR7",
-    "factor": "9.900,00000000000",
-    "approvedOn": "31/10/2007",
-    "isinCode": "BRAGROACNOR7",
-    "label": "DESDOBRAMENTO",
-    "lastDatePrior": "31/10/2007",
+    "assetIssued": "BRALPAACNOR0",
+    "factor": "25,00000000000",
+    "approvedOn": "20/03/2019",
+    "isinCode": "BRALPAACNOR0",
+    "label": "BONIFICACAO",
+    "lastDatePrior": "20/03/2019",
     "remarks": ""
    }
   },
-  "ok": 269,
-  "falhas": 9,
-  "semDividendos": 95,
+  "ok": 268,
+  "falhas": 10,
+  "semDividendos": 97,
   "itens": 0
  }
 }
