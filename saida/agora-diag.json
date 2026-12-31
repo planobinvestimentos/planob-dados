@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-31T17:00:18.395Z",
+ "gerado": "2026-12-31T17:15:15.300Z",
  "hora": 14,
  "fnet": {
   "linhas": 821,
@@ -35,10 +35,6 @@
   "FII VIC DES #1424923"
  ],
  "acoes_nesta_rodada": false,
- "varredura": {
-  "fii": 0,
-  "acoes": "não consultadas"
- },
  "novos": [],
  "pdfs": 0
 }
