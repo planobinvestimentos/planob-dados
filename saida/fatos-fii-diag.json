@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-31T02:04:37.248Z",
+ "gerado": "2026-12-31T03:25:18.848Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 124,
  "top": {
@@ -59,21 +59,22 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 688,
+  "linhas_vistas": 689,
   "categorias": {
    "Aviso aos Cotistas - Estruturado": 225,
    "Aviso aos Cotistas": 101,
    "Comunicado ao Mercado": 84,
    "Relatórios": 71,
    "Assembleia": 58,
-   "Fato Relevante": 36,
+   "Fato Relevante": 37,
    "Informes Periódicos": 36,
    "Oferta Pública de Distribuição de Cotas": 32
   },
-  "fatos_relevantes": 36,
+  "fatos_relevantes": 37,
   "de_fiis_liquidos": 9
  },
  "fatos_sem_ticker": [
+  "HIGH FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
   "CAPITAL RS FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII",
   "FII QUINTAS",
   "FII MIVI",
