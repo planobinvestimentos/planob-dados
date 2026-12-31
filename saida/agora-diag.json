@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-31T19:00:19.781Z",
+ "gerado": "2026-12-31T19:15:20.578Z",
  "hora": 16,
  "fnet": {
   "linhas": 821,
@@ -34,11 +34,7 @@
   "FII VIC VIN #1424924",
   "FII VIC DES #1424923"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 0,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "novos": [],
  "pdfs": 0
 }
