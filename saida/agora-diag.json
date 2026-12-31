@@ -1,17 +1,13 @@
 {
- "gerado": "2026-12-31T12:15:23.736Z",
+ "gerado": "2026-12-31T12:30:21.506Z",
  "hora": 9,
  "fnet": {
-  "linhas": 793,
+  "linhas": 794,
   "avisos": 316,
   "relatorios": 107
  },
  "avisos_novos": [
-  "KNRI11:1424960",
-  "OUJP11:1424899",
-  "KNRI11:1424888",
-  "KNUQ11:1424868",
-  "KNCR11:1424861"
+  "KNRI11:1424960"
  ],
  "avisos_sem_ticker": [
   "JPP FII - FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII - RESP LIMITADA #1425171",
@@ -43,12 +39,6 @@
  "acoes_nesta_rodada": false,
  "pendentes": [
   "KNRI11"
- ],
- "desistiu": [
-  "OUJP11",
-  "KNRI11",
-  "KNUQ11",
-  "KNCR11"
  ],
  "novos": [],
  "pdfs": 0
