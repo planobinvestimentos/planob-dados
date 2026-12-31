@@ -1,13 +1,14 @@
 {
- "gerado": "2026-12-31T15:45:19.432Z",
- "hora": 12,
+ "gerado": "2026-12-31T16:00:22.616Z",
+ "hora": 13,
  "fnet": {
-  "linhas": 818,
+  "linhas": 819,
   "avisos": 331,
   "relatorios": 108
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
+  "FII OURINVES #1425602",
   "XP CDI 98 III FUNDO DE INVESTIMENTO IMOBILIÁRIO #1425517",
   "XP CDI 96 III FUNDO DE INVESTIMENTO IMOBILIÁRIO #1425516",
   "XP CDI 94 CRI JUN27 FUNDO DE INVESTIMENTO IMOBILIÁRIO #1425515",
@@ -31,10 +32,13 @@
   "FII PATA #1424931",
   "FII SFAM #1424928",
   "FII VIC VIN #1424924",
-  "FII VIC DES #1424923",
-  "KINEA CRÉDITO RESIDENCIAL PULVERIZADO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1424912"
+  "FII VIC DES #1424923"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 0,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
