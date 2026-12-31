@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-31T03:25:14.872Z",
+ "gerado": "2026-12-31T04:07:01.958Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
@@ -94,10 +94,10 @@
   "novos": 0
  },
  "enet": {
-  "linhas": 1356,
+  "linhas": 1359,
   "na_janela_e_categorias": 90,
   "sem_cnpj": 94,
-  "entrega_mais_recente": "20261230 30/12/2026 23:04",
+  "entrega_mais_recente": "20261231 31/12/2026 00:30",
   "tentativa": 1
  },
  "fontes": {
@@ -117,10 +117,49 @@
  "gasto_ia": {
   "mes": "2026-12",
   "usd": 0.5906,
-  "chamadas": 638,
+  "chamadas": 639,
   "teto_usd": 5
  },
  "recentes": [
+  {
+   "h": "00:30",
+   "emp": "SPACE EXPLORATION TECHNOLOGIES CORP",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-31",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05944-8",
+   "c5": "20261231 31/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "00:30",
+   "emp": "APOLLO GLOBAL MANAGEMENT INC",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "SCHEDULE 13D/A",
+   "d": "2026-12-31",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05942-3",
+   "c5": "20261231 31/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
+  {
+   "h": "00:30",
+   "emp": "CONOCOPHILLIPS",
+   "cat": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "ass": "4",
+   "d": "2026-12-31",
+   "st": "categoria_ou_assunto_nao_passou",
+   "c0": "05052-0",
+   "c5": "20261231 31/12/2026",
+   "c8": "1",
+   "c9": "AP"
+  },
   {
    "h": "18:51",
    "emp": "PETROLEO BRASILEIRO S.A. PETROBRAS",
