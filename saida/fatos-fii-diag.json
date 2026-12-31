@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-30T23:13:21.881Z",
+ "gerado": "2026-12-31T01:27:30.138Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 124,
  "top": {
@@ -59,21 +59,22 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 659,
+  "linhas_vistas": 688,
   "categorias": {
    "Aviso aos Cotistas - Estruturado": 225,
    "Aviso aos Cotistas": 101,
-   "Comunicado ao Mercado": 69,
-   "Relatórios": 61,
-   "Assembleia": 56,
+   "Comunicado ao Mercado": 84,
+   "Relatórios": 71,
+   "Assembleia": 58,
+   "Fato Relevante": 36,
    "Informes Periódicos": 36,
-   "Fato Relevante": 35,
    "Oferta Pública de Distribuição de Cotas": 32
   },
-  "fatos_relevantes": 35,
+  "fatos_relevantes": 36,
   "de_fiis_liquidos": 9
  },
  "fatos_sem_ticker": [
+  "CAPITAL RS FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII",
   "FII QUINTAS",
   "FII MIVI",
   "CAPITÂNIA HBC HOSPITALIDADE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
