@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-31T13:45:29.867Z",
- "hora": 10,
+ "gerado": "2026-12-31T14:00:23.904Z",
+ "hora": 11,
  "fnet": {
-  "linhas": 815,
+  "linhas": 816,
   "avisos": 331,
   "relatorios": 108
  },
@@ -35,6 +35,10 @@
   "KINEA CRÉDITO RESIDENCIAL PULVERIZADO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA #1424912"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 0,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
