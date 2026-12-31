@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-31T00:21:23.173Z",
- "hora": 21,
+ "gerado": "2026-12-31T12:00:23.193Z",
+ "hora": 9,
  "fnet": {
-  "linhas": 872,
-  "avisos": 321,
-  "relatorios": 138
+  "linhas": 793,
+  "avisos": 316,
+  "relatorios": 107
  },
  "avisos_novos": [
   "KNRI11:1424960",
@@ -41,6 +41,10 @@
   "FII P VARGAS #1424878"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 0,
+  "acoes": "não consultadas"
+ },
  "pendentes": [
   "KNRI11",
   "OUJP11",
