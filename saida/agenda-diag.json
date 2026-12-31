@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-30T09:30:43.159Z",
+ "gerado": "2026-12-31T09:30:21.947Z",
  "modo": "hoje",
- "hoje": "2026-12-30",
+ "hoje": "2026-12-31",
  "global_recebidos": 38,
- "global": "ok (1 de alto impacto)",
+ "global": "ok (0 de alto impacto)",
  "ibge_recebidos": 0,
  "ibge_chaves": [],
  "ibge_amostra": [],
@@ -11,8 +11,6 @@
  "ibge": "ok (0 de interesse)",
  "regras": "ok (0)",
  "manual": "ok (0)",
- "eventos": 1,
- "por_fonte": {
-  "global": 1
- }
+ "eventos": 0,
+ "por_fonte": {}
 }
