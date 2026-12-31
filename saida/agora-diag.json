@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-31T00:15:18.651Z",
+ "gerado": "2026-12-31T00:21:23.173Z",
  "hora": 21,
  "fnet": {
-  "linhas": 864,
-  "avisos": 320,
-  "relatorios": 134
+  "linhas": 872,
+  "avisos": 321,
+  "relatorios": 138
  },
  "avisos_novos": [
   "KNRI11:1424960",
