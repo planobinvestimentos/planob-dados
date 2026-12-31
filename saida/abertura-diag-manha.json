@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-30T09:00:20.921Z",
+ "gerado": "2026-12-31T09:00:37.213Z",
  "modo": "manha",
  "coingecko": "ok",
  "cnbc": "ok: 22 itens",
- "yahoo": "4 ok",
+ "yahoo": "3 ok",
  "stooq": "0 ok",
  "minerio": "sina",
  "itens": {
@@ -29,8 +29,9 @@
   "usdcny": "cnbc",
   "ymf": "yahoo",
   "esf": "yahoo",
-  "nqf": "yahoo",
-  "tio": "yahoo"
+  "nqf": "yahoo"
  },
- "faltando": []
+ "faltando": [
+  "tio"
+ ]
 }
