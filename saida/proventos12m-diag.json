@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-30T17:54:54.597Z",
- "consultados": 983,
+ "gerado": "2026-12-31T18:03:24.314Z",
+ "consultados": 979,
  "com_dados": 384,
- "sem_dados": 371,
+ "sem_dados": 367,
  "erros": 0,
  "exemplos_erro": [],
  "exemplos_sem_dados": [
@@ -39,9 +39,9 @@
  ],
  "via_b3": 0,
  "b3": {
-  "consultadas": 345,
-  "ok": 345,
-  "falhas": 0,
+  "consultadas": 342,
+  "ok": 341,
+  "falhas": 1,
   "recuperados": 0,
   "erro": null,
   "amostra": null
