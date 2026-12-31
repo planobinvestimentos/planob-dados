@@ -1,15 +1,18 @@
 {
- "gerado": "2026-12-31T12:45:20.530Z",
- "hora": 9,
+ "gerado": "2026-12-31T13:00:21.522Z",
+ "hora": 10,
  "fnet": {
-  "linhas": 796,
-  "avisos": 316,
-  "relatorios": 107
+  "linhas": 803,
+  "avisos": 321,
+  "relatorios": 108
  },
- "avisos_novos": [
-  "KNRI11:1424960"
- ],
+ "avisos_novos": [],
  "avisos_sem_ticker": [
+  "XP CDI CRI FUNDO DE INVESTIMENTO IMOBILIÁRIO #1425502",
+  "XP CDI 98 II FUNDO DE INVESTIMENTO IMOBILIÁRIO #1425500",
+  "XP CDI 96 II FUNDO DE INVESTIMENTO IMOBILIÁRIO #1425499",
+  "XP CDI 93 II FUNDO DE INVESTIMENTO IMOBILIÁRIO #1425498",
+  "XP CDI 94 I FUNDO DE INVESTIMENTO IMOBILIARIO #1425497",
   "JPP FII - FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII - RESP LIMITADA #1425171",
   "FII STAY #1425169",
   "FII ALMIRANT #1425167",
@@ -29,17 +32,13 @@
   "FII ILOG #1424900",
   "FII CVFL #1424898",
   "FII KDLG #1424897",
-  "FII KPRP #1424895",
-  "FII RIOB REC #1424893",
-  "FII KRES #1424892",
-  "FII VGRD #1424889",
-  "FII YEES #1424885",
-  "FII P VARGAS #1424878"
+  "FII KPRP #1424895"
  ],
  "acoes_nesta_rodada": false,
- "desistiu": [
-  "KNRI11"
- ],
+ "varredura": {
+  "fii": 0,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
