@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-31T12:00:53.245Z",
+ "gerado": "2026-12-31T15:01:10.645Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 124,
  "top": {
@@ -59,21 +59,25 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 689,
+  "linhas_vistas": 716,
   "categorias": {
    "Aviso aos Cotistas - Estruturado": 225,
-   "Aviso aos Cotistas": 101,
-   "Comunicado ao Mercado": 84,
-   "Relatórios": 71,
-   "Assembleia": 58,
-   "Fato Relevante": 37,
+   "Aviso aos Cotistas": 116,
+   "Comunicado ao Mercado": 87,
+   "Relatórios": 72,
+   "Assembleia": 61,
+   "Fato Relevante": 42,
    "Informes Periódicos": 36,
    "Oferta Pública de Distribuição de Cotas": 32
   },
-  "fatos_relevantes": 37,
-  "de_fiis_liquidos": 9
+  "fatos_relevantes": 42,
+  "de_fiis_liquidos": 10
  },
  "fatos_sem_ticker": [
+  "DC BRAZIL 1 FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+  "FII IMOP",
+  "FII HJCT",
+  "FII CJCTOWER",
   "HIGH FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
   "CAPITAL RS FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII",
   "FII QUINTAS",
@@ -101,9 +105,9 @@
   "FII P VARGAS",
   "TRANCOSO - FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII - RESPONSABILIDADE LIMITADA"
  ],
- "analisados": 0,
+ "analisados": 1,
  "sem_texto": 0,
- "fora_do_escopo": 0,
+ "fora_do_escopo": 1,
  "abaixo_do_minimo": 0,
  "reprovadas": [],
  "materias_novas": 0,
