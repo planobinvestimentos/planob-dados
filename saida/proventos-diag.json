@@ -1,5 +1,5 @@
 {
- "gerado": "2027-01-01T03:21:35.707Z",
+ "gerado": "2027-01-01T03:57:12.936Z",
  "de": "2026-12-30",
  "ate": "2027-01-01",
  "fii": {
@@ -18,7 +18,7 @@
   "amostra": null,
   "erro": "as primeiras consultas falharam (HTTP 403): endereço bloqueado ou mudou",
   "ok": 0,
-  "falhas": 8,
+  "falhas": 10,
   "semDividendos": 0,
   "itens": 0
  }
