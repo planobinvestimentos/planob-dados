@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-31T18:03:38.195Z",
+ "gerado": "2027-01-01T09:30:14.920Z",
  "modo": "hoje",
- "hoje": "2026-12-31",
+ "hoje": "2027-01-01",
  "global_recebidos": 38,
  "global": "ok (0 de alto impacto)",
  "ibge_recebidos": 0,
@@ -10,6 +10,7 @@
  "ibge_datas": [],
  "ibge": "ok (0 de interesse)",
  "regras": "ok (0)",
+ "regras_aviso": "as datas oficiais do arquivo valem só até 2026-12-31: atualizar agenda-regras.json",
  "manual": "ok (0)",
  "eventos": 0,
  "por_fonte": {}
