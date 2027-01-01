@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-31T23:02:07.919Z",
+ "gerado": "2027-01-01T03:31:15.285Z",
  "valor_min": 3000000,
  "fundos_liquidos_com_nome": 124,
  "top": {
@@ -59,19 +59,19 @@
   ]
  },
  "lista": {
-  "linhas_vistas": 722,
+  "linhas_vistas": 618,
   "categorias": {
-   "Aviso aos Cotistas - Estruturado": 226,
-   "Aviso aos Cotistas": 116,
-   "Comunicado ao Mercado": 89,
-   "Relatórios": 72,
-   "Assembleia": 61,
-   "Fato Relevante": 43,
-   "Informes Periódicos": 37,
-   "Oferta Pública de Distribuição de Cotas": 33
+   "Aviso aos Cotistas - Estruturado": 225,
+   "Aviso aos Cotistas": 115,
+   "Comunicado ao Mercado": 81,
+   "Assembleia": 41,
+   "Relatórios": 39,
+   "Fato Relevante": 33,
+   "Informes Periódicos": 22,
+   "Oferta Pública de Distribuição de Cotas": 21
   },
-  "fatos_relevantes": 43,
-  "de_fiis_liquidos": 10
+  "fatos_relevantes": 33,
+  "de_fiis_liquidos": 7
  },
  "fatos_sem_ticker": [
   "HIGH FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
@@ -96,14 +96,7 @@
   "FII RBCAP LG",
   "FII MMVE OP",
   "Sicoob Agências Fundo de Investimento Imobiliário",
-  "FII BB CORP",
-  "FII VEREDA",
-  "FII STAY",
-  "JS MASTER IMOBILIÁRIO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-  "FII APXR",
-  "FII APXU",
-  "FII P VARGAS",
-  "TRANCOSO - FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII - RESPONSABILIDADE LIMITADA"
+  "FII BB CORP"
  ],
  "analisados": 0,
  "sem_texto": 0,
