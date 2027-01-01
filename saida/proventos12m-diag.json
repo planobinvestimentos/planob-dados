@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-31T18:03:24.314Z",
+ "gerado": "2027-01-01T18:24:40.710Z",
  "consultados": 979,
  "com_dados": 384,
  "sem_dados": 367,
@@ -12,14 +12,14 @@
   "AGRI11",
   "AGRX11",
   "ALPA3",
-  "ALPA4",
   "ALUG11",
+  "ALPA4",
   "AMAR3",
-  "AMER3",
   "AMOB3",
+  "AMER3",
   "APXR11",
-  "APXU11",
   "ARGE11",
+  "APXU11",
   "ASRF11",
   "ATED3",
   "AURE3",
@@ -40,10 +40,10 @@
  "via_b3": 0,
  "b3": {
   "consultadas": 342,
-  "ok": 341,
-  "falhas": 1,
+  "ok": 0,
+  "falhas": 9,
   "recuperados": 0,
-  "erro": null,
+  "erro": "as primeiras consultas à B3 falharam (HTTP 403): endereço bloqueado ou mudou",
   "amostra": null
  },
  "etfs_destaque": {
