@@ -1,5 +1,5 @@
 {
- "gerado": "2027-01-01T19:00:18.318Z",
+ "gerado": "2027-01-01T19:15:15.229Z",
  "hora": 16,
  "fnet": {
   "linhas": 727,
@@ -25,11 +25,7 @@
   "XP CDI 93 II FUNDO DE INVESTIMENTO IMOBILIÁRIO #1425498",
   "XP CDI 94 I FUNDO DE INVESTIMENTO IMOBILIARIO #1425497"
  ],
- "acoes_nesta_rodada": true,
- "varredura": {
-  "fii": 0,
-  "acoes": 0
- },
+ "acoes_nesta_rodada": false,
  "novos": [],
  "pdfs": 0
 }
