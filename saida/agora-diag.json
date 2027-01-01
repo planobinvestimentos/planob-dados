@@ -1,6 +1,6 @@
 {
- "gerado": "2027-01-01T15:45:15.374Z",
- "hora": 12,
+ "gerado": "2027-01-01T16:00:18.447Z",
+ "hora": 13,
  "fnet": {
   "linhas": 727,
   "avisos": 329,
@@ -26,6 +26,10 @@
   "XP CDI 94 I FUNDO DE INVESTIMENTO IMOBILIARIO #1425497"
  ],
  "acoes_nesta_rodada": false,
+ "varredura": {
+  "fii": 0,
+  "acoes": "não consultadas"
+ },
  "novos": [],
  "pdfs": 0
 }
