@@ -1,5 +1,5 @@
 {
- "gerado": "2027-01-01T04:24:41.850Z",
+ "gerado": "2027-01-01T15:01:19.529Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
@@ -89,150 +89,13 @@
   "total": 2597,
   "novos": 0
  },
- "enet": {
-  "linhas": 1487,
-  "na_janela_e_categorias": 94,
-  "sem_cnpj": 95,
-  "entrega_mais_recente": "20261231 31/12/2026 20:30",
-  "tentativa": 1
- },
- "fontes": {
-  "enet": 94,
-  "ipe": 0,
-  "apos_juntar": 94
- },
- "itens": {
-  "novos": 0,
-  "enviados_agora": 0,
-  "com_ia": 0,
-  "ia_falhas": 0,
-  "fora_do_filtro": 0,
-  "rotina_escondida": 0
- },
- "filtro": "sem filtro de lucro (todas as empresas)",
+ "enet_erro": "ENETWeb: a CVM respondeu erro: Erro ao selecionar os documentos: Object reference not set to an instance of an object.",
+ "erro": "nenhuma fonte da CVM respondeu (ENETWeb: ENETWeb: a CVM respondeu erro: Erro ao selecionar os documentos: Object reference not set to an instance of an object.; IPE: sem documentos)",
  "gasto_ia": {
   "mes": "2027-01",
   "usd": 0,
-  "chamadas": 2,
+  "chamadas": 3,
   "teto_usd": 5
  },
- "recentes": [
-  {
-   "h": "18:51",
-   "emp": "PETROLEO BRASILEIRO S.A. PETROBRAS",
-   "cat": "Comunicação sobre Transação entre Partes Relacionadas",
-   "tipo": "-",
-   "ass": "Petrobras x Braskem",
-   "d": "2026-12-30",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "00951-2",
-   "c5": "20261230 30/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "18:34",
-   "emp": "PETROLEO BRASILEIRO S.A. PETROBRAS",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "Petrobras conclui a aquisição de parte do ring-fence de Argonauta e amplia presença na Bac",
-   "d": "2026-12-30",
-   "st": "ja_enviado_antes",
-   "c0": "00951-2",
-   "c5": "20261230 30/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "18:32",
-   "emp": "PETROLEO BRASILEIRO S.A. PETROBRAS",
-   "cat": "Política de Divulgação de Ato ou Fato Relevante",
-   "tipo": "-",
-   "ass": "",
-   "d": "2026-12-30",
-   "st": "ja_enviado_antes",
-   "c0": "00951-2",
-   "c5": "20261222 22/12/2026 18:00",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "18:08",
-   "emp": "PETROLEO BRASILEIRO S.A. PETROBRAS",
-   "cat": "Comunicado ao Mercado",
-   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
-   "ass": "Petrobras recebe pagamento de novas parcelas dos Programas de Subvenção Econômica do diese",
-   "d": "2026-12-30",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "00951-2",
-   "c5": "20261230 30/12/2026",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "17:30",
-   "emp": "BCO BRADESCO S.A.",
-   "cat": "Reunião da Administração",
-   "tipo": "Conselho de Administração",
-   "ass": "Distribuição de Dividendos/Juros sobre Capital Próprio",
-   "d": "2026-12-29",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "00090-6",
-   "c5": "20261216 16/12/2026 16:30",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "15:59",
-   "emp": "ITAUEIRA AGROPECUÁRIA S.A.",
-   "cat": "Reunião da Administração",
-   "tipo": "Conselho de Administração",
-   "ass": "Balancetes e uso de Reserva de Incentivo da Sudene",
-   "d": "2026-12-29",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "91769-8",
-   "c5": "20261207 07/12/2026 08:00",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "14:03",
-   "emp": "BRADESCO LEASING S.A. ARREND MERCANTIL",
-   "cat": "Reunião da Administração",
-   "tipo": "Conselho de Administração",
-   "ass": "Alteração de Membros do Conselho de Administração",
-   "d": "2026-12-29",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "01964-0",
-   "c5": "20261218 18/12/2026 17:20",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "13:34",
-   "emp": "BCO BRADESCO S.A.",
-   "cat": "Reunião da Administração",
-   "tipo": "Conselho de Administração",
-   "ass": "Alteração de Membros do Conselho de Administração",
-   "d": "2026-12-29",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "00090-6",
-   "c5": "20261218 18/12/2026 17:00",
-   "c8": "1",
-   "c9": "AP"
-  },
-  {
-   "h": "15:11",
-   "emp": "BCO BRADESCO S.A.",
-   "cat": "Relatório Proventos",
-   "tipo": "-",
-   "ass": "",
-   "d": "2026-12-28",
-   "st": "categoria_ou_assunto_nao_passou",
-   "c0": "00090-6",
-   "c5": "20261216 12/2026",
-   "c8": "2",
-   "c9": "AP"
-  }
- ]
+ "recentes": []
 }
