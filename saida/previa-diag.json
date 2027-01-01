@@ -1,15 +1,15 @@
 {
- "gerado": "2026-12-31T22:30:21.550Z",
- "hoje": "2026-12-31",
- "hora": 19,
+ "gerado": "2027-01-01T15:00:36.689Z",
+ "hoje": "2027-01-01",
+ "hora": 12,
  "acoes_no_cadastro": 355,
- "tradingview": 1040,
+ "tradingview": 1042,
  "fonte": "TradingView",
- "cotacoes": 1040,
+ "cotacoes": 1042,
  "comparacao_d1": {
-  "n": 926,
-  "iguais": 920,
+  "n": 929,
+  "iguais": 923,
   "parado": true
  },
- "resultado": "cotações iguais ao fechamento de ontem (920 de 926): provável feriado ou sem pregão; nada enviado"
+ "resultado": "cotações iguais ao fechamento de ontem (923 de 929): provável feriado ou sem pregão; nada enviado"
 }
