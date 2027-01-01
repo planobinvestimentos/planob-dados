@@ -1,10 +1,10 @@
 {
- "gerado": "2027-01-01T00:51:32.462Z",
- "hora": 21,
+ "gerado": "2027-01-01T12:00:31.702Z",
+ "hora": 9,
  "fnet": {
-  "linhas": 822,
-  "avisos": 331,
-  "relatorios": 108
+  "linhas": 727,
+  "avisos": 329,
+  "relatorios": 77
  },
  "avisos_novos": [],
  "avisos_sem_ticker": [
@@ -23,16 +23,7 @@
   "XP CDI 98 II FUNDO DE INVESTIMENTO IMOBILIÁRIO #1425500",
   "XP CDI 96 II FUNDO DE INVESTIMENTO IMOBILIÁRIO #1425499",
   "XP CDI 93 II FUNDO DE INVESTIMENTO IMOBILIÁRIO #1425498",
-  "XP CDI 94 I FUNDO DE INVESTIMENTO IMOBILIARIO #1425497",
-  "JPP FII - FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII - RESP LIMITADA #1425171",
-  "FII STAY #1425169",
-  "FII ALMIRANT #1425167",
-  "FII KII REAL #1424942",
-  "FII KBPR #1424940",
-  "FII PATA #1424931",
-  "FII SFAM #1424928",
-  "FII VIC VIN #1424924",
-  "FII VIC DES #1424923"
+  "XP CDI 94 I FUNDO DE INVESTIMENTO IMOBILIARIO #1425497"
  ],
  "acoes_nesta_rodada": false,
  "varredura": {
