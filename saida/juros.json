@@ -1,10 +1,9 @@
 {
- "data": "2026-12-31",
+ "data": "2027-01-01",
  "slots": {
-  "11": true,
-  "18": true
+  "11": true
  },
- "hora": 18,
+ "hora": 11,
  "fonte": "TradingView (atraso ~15 min)",
  "curva": [
   {
