@@ -1,5 +1,5 @@
 {
- "gerado": "2027-01-02T08:40:17.170Z",
+ "gerado": "2027-01-02T09:31:03.676Z",
  "de": "2026-12-31",
  "ate": "2027-01-02",
  "fii": {
@@ -8,7 +8,7 @@
   "amostra": null,
   "erro": "as primeiras consultas falharam (HTTP 403): endereço bloqueado ou mudou",
   "ok": 0,
-  "falhas": 9,
+  "falhas": 10,
   "semRendimentos": 0,
   "itens": 0,
   "aviso_regra": "FIIs não divulgados nesta rodada (sem lista de liquidez ou falha na B3)"
