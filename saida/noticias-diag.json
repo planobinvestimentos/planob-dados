@@ -1,5 +1,5 @@
 {
- "gerado": "2027-01-01T23:07:45.058Z",
+ "gerado": "2027-01-02T01:45:45.343Z",
  "modo": "manha",
  "ia": true,
  "ia_ultima": {
@@ -89,12 +89,12 @@
   "total": 2597,
   "novos": 0
  },
- "enet_erro": "ENETWeb: a CVM respondeu erro: Erro ao selecionar os documentos: Login failed. The login is from an untrusted domain and cannot be used with Integrated authentication.",
- "erro": "nenhuma fonte da CVM respondeu (ENETWeb: ENETWeb: a CVM respondeu erro: Erro ao selecionar os documentos: Login failed. The login is from an untrusted domain and cannot be used with Integrated authentication.; IPE: sem documentos)",
+ "enet_erro": "ENETWeb: a CVM respondeu erro: Erro ao selecionar os documentos: Object reference not set to an instance of an object.",
+ "erro": "nenhuma fonte da CVM respondeu (ENETWeb: ENETWeb: a CVM respondeu erro: Erro ao selecionar os documentos: Object reference not set to an instance of an object.; IPE: sem documentos)",
  "gasto_ia": {
   "mes": "2027-01",
   "usd": 0,
-  "chamadas": 7,
+  "chamadas": 8,
   "teto_usd": 5
  },
  "recentes": []
